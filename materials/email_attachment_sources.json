@@ -1,0 +1,44 @@
+[
+  {
+    "filename": "The impact of increased prices on Budapest’s bike-sharing system.pdf",
+    "message_id": "1a0e9a3e4342fea9",
+    "thread_id": "1a0aad2957dada9e",
+    "expected_bytes": 3105878
+  },
+  {
+    "filename": "Project Laboratory Research Plan.pdf",
+    "message_id": "1a0ef1f6ab87f3cf",
+    "thread_id": "1a0aad2957dada9e",
+    "expected_bytes": 128308
+  },
+  {
+    "filename": "Project Laboratory Research Plan_202609.pdf",
+    "message_id": "1a0f17afbe8b9848",
+    "thread_id": "1a0aad2957dada9e",
+    "expected_bytes": 132822
+  },
+  {
+    "filename": "Early_Findings.docx",
+    "message_id": "1a194060c936eb26",
+    "thread_id": "1a0aad2957dada9e",
+    "expected_bytes": 1133127
+  },
+  {
+    "filename": "Bubi 2.0 új gyűjtőállomások.xlsx",
+    "message_id": "1a1b00307d58697c",
+    "thread_id": "1a0aad2957dada9e",
+    "expected_bytes": 270306
+  },
+  {
+    "filename": "Early_Findings_commBZ.docx",
+    "message_id": "1a1b00307d58697c",
+    "thread_id": "1a0aad2957dada9e",
+    "expected_bytes": 2936500
+  },
+  {
+    "filename": "Project_Laboratory_Research_Plan_Bubi.docx",
+    "message_id": "1a0f3cfc72e95fa9",
+    "thread_id": "1a0f3ccb8220f8aa",
+    "expected_bytes": 10963
+  }
+]

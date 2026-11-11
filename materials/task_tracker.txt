@@ -1,0 +1,24 @@
+﻿MOL Bubi -  Next Steps
+Deadline: Saturday, 24 October 2026 (Budapest time)
+Goal: Check the available data and understand how to extend the professor’s example.
+Asel - Check the data
+* List the available monthly files and flag any missing months.
+* Open one file before January 2023 and one recent file. List the columns and check dates, stations, pass types and missing values.
+* Note whether a station list, weather data or previous code is available.
+* Result: A short file-coverage table and column list, with any data problems.
+Marija - Review the example 
+* Read the previous paper’s data-preparation and methodology sections.
+* List its comparison periods, cleaning rules, regression outcome and weather controls.
+* Note which parts we can reuse and what needs to change for the longer period.
+* Result: A one-page checklist of the previous approach and the data it needs.
+Together - Agree on the first analysis (20–30 minutes)
+* Compare our notes and add any instructions from the 5 October meeting.
+* Choose Python or R based on what we can both use comfortably.
+* Agree on the first cleaning rules and a provisional analysis period, based on file coverage.
+* List any questions or missing materials to clarify with Professor Berezvai.
+Result by Saturday
+* One agreed checklist for building daily trip counts by pass type, with usable dates, required fields, cleaning rules and open questions.
+
+
+Next after this: Write the cleaning script and plot monthly trip counts and pass-type shares.
+Methodology: Regression methods are agreed in principle. The exact model will be chosen after checking the data. User-level analysis depends on confirming that suitable data exists.

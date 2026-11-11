@@ -1,0 +1,1460 @@
+[
+  {
+    "file": "2021_05.xlsx",
+    "sheets": [
+      {
+        "name": "Munka1",
+        "rows": 32180,
+        "columns": [
+          "UID",
+          "Start time",
+          "End time",
+          "Duration",
+          "Rental place",
+          "Return place",
+          "Start lat",
+          "Start lng",
+          "End lat",
+          "End lng",
+          "Customer",
+          "Bike number",
+          "Termék"
+        ]
+      }
+    ]
+  },
+  {
+    "file": "2021_06.xlsx",
+    "sheets": [
+      {
+        "name": "Munka1",
+        "rows": 199108,
+        "columns": [
+          "UID",
+          "Start time",
+          "End time",
+          "Duration",
+          "Rental place",
+          "Return place",
+          "Start lat",
+          "Start lng",
+          "End lat",
+          "End lng",
+          "Customer",
+          "Bike Number",
+          "termek"
+        ]
+      }
+    ]
+  },
+  {
+    "file": "2021_07.xlsx",
+    "sheets": [
+      {
+        "name": "Munka1",
+        "rows": 226646,
+        "columns": [
+          "UID",
+          "Start time",
+          "End time",
+          "Duration",
+          "Rental place",
+          "Return place",
+          "Start lat",
+          "Start lng",
+          "End lat",
+          "End lng",
+          "Customer",
+          "Bike number",
+          "Termek"
+        ]
+      }
+    ]
+  },
+  {
+    "file": "2021_08.xlsx",
+    "sheets": [
+      {
+        "name": "Munka1",
+        "rows": 226534,
+        "columns": [
+          "UID",
+          "Start time",
+          "End time",
+          "Duration",
+          "Rental place",
+          "Return place",
+          "Start lat",
+          "Start lng",
+          "End lat",
+          "End lng",
+          "Customer",
+          "Bike number",
+          "Termek"
+        ]
+      }
+    ]
+  },
+  {
+    "file": "2021_09.xlsx",
+    "sheets": [
+      {
+        "name": "Munka1",
+        "rows": 241040,
+        "columns": [
+          "UID",
+          "Start time",
+          "End time",
+          "Duration",
+          "Rental place",
+          "Return place",
+          "Start lat",
+          "Start lng",
+          "End lat",
+          "End lng",
+          "Customer",
+          "Bike number",
+          "Termek"
+        ]
+      }
+    ]
+  },
+  {
+    "file": "2021_10.xlsx",
+    "sheets": [
+      {
+        "name": "Munka1",
+        "rows": 1287,
+        "columns": [
+          null,
+          null
+        ]
+      },
+      {
+        "name": "nextbike-Rentals - All Rentals ",
+        "rows": 185296,
+        "columns": [
+          "UID",
+          "Start time",
+          "End time",
+          "Duration",
+          "Rental place",
+          "Return place",
+          "Start lat",
+          "Start lng",
+          "End lat",
+          "End lng",
+          "Customer",
+          "Bike number",
+          "Termek"
+        ]
+      }
+    ]
+  },
+  {
+    "file": "2021_11.xlsx",
+    "sheets": [
+      {
+        "name": "nextbike-Rentals - All Rentals ",
+        "rows": 121209,
+        "columns": [
+          "UID",
+          "Start time",
+          "End time",
+          "Duration",
+          "Rental place",
+          "Return place",
+          "Start lat",
+          "Start lng",
+          "End lat",
+          "End lng",
+          "Customer",
+          "Bike number",
+          "Termek"
+        ]
+      }
+    ]
+  },
+  {
+    "file": "2021_12.xlsx",
+    "sheets": [
+      {
+        "name": "nextbike-Rentals - All Rentals ",
+        "rows": 68763,
+        "columns": [
+          "UID",
+          "Start time",
+          "End time",
+          "Duration",
+          "Rental place",
+          "Return place",
+          "Start lat",
+          "Start lng",
+          "End lat",
+          "End lng",
+          "Customer",
+          "Bike number",
+          "Termek"
+        ]
+      }
+    ]
+  },
+  {
+    "file": "2022_01.xlsx",
+    "sheets": [
+      {
+        "name": "berles_termek",
+        "rows": 73430,
+        "columns": [
+          "uid",
+          "start_time",
+          "end_time",
+          "duration",
+          "start_place_id",
+          "end_place_id",
+          "start_lat",
+          "start_lng",
+          "end_lat",
+          "end_lng",
+          "cust_id",
+          "bike_name",
+          "termek.Termék"
+        ]
+      }
+    ]
+  },
+  {
+    "file": "2022_02.xlsx",
+    "sheets": [
+      {
+        "name": "berles_termek",
+        "rows": 99309,
+        "columns": [
+          "uid",
+          "start_time",
+          "end_time",
+          "duration",
+          "start_place_id",
+          "end_place_id",
+          "start_lat",
+          "start_lng",
+          "end_lat",
+          "end_lng",
+          "cust_id",
+          "bike_name",
+          "termek.Termék"
+        ]
+      }
+    ]
+  },
+  {
+    "file": "2022_03.xlsx",
+    "sheets": [
+      {
+        "name": "berles_termek",
+        "rows": 153311,
+        "columns": [
+          "uid",
+          "start_time",
+          "end_time",
+          "duration",
+          "start_place_id",
+          "end_place_id",
+          "start_lat",
+          "start_lng",
+          "end_lat",
+          "end_lng",
+          "cust_id",
+          "bike_name",
+          "termek.Termék"
+        ]
+      }
+    ]
+  },
+  {
+    "file": "2022_04.xlsx",
+    "sheets": [
+      {
+        "name": "berles_termek",
+        "rows": 181398,
+        "columns": [
+          "uid",
+          "start_time",
+          "end_time",
+          "duration",
+          "start_place_id",
+          "end_place_id",
+          "start_lat",
+          "start_lng",
+          "end_lat",
+          "end_lng",
+          "cust_id",
+          "bike_name",
+          "termek.Termék"
+        ]
+      }
+    ]
+  },
+  {
+    "file": "2022_05.xlsx",
+    "sheets": [
+      {
+        "name": "nextbike-MOL Bubi rentals-2022-",
+        "rows": 346779,
+        "columns": [
+          "uid",
+          "start_time",
+          "end_time",
+          "duration",
+          "start_place_id",
+          "end_place_id",
+          "start_lat",
+          "start_lng",
+          "end_lat",
+          "end_lng",
+          "cust_id",
+          "bike_name",
+          "coupon_name"
+        ]
+      }
+    ]
+  },
+  {
+    "file": "2022_06.xlsx",
+    "sheets": [
+      {
+        "name": "berles_termek",
+        "rows": 365340,
+        "columns": [
+          "uid",
+          "start_time",
+          "end_time",
+          "duration",
+          "start_place_id",
+          "end_place_id",
+          "start_lat",
+          "start_lng",
+          "end_lat",
+          "end_lng",
+          "cust_id",
+          "bike_name",
+          "coupon_name"
+        ]
+      }
+    ]
+  },
+  {
+    "file": "2022_07.xlsx",
+    "sheets": [
+      {
+        "name": "berles termek",
+        "rows": 324946,
+        "columns": [
+          "uid",
+          "start_time",
+          "end_time",
+          "duration",
+          "start_place_id",
+          "end_place_id",
+          "start_lat",
+          "start_lng",
+          "end_lat",
+          "end_lng",
+          "cust_id",
+          "bike_name",
+          "coupon_name"
+        ]
+      }
+    ]
+  },
+  {
+    "file": "2022_08.xlsx",
+    "sheets": [
+      {
+        "name": "berles termek",
+        "rows": 358478,
+        "columns": [
+          "uid",
+          "start_time",
+          "end_time",
+          "duration",
+          "start_place_id",
+          "end_place_id",
+          "start_lat",
+          "start_lng",
+          "end_lat",
+          "end_lng",
+          "cust_id",
+          "bike_name",
+          "coupon_name"
+        ]
+      }
+    ]
+  },
+  {
+    "file": "2022_09.xlsx",
+    "sheets": [
+      {
+        "name": "nextbike-MOL Bubi rentals-2022-",
+        "rows": 344573,
+        "columns": [
+          "uid",
+          "start_time",
+          "end_time",
+          "duration",
+          "start_place_id",
+          "end_place_id",
+          "start_lat",
+          "start_lng",
+          "end_lat",
+          "end_lng",
+          "cust_id",
+          "bike_name",
+          "coupon_name"
+        ]
+      }
+    ]
+  },
+  {
+    "file": "2022_10.xlsx",
+    "sheets": [
+      {
+        "name": "nextbike-MOL Bubi rentals-2022-",
+        "rows": 333675,
+        "columns": [
+          "uid",
+          "start_time",
+          "end_time",
+          "duration",
+          "start_place_id",
+          "end_place_id",
+          "start_lat",
+          "start_lng",
+          "end_lat",
+          "end_lng",
+          "cust_id",
+          "bike_name",
+          "coupon_name"
+        ]
+      }
+    ]
+  },
+  {
+    "file": "2022_11.xlsx",
+    "sheets": [
+      {
+        "name": "nextbike-MOL Bubi rentals-2022-",
+        "rows": 207105,
+        "columns": [
+          "uid",
+          "start_time",
+          "end_time",
+          "duration",
+          "start_place_id",
+          "end_place_id",
+          "start_lat",
+          "start_lng",
+          "end_lat",
+          "end_lng",
+          "cust_id",
+          "bike_name",
+          "coupon_name"
+        ]
+      }
+    ]
+  },
+  {
+    "file": "2022_12.xlsx",
+    "sheets": [
+      {
+        "name": "nextbike-MOL Bubi rentals-2023-",
+        "rows": 122438,
+        "columns": [
+          "uid",
+          "start_time",
+          "end_time",
+          "duration",
+          "start_place_id",
+          "end_place_id",
+          "start_lat",
+          "start_lng",
+          "end_lat",
+          "end_lng",
+          "cust_id",
+          "bike_name",
+          "coupon_name"
+        ]
+      }
+    ]
+  },
+  {
+    "file": "2023_01.xlsx",
+    "sheets": [
+      {
+        "name": "nextbike-MOL Bubi rentals-2023-",
+        "rows": 122428,
+        "columns": [
+          "uid",
+          "start_time",
+          "end_time",
+          "duration",
+          "start_place_id",
+          "end_place_id",
+          "start_lat",
+          "start_lng",
+          "end_lat",
+          "end_lng",
+          "cust_id",
+          "bike_name",
+          "coupon_name"
+        ]
+      }
+    ]
+  },
+  {
+    "file": "2023_02.xlsx",
+    "sheets": [
+      {
+        "name": "nextbike-Rentals - All Rentals ",
+        "rows": 127931,
+        "columns": [
+          "uid",
+          "start_time",
+          "end_time",
+          "duration",
+          "start_place_id",
+          "end_place_id",
+          "start_lat",
+          "start_lng",
+          "end_lat",
+          "end_lng",
+          "cust_id",
+          "bike_id",
+          "Bike number",
+          "Termek"
+        ]
+      }
+    ]
+  },
+  {
+    "file": "2023_03.xlsx",
+    "sheets": [
+      {
+        "name": "nextbike-Rentals - All Rentals ",
+        "rows": 212512,
+        "columns": [
+          "uid",
+          "start_time",
+          "end_time",
+          "duration",
+          "start_place_id",
+          "end_place_id",
+          "start_lat",
+          "start_lng",
+          "end_lat",
+          "end_lng",
+          "cust_id",
+          "bike_id",
+          "Bike number",
+          "Termek"
+        ]
+      }
+    ]
+  },
+  {
+    "file": "2023_04.xlsx",
+    "sheets": [
+      {
+        "name": "nextbike-Rentals - All Rentals ",
+        "rows": 262361,
+        "columns": [
+          "uid",
+          "start_time",
+          "end_time",
+          "duration",
+          "start_place_id",
+          "end_place_id",
+          "start_lat",
+          "start_lng",
+          "end_lat",
+          "end_lng",
+          "cust_id",
+          "bike_id",
+          "Bike number",
+          "Termek"
+        ]
+      }
+    ]
+  },
+  {
+    "file": "2023_05.xlsx",
+    "sheets": [
+      {
+        "name": "nextbike-Rentals - All Rentals ",
+        "rows": 369494,
+        "columns": [
+          "uid",
+          "start_time",
+          "end_time",
+          "duration",
+          "start_place_id",
+          "end_place_id",
+          "start_lat",
+          "start_lng",
+          "end_lat",
+          "end_lng",
+          "cust_id",
+          "bike_number",
+          "coupon_name"
+        ]
+      }
+    ]
+  },
+  {
+    "file": "2023_06.xlsx",
+    "sheets": [
+      {
+        "name": "nextbike-Rentals - All Rentals ",
+        "rows": 389501,
+        "columns": [
+          "uid",
+          "start_time",
+          "end_time",
+          "duration",
+          "start_place_id",
+          "end_place_id",
+          "start_lat",
+          "start_lng",
+          "end_lat",
+          "end_lng",
+          "cust_id",
+          "bike_id",
+          "bike_number",
+          "coupon_name"
+        ]
+      },
+      {
+        "name": "Adatbazis",
+        "rows": 24529,
+        "columns": [
+          "Day",
+          "Start station",
+          "Number of trips",
+          "Total duration",
+          "Average duration",
+          "Weekend",
+          "Ticket type"
+        ]
+      },
+      {
+        "name": "Tisztitott",
+        "rows": 371205,
+        "columns": [
+          "uid",
+          "start_time",
+          "end_time",
+          "duration",
+          "start_place_id",
+          "end_place_id",
+          "start_lat",
+          "start_lng",
+          "end_lat",
+          "end_lng",
+          "cust_id",
+          "bike_id",
+          "bike_number",
+          "coupon_name",
+          "bérlet"
+        ]
+      }
+    ]
+  },
+  {
+    "file": "2023_07.xlsx",
+    "sheets": [
+      {
+        "name": "nextbike-Rentals - All Rentals ",
+        "rows": 374583,
+        "columns": [
+          "uid",
+          "start_time",
+          "end_time",
+          "duration",
+          "start_place_id",
+          "end_place_id",
+          "start_lat",
+          "start_lng",
+          "end_lat",
+          "end_lng",
+          "cust_id",
+          "bike_number",
+          "coupon_name"
+        ]
+      },
+      {
+        "name": "Adatbazis",
+        "rows": 19840,
+        "columns": [
+          "Day",
+          "Start station",
+          "Number of trips",
+          "Total duration",
+          "Average duration",
+          "Weekend",
+          "Ticket type"
+        ]
+      },
+      {
+        "name": "Tisztitott",
+        "rows": 360588,
+        "columns": [
+          "uid",
+          "start_time",
+          "end_time",
+          "duration",
+          "start_place_id",
+          "end_place_id",
+          "start_lat",
+          "start_lng",
+          "end_lat",
+          "end_lng",
+          "cust_id",
+          "bike_number",
+          "coupon_name",
+          null,
+          "bérlet"
+        ]
+      }
+    ]
+  },
+  {
+    "file": "2023_08.xlsx",
+    "sheets": [
+      {
+        "name": "nextbike-Rentals - All Rentals ",
+        "rows": 386863,
+        "columns": [
+          "uid",
+          "start_time",
+          "end_time",
+          "duration",
+          "start_place_id",
+          "end_place_id",
+          "start_lat",
+          "start_lng",
+          "end_lat",
+          "end_lng",
+          "cust_id",
+          "bike_number",
+          "coupon_name"
+        ]
+      },
+      {
+        "name": "Adatbazis",
+        "rows": 21263,
+        "columns": [
+          "Day",
+          "Start station",
+          "Number of trips",
+          "Total duration",
+          "Average duration",
+          "Weekend",
+          "Ticket type"
+        ]
+      },
+      {
+        "name": "Tisztitott",
+        "rows": 369283,
+        "columns": [
+          "uid",
+          "start_time",
+          "end_time",
+          "duration",
+          "start_place_id",
+          "end_place_id",
+          "start_lat",
+          "start_lng",
+          "end_lat",
+          "end_lng",
+          "cust_id",
+          "bike_number",
+          "coupon_name",
+          null,
+          "bérlet"
+        ]
+      }
+    ]
+  },
+  {
+    "file": "2023_09.xlsx",
+    "sheets": [
+      {
+        "name": "nextbike-Rentals - All Rentals ",
+        "rows": 448640,
+        "columns": [
+          "uid",
+          "start_time",
+          "end_time",
+          "duration",
+          "start_place_id",
+          "end_place_id",
+          "start_lat",
+          "start_lng",
+          "end_lat",
+          "end_lng",
+          "cust_id",
+          "bike_number",
+          "coupon_name"
+        ]
+      }
+    ]
+  },
+  {
+    "file": "2023_10.xlsx",
+    "sheets": [
+      {
+        "name": "nextbike-Rentals - All Rentals ",
+        "rows": 363680,
+        "columns": [
+          "uid",
+          "start_time",
+          "end_time",
+          "duration",
+          "start_place_id",
+          "end_place_id",
+          "start_lat",
+          "start_lng",
+          "end_lat",
+          "end_lng",
+          "cust_id",
+          "bike_number",
+          "coupon_name"
+        ]
+      }
+    ]
+  },
+  {
+    "file": "2023_11.xlsx",
+    "sheets": [
+      {
+        "name": "nextbike-Rentals - All Rentals ",
+        "rows": 219975,
+        "columns": [
+          "uid",
+          "start_time",
+          "end_time",
+          "duration",
+          "start_place_id",
+          "end_place_id",
+          "start_lat",
+          "start_lng",
+          "end_lat",
+          "end_lng",
+          "cust_id",
+          "bike_number",
+          "coupon_name"
+        ]
+      }
+    ]
+  },
+  {
+    "file": "2023_12.xlsx",
+    "sheets": [
+      {
+        "name": "nextbike-Rentals - All Rentals ",
+        "rows": 122375,
+        "columns": [
+          "uid",
+          "start_time",
+          "end_time",
+          "duration",
+          "start_place_id",
+          "end_place_id",
+          "start_lat",
+          "start_lng",
+          "end_lat",
+          "end_lng",
+          "cust_id",
+          "bike_number",
+          "coupon_name"
+        ]
+      }
+    ]
+  },
+  {
+    "file": "2024_01.xlsx",
+    "sheets": [
+      {
+        "name": "nextbike-Rentals - All Rentals ",
+        "rows": 127955,
+        "columns": [
+          "uid",
+          "start_time",
+          "end_time",
+          "duration",
+          "start_place_id",
+          "end_place_id",
+          "start_lat",
+          "start_lng",
+          "end_lat",
+          "end_lng",
+          "cust_id",
+          "bike_id",
+          "coupon_name"
+        ]
+      }
+    ]
+  },
+  {
+    "file": "2024_02.xlsx",
+    "sheets": [
+      {
+        "name": "nextbike-Rentals - All Rentals ",
+        "rows": 197849,
+        "columns": [
+          "uid",
+          "start_time",
+          "end_time",
+          "duration",
+          "start_place_id",
+          "end_place_id",
+          "start_lat",
+          "start_lng",
+          "end_lat",
+          "end_lng",
+          "cust_id",
+          "bike_id",
+          "coupon_name"
+        ]
+      }
+    ]
+  },
+  {
+    "file": "2024_03.xlsx",
+    "sheets": [
+      {
+        "name": "nextbike-Rentals - All Rentals ",
+        "rows": 261365,
+        "columns": [
+          "uid",
+          "start_time",
+          "end_time",
+          "duration",
+          "start_place_id",
+          "end_place_id",
+          "start_lat",
+          "start_lng",
+          "end_lat",
+          "end_lng",
+          "cust_id",
+          "bike_id",
+          "coupon_name"
+        ]
+      }
+    ]
+  },
+  {
+    "file": "2024_04.xlsx",
+    "sheets": [
+      {
+        "name": "nextbike-Rentals - All Rentals ",
+        "rows": 384110,
+        "columns": [
+          "uid",
+          "start_time",
+          "end_time",
+          "duration",
+          "start_place_id",
+          "end_place_id",
+          "start_lat",
+          "start_lng",
+          "end_lat",
+          "end_lng",
+          "cust_id",
+          "bike_id",
+          "coupon_name"
+        ]
+      }
+    ]
+  },
+  {
+    "file": "2024_05.xlsx",
+    "sheets": [
+      {
+        "name": "nextbike-Rentals - All Rentals ",
+        "rows": 457111,
+        "columns": [
+          "uid",
+          "start_time",
+          "end_time",
+          "duration",
+          "start_place_id",
+          "end_place_id",
+          "start_lat",
+          "start_lng",
+          "end_lat",
+          "end_lng",
+          "cust_id",
+          "bike_number",
+          "coupon_name"
+        ]
+      }
+    ]
+  },
+  {
+    "file": "2024_06.xlsx",
+    "sheets": [
+      {
+        "name": "nextbike-Rentals - All Rentals ",
+        "rows": 433442,
+        "columns": [
+          "uid",
+          "start_time",
+          "end_time",
+          "duration",
+          "start_place_id",
+          "end_place_id",
+          "start_lat",
+          "start_lng",
+          "end_lat",
+          "end_lng",
+          "cust_id",
+          "bike_number",
+          "coupon_name"
+        ]
+      }
+    ]
+  },
+  {
+    "file": "2024_07.xlsx",
+    "sheets": [
+      {
+        "name": "nextbike-Rentals - All Rentals ",
+        "rows": 390424,
+        "columns": [
+          "uid",
+          "start_time",
+          "end_time",
+          "duration",
+          "start_place_id",
+          "end_place_id",
+          "start_lat",
+          "start_lng",
+          "end_lat",
+          "end_lng",
+          "cust_id",
+          "bike_number",
+          "coupon_name"
+        ]
+      }
+    ]
+  },
+  {
+    "file": "2024_08.xlsx",
+    "sheets": [
+      {
+        "name": "nextbike-Rentals - All Rentals ",
+        "rows": 399235,
+        "columns": [
+          "uid",
+          "start_time",
+          "end_time",
+          "duration",
+          "start_place_id",
+          "end_place_id",
+          "start_lat",
+          "start_lng",
+          "end_lat",
+          "end_lng",
+          "cust_id",
+          "bike_number",
+          "coupon_name"
+        ]
+      }
+    ]
+  },
+  {
+    "file": "2024_09.xlsx",
+    "sheets": [
+      {
+        "name": "nextbike-Rentals - All Rentals ",
+        "rows": 381755,
+        "columns": [
+          "uid",
+          "start_time",
+          "end_time",
+          "duration",
+          "start_place_id",
+          "end_place_id",
+          "start_lat",
+          "start_lng",
+          "end_lat",
+          "end_lng",
+          "cust_id",
+          "bike_number",
+          "coupon_name"
+        ]
+      }
+    ]
+  },
+  {
+    "file": "2024_10.xlsx",
+    "sheets": [
+      {
+        "name": "nextbike-Rentals - All Rentals ",
+        "rows": 299162,
+        "columns": [
+          "uid",
+          "start_time",
+          "end_time",
+          "duration",
+          "start_place_id",
+          "end_place_id",
+          "start_lat",
+          "start_lng",
+          "end_lat",
+          "end_lng",
+          "cust_id",
+          "bike_id",
+          "coupon_name"
+        ]
+      }
+    ]
+  },
+  {
+    "file": "2024_11.xlsx",
+    "sheets": [
+      {
+        "name": "nextbike-Rentals - All Rentals ",
+        "rows": 187109,
+        "columns": [
+          "uid",
+          "start_time",
+          "end_time",
+          "duration",
+          "start_place_id",
+          "end_place_id",
+          "start_lat",
+          "start_lng",
+          "end_lat",
+          "end_lng",
+          "cust_id",
+          "bike_id",
+          "coupon_name"
+        ]
+      }
+    ]
+  },
+  {
+    "file": "2024_12.xlsx",
+    "sheets": [
+      {
+        "name": "nextbike-Rentals - All Rentals ",
+        "rows": 128744,
+        "columns": [
+          "uid",
+          "start_time",
+          "end_time",
+          "duration",
+          "start_place_id",
+          "end_place_id",
+          "start_lat",
+          "start_lng",
+          "end_lat",
+          "end_lng",
+          "cust_id",
+          "bike_id",
+          "coupon_name"
+        ]
+      }
+    ]
+  },
+  {
+    "file": "2025_01.xlsx",
+    "sheets": [
+      {
+        "name": "nextbike-Rentals - All Rentals ",
+        "rows": 127122,
+        "columns": [
+          "uid",
+          "start_time",
+          "end_time",
+          "duration",
+          "start_place_id",
+          "end_place_id",
+          "start_lat",
+          "start_lng",
+          "end_lat",
+          "end_lng",
+          "cust_id",
+          "bike_id",
+          "coupon_name"
+        ]
+      }
+    ]
+  },
+  {
+    "file": "2025_02.xlsx",
+    "sheets": [
+      {
+        "name": "nextbike-Rentals - All Rentals ",
+        "rows": 123689,
+        "columns": [
+          "uid",
+          "start_time",
+          "end_time",
+          "duration",
+          "start_place_id",
+          "end_place_id",
+          "start_lat",
+          "start_lng",
+          "end_lat",
+          "end_lng",
+          "cust_id",
+          "bike_id",
+          "coupon_name"
+        ]
+      }
+    ]
+  },
+  {
+    "file": "2025_03.xlsx",
+    "sheets": [
+      {
+        "name": "nextbike-Rentals - All Rentals ",
+        "rows": 213570,
+        "columns": [
+          "uid",
+          "start_time",
+          "end_time",
+          "duration",
+          "start_place_id",
+          "end_place_id",
+          "start_lat",
+          "start_lng",
+          "end_lat",
+          "end_lng",
+          "cust_id",
+          "bike_id",
+          "coupon_name"
+        ]
+      }
+    ]
+  },
+  {
+    "file": "2025_04.xlsx",
+    "sheets": [
+      {
+        "name": "nextbike-Rentals - All Rentals ",
+        "rows": 308987,
+        "columns": [
+          "uid",
+          "start_time",
+          "end_time",
+          "duration",
+          "start_place_id",
+          "end_place_id",
+          "start_lat",
+          "start_lng",
+          "end_lat",
+          "end_lng",
+          "cust_id",
+          "bike_id",
+          "coupon_name"
+        ]
+      }
+    ]
+  },
+  {
+    "file": "2025_05.xlsx",
+    "sheets": [
+      {
+        "name": "nextbike-Rentals - All Rentals ",
+        "rows": 327004,
+        "columns": [
+          "uid",
+          "start_time",
+          "end_time",
+          "duration",
+          "start_place_id",
+          "end_place_id",
+          "start_lat",
+          "start_lng",
+          "end_lat",
+          "end_lng",
+          "cust_id",
+          "bike_id",
+          "coupon_name"
+        ]
+      }
+    ]
+  },
+  {
+    "file": "2025_06.xlsx",
+    "sheets": [
+      {
+        "name": "nextbike-Rentals - All Rentals ",
+        "rows": 375543,
+        "columns": [
+          "uid",
+          "start_time",
+          "end_time",
+          "duration",
+          "start_place_id",
+          "end_place_id",
+          "start_lat",
+          "start_lng",
+          "end_lat",
+          "end_lng",
+          "cust_id",
+          "bike_id",
+          "coupon_name"
+        ]
+      }
+    ]
+  },
+  {
+    "file": "2025_07.xlsx",
+    "sheets": [
+      {
+        "name": "nextbike-Rentals - All Rentals ",
+        "rows": 336246,
+        "columns": [
+          "uid",
+          "start_time",
+          "end_time",
+          "duration",
+          "start_place_id",
+          "end_place_id",
+          "start_lat",
+          "start_lng",
+          "end_lat",
+          "end_lng",
+          "cust_id",
+          "bike_id",
+          "coupon_name"
+        ]
+      }
+    ]
+  },
+  {
+    "file": "2025_08.xlsx",
+    "sheets": [
+      {
+        "name": "nextbike-Rentals - All Rentals ",
+        "rows": 311733,
+        "columns": [
+          "uid",
+          "start_time",
+          "end_time",
+          "duration",
+          "start_place_id",
+          "end_place_id",
+          "start_lat",
+          "start_lng",
+          "end_lat",
+          "end_lng",
+          "cust_id",
+          "bike_id",
+          "coupon_name"
+        ]
+      }
+    ]
+  },
+  {
+    "file": "2025_09.xlsx",
+    "sheets": [
+      {
+        "name": "nextbike-MOL Bubi rentals-2025-",
+        "rows": 332138,
+        "columns": [
+          "uid",
+          "start_time",
+          "end_time",
+          "duration",
+          "start_place_id",
+          "end_place_id",
+          "start_lat",
+          "start_lng",
+          "end_lat",
+          "end_lng",
+          "cust_id",
+          "bike_name",
+          "coupon_name"
+        ]
+      }
+    ]
+  },
+  {
+    "file": "2025_10.xlsx",
+    "sheets": [
+      {
+        "name": "nextbike-MOL Bubi rentals-2025-",
+        "rows": 235474,
+        "columns": [
+          "uid",
+          "start_time",
+          "end_time",
+          "duration",
+          "start_place_id",
+          "end_place_id",
+          "start_lat",
+          "start_lng",
+          "end_lat",
+          "end_lng",
+          "cust_id",
+          "bike_name",
+          "coupon_name"
+        ]
+      }
+    ]
+  },
+  {
+    "file": "2025_11.xlsx",
+    "sheets": [
+      {
+        "name": "nextbike-MOL Bubi rentals-2025-",
+        "rows": 148443,
+        "columns": [
+          "uid",
+          "start_time",
+          "end_time",
+          "duration",
+          "start_place_id",
+          "end_place_id",
+          "start_lat",
+          "start_lng",
+          "end_lat",
+          "end_lng",
+          "cust_id",
+          "bike_name",
+          "coupon_name"
+        ]
+      }
+    ]
+  },
+  {
+    "file": "2025_12.xlsx",
+    "sheets": [
+      {
+        "name": "nextbike-Rentals - All Rentals ",
+        "rows": 87798,
+        "columns": [
+          "uid",
+          "start_time",
+          "end_time",
+          "duration",
+          "start_place_id",
+          "end_place_id",
+          "start_lat",
+          "start_lng",
+          "end_lat",
+          "end_lng",
+          "cust_id",
+          "bike_name",
+          "coupon_name"
+        ]
+      }
+    ]
+  }
+]

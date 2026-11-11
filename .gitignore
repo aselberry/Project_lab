@@ -1,0 +1,7 @@
+.venv/
+data/raw/
+materials/*pdf
+materials/*docx
+materials/email_threads.json
+output/duplicate_index.sqlite
+__pycache__/

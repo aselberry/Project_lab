@@ -1,0 +1,53 @@
+{
+  "start": "2022-01-01",
+  "end": "2024-12-31",
+  "days": 1096,
+  "raw_rows": 9959350,
+  "retained_trips": 9959348,
+  "excluded_invalid": 2,
+  "missing_pass": 1,
+  "annual": [
+    {
+      "year": "2022",
+      "trips": 2910770,
+      "change_pct": NaN,
+      "Annual pass": 321347,
+      "Annual pass share": 0.11039931014817385,
+      "Monthly pass": 2290396,
+      "Monthly pass share": 0.7868694537871422,
+      "PAYG": 251995,
+      "PAYG share": 0.08657331221635513,
+      "Other products or missing": 47032,
+      "Other products or missing share": 0.016157923848328794
+    },
+    {
+      "year": "2023",
+      "trips": 3400329,
+      "change_pct": 16.81888297598231,
+      "Annual pass": 852918,
+      "Annual pass share": 0.25083396341942205,
+      "Monthly pass": 2134115,
+      "Monthly pass share": 0.6276201508736361,
+      "PAYG": 329275,
+      "PAYG share": 0.09683621790714957,
+      "Other products or missing": 84021,
+      "Other products or missing share": 0.024709667799792313
+    },
+    {
+      "year": "2024",
+      "trips": 3648249,
+      "change_pct": 7.291059188684379,
+      "Annual pass": 835325,
+      "Annual pass share": 0.22896600533571038,
+      "Monthly pass": 2410809,
+      "Monthly pass share": 0.6608126254540192,
+      "PAYG": 322854,
+      "PAYG share": 0.08849560432963868,
+      "Other products or missing": 79261,
+      "Other products or missing share": 0.021725764880631777
+    }
+  ],
+  "observed_origin_first": 156,
+  "observed_origin_last": 219,
+  "checks": "PASS: 36 files, complete date presence, annual/monthly/daily reconciliation, shares sum to one"
+}

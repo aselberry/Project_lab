@@ -1,0 +1,72 @@
+[
+  {
+    "file": "2026_01.xlsx",
+    "rows": 32425,
+    "first_start": "2026-01-01 00:14:18",
+    "last_start": "2026-01-31 23:59:16",
+    "eligible": false,
+    "reason": "after supervisor cutoff 2025-12-24",
+    "columns": [
+      "uid",
+      "start_time",
+      "end_time",
+      "duration",
+      "start_place_id",
+      "end_place_id",
+      "start_lat",
+      "start_lng",
+      "end_lat",
+      "end_lng",
+      "cust_id",
+      "bike_name",
+      "coupon_name"
+    ]
+  },
+  {
+    "file": "2026_02.xlsx",
+    "rows": 55994,
+    "first_start": "2026-02-01 00:01:52",
+    "last_start": "2026-02-28 23:59:47",
+    "eligible": false,
+    "reason": "after supervisor cutoff 2025-12-24",
+    "columns": [
+      "uid",
+      "start_time",
+      "end_time",
+      "duration",
+      "start_place_id",
+      "end_place_id",
+      "start_lat",
+      "start_lng",
+      "end_lat",
+      "end_lng",
+      "cust_id",
+      "bike_id",
+      "bike_name",
+      "coupon_name"
+    ]
+  },
+  {
+    "file": "2026_03.xlsx",
+    "rows": 17607,
+    "first_start": "2026-03-01 00:01:34",
+    "last_start": "2026-03-06 04:47:48",
+    "eligible": false,
+    "reason": "after supervisor cutoff 2025-12-24",
+    "columns": [
+      "uid",
+      "start_time",
+      "end_time",
+      "duration",
+      "start_place_id",
+      "end_place_id",
+      "start_lat",
+      "start_lng",
+      "end_lat",
+      "end_lng",
+      "cust_id",
+      "bike_number",
+      "coupon_name"
+    ]
+  }
+]

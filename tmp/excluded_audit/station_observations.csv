@@ -1,0 +1,2216 @@
+code,label,first_observed,last_observed,records,file,side
+0101,0101-Batthyány tér,2026-01-01,2026-01-31,370,2026_01.xlsx,start
+0102,0102-Szilágyi Dezső tér,2026-01-01,2026-01-31,169,2026_01.xlsx,start
+0103,0103-Clark Ádám tér,2026-01-01,2026-01-31,195,2026_01.xlsx,start
+0104,0104-Döbrentei tér,2026-01-01,2026-01-31,153,2026_01.xlsx,start
+0105,0105-Déli pályaudvar,2026-01-01,2026-01-31,183,2026_01.xlsx,start
+0106,0106-Krisztina tér,2026-01-01,2026-01-31,195,2026_01.xlsx,start
+0107,0107-Alkotás utca - Márvány utca,2026-01-01,2026-01-31,50,2026_01.xlsx,start
+0201,0201-Margit híd - Buda,2026-01-01,2026-01-31,259,2026_01.xlsx,start
+0202,0202-Horvát utca,2026-01-01,2026-01-31,124,2026_01.xlsx,start
+0203,0203-Bem József tér,2026-01-01,2026-01-31,111,2026_01.xlsx,start
+0204,0204-Széna tér,2026-01-01,2026-01-31,107,2026_01.xlsx,start
+0205,0205-Császár - Komjádi Uszoda,2026-01-01,2026-01-30,150,2026_01.xlsx,start
+0206,0206-Fény utcai piac,2026-01-01,2026-01-31,72,2026_01.xlsx,start
+0207,0207-Mechwart liget,2026-01-01,2026-01-31,95,2026_01.xlsx,start
+0208,0208-Millenáris park - Fény utca,2026-01-01,2026-01-29,36,2026_01.xlsx,start
+0209,0209-Margit körút - Tölgyfa utca,2026-01-01,2026-01-31,93,2026_01.xlsx,start
+0210,0210-Széll Kálmán tér,2026-01-01,2026-01-31,129,2026_01.xlsx,start
+0211,0211-Csalogány utca - Medve utca,2026-01-02,2026-01-31,160,2026_01.xlsx,start
+0212,0212-Zsigmond tér,2026-01-01,2026-01-31,73,2026_01.xlsx,start
+0213,0213-Millenáris,2026-01-02,2026-01-30,26,2026_01.xlsx,start
+0301,0301-Kolosy tér,2026-01-01,2026-01-30,75,2026_01.xlsx,start
+0302,0302-Szépvölgyi út H,2026-01-01,2026-01-30,101,2026_01.xlsx,start
+0303,0303-Bécsi út - Óbudai Egyetem,2026-01-01,2026-01-31,44,2026_01.xlsx,start
+0304,0304-Lajos utca - Nagyszombat utca,2026-01-01,2026-01-31,78,2026_01.xlsx,start
+0305,0305-Szent Margit Kórház,2026-01-02,2026-01-31,35,2026_01.xlsx,start
+0306,0306-Kiscelli utca - Zápor utca,2026-01-01,2026-01-31,74,2026_01.xlsx,start
+0307,0307-Szentlélek tér H,2026-01-01,2026-01-31,69,2026_01.xlsx,start
+0308,0308-Flórián tér,2026-01-01,2026-01-30,58,2026_01.xlsx,start
+0309,0309-Tímár utca H,2026-01-01,2026-01-31,56,2026_01.xlsx,start
+0310,0310-Kiscelli utca - Pacsirtamező utca,2026-01-05,2026-01-31,37,2026_01.xlsx,start
+0311,0311-Kórház utca - Polgár utca,2026-01-01,2026-01-29,24,2026_01.xlsx,start
+0312,0312-Szőlő utca - Vörösvári út,2026-01-01,2026-01-31,40,2026_01.xlsx,start
+0313,0313-Óbudai rendelőintézet,2026-01-03,2026-01-29,24,2026_01.xlsx,start
+0314,0314-Bécsi út - Vörösvári út,2026-01-01,2026-01-31,27,2026_01.xlsx,start
+0315,0315-Raktár utca - Szentendrei út,2026-01-01,2026-01-28,37,2026_01.xlsx,start
+0501,0501-Szent István körút - Vígszínház,2026-01-01,2026-01-31,143,2026_01.xlsx,start
+0502,0502-Szalay utca - Falk Miksa utca,2026-01-01,2026-01-31,146,2026_01.xlsx,start
+0503,0503-Bajcsy-Zsilinszky út - Kálmán Imre utca,2026-01-01,2026-01-30,127,2026_01.xlsx,start
+0504,0504-Vécsey utca,2026-01-01,2026-01-31,186,2026_01.xlsx,start
+0505,0505-Podmaniczky tér,2026-01-01,2026-01-31,228,2026_01.xlsx,start
+0506,0506-Szabadság tér,2026-01-01,2026-01-31,196,2026_01.xlsx,start
+0507,0507-Akadémia,2026-01-01,2026-01-31,201,2026_01.xlsx,start
+0508,0508-Erzsébet tér,2026-01-01,2026-01-31,161,2026_01.xlsx,start
+0509,0509-Eötvös tér,2026-01-01,2026-01-31,46,2026_01.xlsx,start
+0511,0511-Vigadó tér,2026-01-01,2026-01-31,142,2026_01.xlsx,start
+0512,0512-Vitkovics Mihály utca - Városház utca,2026-01-01,2026-01-30,145,2026_01.xlsx,start
+0513,0513-Március 15. tér,2026-01-01,2026-01-31,92,2026_01.xlsx,start
+0514,0514-Károlyi utca,2026-01-01,2026-01-31,158,2026_01.xlsx,start
+0515,0515-Fővám tér,2026-01-01,2026-01-31,226,2026_01.xlsx,start
+0516,0516-Ferenciek tere,2026-01-01,2026-01-31,184,2026_01.xlsx,start
+0517,0517-Városháza Park,2026-01-01,2026-01-31,131,2026_01.xlsx,start
+0518,0518-Deák tér,2026-01-02,2026-01-30,92,2026_01.xlsx,start
+0601,0601-Teréz körút - Király utca,2026-01-01,2026-01-31,72,2026_01.xlsx,start
+0602,0602-Hősök tere,2026-01-01,2026-01-31,98,2026_01.xlsx,start
+0603,0603-Nyugati pályaudvar,2026-01-01,2026-01-31,280,2026_01.xlsx,start
+0604,0604-Kodály körönd,2026-01-01,2026-01-31,143,2026_01.xlsx,start
+0605,0605-Teréz körút - Szondi utca,2026-01-02,2026-01-29,20,2026_01.xlsx,start
+0606,0606-Lövölde tér,2026-01-01,2026-01-31,212,2026_01.xlsx,start
+0607,0607-Oktogon,2026-01-01,2026-01-31,215,2026_01.xlsx,start
+0608,0608-Jókai utca - Zichy Jenő utca,2026-01-07,2026-01-30,14,2026_01.xlsx,start
+0609,0609-Andrássy út - Nagymező utca,2026-01-01,2026-01-31,139,2026_01.xlsx,start
+0610,0610-Andrássy út - Káldy Gyula utca,2026-01-02,2026-01-29,30,2026_01.xlsx,start
+0611,0611-Nyugati tér,2026-01-05,2026-01-28,6,2026_01.xlsx,start
+0612,0612-Városligeti fasor - Dózsa György út,2026-01-01,2026-01-30,118,2026_01.xlsx,start
+0613,0613-Ferdinánd híd - Podmaniczky utca,2026-01-01,2026-01-30,51,2026_01.xlsx,start
+0614,0614-Westend,2026-01-02,2026-01-31,39,2026_01.xlsx,start
+0615,0615-Pullman Hotel - Nagymező utca,2026-01-03,2026-01-31,27,2026_01.xlsx,start
+0616,0616-Hunyadi tér,2026-01-01,2026-01-29,15,2026_01.xlsx,start
+0617,0617-Nyugati pályaudvar M (Podmaniczky utca),2026-01-02,2026-01-31,88,2026_01.xlsx,start
+0618,0618-Szondi utca – Izabella utca,2026-01-02,2026-01-28,15,2026_01.xlsx,start
+0619,0619-Szondi utca – Bajza utca,2026-01-01,2026-01-31,160,2026_01.xlsx,start
+0620,0620-Westend - Balzac utca,2026-01-02,2026-01-31,132,2026_01.xlsx,start
+0701,0701-Gozsdu udvar,2026-01-02,2026-01-31,118,2026_01.xlsx,start
+0702,0702-Dózsa György út - Dembinszky utca,2026-01-01,2026-01-31,287,2026_01.xlsx,start
+0703,0703-Garay tér,2026-01-01,2026-01-31,212,2026_01.xlsx,start
+0704,0704-Klauzál tér,2026-01-01,2026-01-31,156,2026_01.xlsx,start
+0705,0705-Erzsébet körút - Wesselényi utca,2026-01-01,2026-01-30,141,2026_01.xlsx,start
+0706,0706-Rózsák tere,2026-01-01,2026-01-31,163,2026_01.xlsx,start
+0707,0707-Kéthly Anna tér,2026-01-01,2026-01-30,150,2026_01.xlsx,start
+0708,0708-Wesselényi utca - Síp utca,2026-01-01,2026-01-31,171,2026_01.xlsx,start
+0709,0709-Rumbach Sebestyén utca - BKK,2026-01-02,2026-01-31,193,2026_01.xlsx,start
+0710,0710-Almássy tér,2026-01-01,2026-01-31,182,2026_01.xlsx,start
+0711,0711-Bethlen Gábor tér,2026-01-01,2026-01-31,236,2026_01.xlsx,start
+0712,0712-Károly körút (Astoria M) - Zsinagóga,2026-01-01,2026-01-31,97,2026_01.xlsx,start
+0801,0801-Gyulai Pál utca - Rákóczi út,2026-01-01,2026-01-31,103,2026_01.xlsx,start
+0802,0802-Astoria,2026-01-01,2026-01-31,237,2026_01.xlsx,start
+0804,0804-Rákóczi tér,2026-01-01,2026-01-31,219,2026_01.xlsx,start
+0805,0805-Bródy Sándor utca - Múzeum körút,2026-01-01,2026-01-31,99,2026_01.xlsx,start
+0806,0806-József körút - Baross utca,2026-01-01,2026-01-31,282,2026_01.xlsx,start
+0807,0807-Mikszáth Kálmán tér,2026-01-01,2026-01-31,189,2026_01.xlsx,start
+0808,0808-Keleti pályaudvar,2026-01-01,2026-01-31,350,2026_01.xlsx,start
+0809,0809-Blaha Lujza tér M,2026-01-01,2026-01-31,332,2026_01.xlsx,start
+0810,0810-Horváth Mihály tér,2026-01-01,2026-01-31,172,2026_01.xlsx,start
+0811,0811-II. János Pál Pápa tér M,2026-01-01,2026-01-31,270,2026_01.xlsx,start
+0812,0812-Corvin sétány,2026-01-01,2026-01-31,491,2026_01.xlsx,start
+0813,0813-Semmelweis Klinikák M,2026-01-01,2026-01-31,418,2026_01.xlsx,start
+0814,0814-Tömő utca - Illés utca,2026-01-01,2026-01-31,184,2026_01.xlsx,start
+0815,0815-Diószegi Sámuel utca - Elnök utca,2026-01-02,2026-01-31,73,2026_01.xlsx,start
+0816,0816-Szenes Iván tér,2026-01-05,2026-01-30,48,2026_01.xlsx,start
+0817,0817-Nagyvárad tér M - NKE,2026-01-01,2026-01-31,145,2026_01.xlsx,start
+0818,0818-Ludovika tér,2026-01-02,2026-01-29,79,2026_01.xlsx,start
+0819,0819-Mátyás tér,2026-01-01,2026-01-31,211,2026_01.xlsx,start
+0820,0820-Teleki László tér,2026-01-01,2026-01-31,153,2026_01.xlsx,start
+0821,0821-Kálvária tér,2026-01-01,2026-01-31,164,2026_01.xlsx,start
+0822,0822-Szigony utca - Práter utca,2026-01-01,2026-01-31,323,2026_01.xlsx,start
+0823,0823-Bródy Sándor utca - Horánszky utca,2026-01-01,2026-01-31,140,2026_01.xlsx,start
+0824,0824-Blaha Lujza tér M - Márkus Emília utca,2026-01-01,2026-01-31,43,2026_01.xlsx,start
+0825,0825-Orczy tér,2026-01-03,2026-01-31,56,2026_01.xlsx,start
+0826,0826-Arena Mall bevásárlóközpont,2026-01-01,2026-01-31,75,2026_01.xlsx,start
+0901,0901-Markusovszky tér,2026-01-01,2026-01-31,165,2026_01.xlsx,start
+0902,0902-Üllői út - Ferenc Körút,2026-01-01,2026-01-31,251,2026_01.xlsx,start
+0903,0903-Corvinus Egyetem,2026-01-02,2026-01-31,208,2026_01.xlsx,start
+0904,0904-Boráros tér,2026-01-01,2026-01-31,158,2026_01.xlsx,start
+0905,0905-Kálvin tér,2026-01-01,2026-01-31,348,2026_01.xlsx,start
+0906,0906-Ferenc tér,2026-01-01,2026-01-31,300,2026_01.xlsx,start
+0907,0907-SOTE - Vendel utca,2026-01-02,2026-01-31,185,2026_01.xlsx,start
+0908,0908-Bakáts tér,2026-01-01,2026-01-30,187,2026_01.xlsx,start
+0909,0909-MÜPA-Nemzeti Színház H,2026-01-01,2026-01-31,132,2026_01.xlsx,start
+0910,0910-Népliget M (buszpályaudvar),2026-01-02,2026-01-31,50,2026_01.xlsx,start
+0911,0911-Ráday utca - Kinizsi utca,2026-01-01,2026-01-31,302,2026_01.xlsx,start
+0912,0912-Tóth Kálmán utca - Soroksári út,2026-01-01,2026-01-30,120,2026_01.xlsx,start
+0913,0913-Ecseri út M,2026-01-04,2026-01-31,24,2026_01.xlsx,start
+0914,0914-Pöttyös utca M,2026-01-02,2026-01-30,59,2026_01.xlsx,start
+0915,0915-Haller utca - Tűzoltó utca,2026-01-01,2026-01-31,82,2026_01.xlsx,start
+0916,0916-Ferencváros vasútállomás - Fék utca,2026-01-03,2026-01-31,41,2026_01.xlsx,start
+0917,0917-Kerekerdő Park,2026-01-01,2026-01-31,375,2026_01.xlsx,start
+0918,0918-Liliom utca - Tűzoltó utca,2026-01-01,2026-01-31,183,2026_01.xlsx,start
+0919,0919-Nagyvárad tér M - Vágóhíd utca,2026-01-02,2026-01-31,41,2026_01.xlsx,start
+0920,0920-Budapest Park,2026-01-01,2026-01-31,50,2026_01.xlsx,start
+0921,0921-Mester utca - Ferenc körút,2026-01-01,2026-01-31,168,2026_01.xlsx,start
+0922,0922-Haller utca – Mester utca,2026-01-02,2026-01-31,120,2026_01.xlsx,start
+0923,0923-Nádasdy utca (játszótér),2026-01-01,2026-01-31,155,2026_01.xlsx,start
+0924,0924-Haller utca - Soroksári út,2026-01-01,2026-01-31,154,2026_01.xlsx,start
+0925,0925-K&H Bank székház - Lechner Ödön fasor,2026-01-02,2026-01-30,77,2026_01.xlsx,start
+0926,0926-Metrodom - Vaskapu utca,2026-01-01,2026-01-31,70,2026_01.xlsx,start
+1101,1101-Szent Gellért tér,2026-01-01,2026-01-31,323,2026_01.xlsx,start
+1102,1102-Műegyetem,2026-01-03,2026-01-31,47,2026_01.xlsx,start
+1103,1103-Gárdonyi tér,2026-01-01,2026-01-31,208,2026_01.xlsx,start
+1104,1104-Petőfi híd - Buda,2026-01-01,2026-01-31,180,2026_01.xlsx,start
+1105,1105-Kőrösy József utca,2026-01-01,2026-01-31,131,2026_01.xlsx,start
+1106,1106-Budafoki út - Schönherz Kollégium,2026-01-01,2026-01-31,143,2026_01.xlsx,start
+1107,1107-Móricz Zsigmond körtér,2026-01-01,2026-01-31,299,2026_01.xlsx,start
+1108,1108-Pázmány Péter sétány - ELTE,2026-01-01,2026-01-30,293,2026_01.xlsx,start
+1109,1109-Újbuda-központ M,2026-01-01,2026-01-31,161,2026_01.xlsx,start
+1110,1110-Villányi út - Tas vezér utca,2026-01-02,2026-01-30,76,2026_01.xlsx,start
+1111,1111-Kosztolányi Dezső tér,2026-01-01,2026-01-31,165,2026_01.xlsx,start
+1112,1112-Bertalan Lajos utca - Stoczek utca,2026-01-01,2026-01-31,101,2026_01.xlsx,start
+1113,1113-Villányi út - Karolina út,2026-01-01,2026-01-31,58,2026_01.xlsx,start
+1114,1114-Bertalan Lajos utca - Műegyetem rakpart,2026-01-02,2026-01-31,75,2026_01.xlsx,start
+1115,"1115-Műegyetem, Q épület",2026-01-01,2026-01-31,213,2026_01.xlsx,start
+1116,1116-Egry József utca,2026-01-02,2026-01-30,35,2026_01.xlsx,start
+1117,1117-Műegyetem rakpart – R épület,2026-01-01,2026-01-29,47,2026_01.xlsx,start
+1118,1118-Pázmány Péter sétány - Északi tömb,2026-01-02,2026-01-30,62,2026_01.xlsx,start
+1119,1119-Infopark - aluljáró,2026-01-01,2026-01-31,200,2026_01.xlsx,start
+1120,1120-Budapart Gate,2026-01-01,2026-01-31,169,2026_01.xlsx,start
+1121,1121-Csóka utca - Bogyó utca,2026-01-02,2026-01-31,113,2026_01.xlsx,start
+1122,1122-Szent Gellért-templom,2026-01-01,2026-01-29,32,2026_01.xlsx,start
+1123,1123-Karolina út - Tétényi út,2026-01-01,2026-01-30,103,2026_01.xlsx,start
+1124,1124-Vahot utca - Wartha Vince utca,2026-01-03,2026-01-31,49,2026_01.xlsx,start
+1125,1125-Bikás park M,2026-01-01,2026-01-31,130,2026_01.xlsx,start
+1126,1126-Szent Imre Kórház,2026-01-02,2026-01-30,44,2026_01.xlsx,start
+1127,1127-Fraknó utca - Bánk Bán utca,2026-01-01,2026-01-31,37,2026_01.xlsx,start
+1128,1128-Csonka János tér,2026-01-01,2026-01-31,102,2026_01.xlsx,start
+1129,1129-Bogdánfy utca - Neumann János utca,2026-01-01,2026-01-31,133,2026_01.xlsx,start
+1130,1130-Hauszmann Alajos utca - Fehérvári út,2026-01-01,2026-01-29,82,2026_01.xlsx,start
+1131,1131-Kelenföld vasútállomás M (Etele tér),2026-01-01,2026-01-31,300,2026_01.xlsx,start
+1132,1132-Budafoki út - Karinthy Frigyes út,2026-01-01,2026-01-31,124,2026_01.xlsx,start
+1133,1133-Vincellér utca - Bocskai út,2026-01-01,2026-01-31,102,2026_01.xlsx,start
+1134,1134-Hengermalom út – Budafoki út,2026-01-01,2026-01-31,148,2026_01.xlsx,start
+1135,1135-Hauszmann Alajos utca - Szerémi út,2026-01-01,2026-01-30,66,2026_01.xlsx,start
+1136,1136-Etele út - Fehérvári út,2026-01-01,2026-01-31,69,2026_01.xlsx,start
+1137,1137-Kopaszi-gát,2026-01-01,2026-01-31,60,2026_01.xlsx,start
+1138,1138-E.ON - Hengermalom út,2026-01-01,2026-01-31,65,2026_01.xlsx,start
+1139,1139-Bornemissza tér,2026-01-01,2026-01-30,44,2026_01.xlsx,start
+1141,1141-Barázda utca,2026-01-02,2026-01-30,84,2026_01.xlsx,start
+1142,1142-Kalotaszeg utca,2026-01-01,2026-01-31,100,2026_01.xlsx,start
+1201,1201-BAH csomópont,2026-01-01,2026-01-29,33,2026_01.xlsx,start
+1202,1202-MOM Park,2026-01-01,2026-01-31,73,2026_01.xlsx,start
+1203,1203-Csörsz utca - MOM Kulturális Központ,2026-01-03,2026-01-28,17,2026_01.xlsx,start
+1204,1204-Városmajor - Nyúl utca,2026-01-01,2026-01-31,15,2026_01.xlsx,start
+1205,1205-Szilágyi Erzsébet fasor - Fogaskerekű,2026-01-05,2026-01-29,12,2026_01.xlsx,start
+1206,1206-Szent János Kórház,2026-01-01,2026-01-31,74,2026_01.xlsx,start
+1301,1301-Jászai Mari tér,2026-01-01,2026-01-31,392,2026_01.xlsx,start
+1302,1302-Szent István park,2026-01-01,2026-01-31,155,2026_01.xlsx,start
+1303,1303-Váci út - Victor Hugo utca,2026-01-01,2026-01-31,127,2026_01.xlsx,start
+1304,1304-Margitsziget,2026-01-01,2026-01-31,199,2026_01.xlsx,start
+1305,1305-Pannónia utca - Raoul Wallenberg utca,2026-01-01,2026-01-31,116,2026_01.xlsx,start
+1306,1306-Váci út-Bulcsú utca,2026-01-01,2026-01-31,226,2026_01.xlsx,start
+1307,1307-Dózsa György út M,2026-01-01,2026-01-31,164,2026_01.xlsx,start
+1308,1308-Hajós Alfréd Uszoda,2026-01-01,2026-01-31,349,2026_01.xlsx,start
+1309,1309-Palatinus Strand,2026-01-01,2026-01-31,142,2026_01.xlsx,start
+1310,1310-Zenélőkút,2026-01-01,2026-01-31,129,2026_01.xlsx,start
+1311,1311-Duna Aréna,2026-01-01,2026-01-31,152,2026_01.xlsx,start
+1312,1312-Forgách utca M,2026-01-01,2026-01-31,104,2026_01.xlsx,start
+1313,1313-Göncz Árpád Városközpont,2026-01-01,2026-01-30,69,2026_01.xlsx,start
+1314,1314-Árpád-híd M-József Attila Színház,2026-01-01,2026-01-31,130,2026_01.xlsx,start
+1315,1315-Párkány utca - Viza utca,2026-01-01,2026-01-31,270,2026_01.xlsx,start
+1316,1316-Kárpát utca - Tisza utca,2026-01-01,2026-01-31,137,2026_01.xlsx,start
+1317,1317-Népfürdő utca - Dunavirág utca,2026-01-01,2026-01-31,167,2026_01.xlsx,start
+1318,1318-Gogol utca - Pozsonyi utca,2026-01-01,2026-01-31,156,2026_01.xlsx,start
+1319,1319-Váci út - Süllő utca,2026-01-02,2026-01-31,150,2026_01.xlsx,start
+1320,1320-Béke tér,2026-01-01,2026-01-31,144,2026_01.xlsx,start
+1321,1321-Kassák Lajos utca,2026-01-01,2026-01-31,225,2026_01.xlsx,start
+1322,1322-Rákosrendező vasútállomás,2026-01-01,2026-01-31,118,2026_01.xlsx,start
+1323,1323-Hajdú utca - Szegedi út,2026-01-01,2026-01-31,100,2026_01.xlsx,start
+1324,1324-Pap Károly utca,2026-01-01,2026-01-31,102,2026_01.xlsx,start
+1325,1325-EY - Váci út 20.,2026-01-01,2026-01-30,81,2026_01.xlsx,start
+1326,1326-Groupama Green Court – Kassák Lajos utca,2026-01-03,2026-01-31,75,2026_01.xlsx,start
+1327,1327-Spirál irodaház - Dózsa György út,2026-01-02,2026-01-31,138,2026_01.xlsx,start
+1328,1328-Lőportár utca - Kassák Lajos utca,2026-01-01,2026-01-31,86,2026_01.xlsx,start
+1401,1401-Széchenyi fürdő,2026-01-02,2026-01-31,45,2026_01.xlsx,start
+1402,1402-Vágány utca-Róbert Károly körút,2026-01-01,2026-01-31,60,2026_01.xlsx,start
+1403,1403-Városligeti Műjégpálya és Csónakázótó,2026-01-01,2026-01-31,97,2026_01.xlsx,start
+1404,1404-Olof Palme sétány - Dvořák sétány,2026-01-01,2026-01-30,125,2026_01.xlsx,start
+1405,1405-Zichy Géza utca – Ajtósi Dürer sor,2026-01-02,2026-01-30,75,2026_01.xlsx,start
+1406,1406-Egressy út - Stefánia út,2026-01-01,2026-01-30,66,2026_01.xlsx,start
+1407,1407-Stefánia út - Thököly út,2026-01-02,2026-01-31,68,2026_01.xlsx,start
+1408,1408-Zugló vasútállomás,2026-01-01,2026-01-30,68,2026_01.xlsx,start
+1409,1409-Kacsóh Pongrác út,2026-01-04,2026-01-31,49,2026_01.xlsx,start
+1410,1410-Papp László Budapest Sportaréna,2026-01-01,2026-01-30,165,2026_01.xlsx,start
+1411,1411-Reiner Frigyes park,2026-01-01,2026-01-31,165,2026_01.xlsx,start
+6001,6001-Teréz krt. 34 (Zichy),2026-01-08,2026-01-26,4,2026_01.xlsx,start
+6002,6002-Teréz krt. 1,2026-01-01,2026-01-26,21,2026_01.xlsx,start
+6003,6003-Teréz krt. 2 (Király),2026-01-01,2026-01-31,158,2026_01.xlsx,start
+6004,6004-Oktogon 1,2026-01-08,2026-01-15,4,2026_01.xlsx,start
+6005,6005-Oktogon 2,2026-01-07,2026-01-26,16,2026_01.xlsx,start
+6007,6007-Teréz krt. 7,2026-01-30,2026-01-30,1,2026_01.xlsx,start
+6008,6008-Teréz krt. 17,2026-01-08,2026-01-26,7,2026_01.xlsx,start
+6009,6009-Teréz krt. 23,2026-01-16,2026-01-31,6,2026_01.xlsx,start
+6010,6010-Teréz krt. 27,2026-01-02,2026-01-30,4,2026_01.xlsx,start
+6011,6011-Podmaniczky u. 22,2026-01-03,2026-01-31,20,2026_01.xlsx,start
+6012,6012-Teréz krt. 53,2026-01-01,2026-01-28,19,2026_01.xlsx,start
+6013,6013-Nyugati tér,2026-01-01,2026-01-28,55,2026_01.xlsx,start
+6014,6014-Teréz krt. 62,2026-01-26,2026-01-26,1,2026_01.xlsx,start
+6015,6015-Teréz krt. 58,2026-01-02,2026-01-19,4,2026_01.xlsx,start
+6016,6016-Teréz krt. 44,2026-01-04,2026-01-28,15,2026_01.xlsx,start
+6017,6017-Teréz krt. 24,2026-01-16,2026-01-26,7,2026_01.xlsx,start
+6018,6018-Teréz krt. 41,2026-01-02,2026-01-31,125,2026_01.xlsx,start
+6019,6019-Jókai utca 40,2026-01-12,2026-01-24,2,2026_01.xlsx,start
+6020,6020-Nyugati tér 1,2026-01-05,2026-01-31,9,2026_01.xlsx,start
+6021,6021-Bajcsy-Zsilinszky út 9,2026-01-02,2026-01-31,16,2026_01.xlsx,start
+6022,6022-Andrássy út 1,2026-01-10,2026-01-24,5,2026_01.xlsx,start
+6023,6023-Andrássy út 2,2026-01-15,2026-01-26,8,2026_01.xlsx,start
+6025,6025-Andrássy út 11,2026-01-02,2026-01-31,60,2026_01.xlsx,start
+6028,6028-Andrássy út 24,2026-01-23,2026-01-29,3,2026_01.xlsx,start
+6030,6030-Andrássy út 35,2026-01-02,2026-01-31,54,2026_01.xlsx,start
+6031,6031-Andrássy út 28,2026-01-06,2026-01-28,3,2026_01.xlsx,start
+6032,6032-Liszt Ferenc tér 12,2026-01-02,2026-01-25,6,2026_01.xlsx,start
+6033,6033-Andrássy út 44,2026-01-01,2026-01-29,10,2026_01.xlsx,start
+6034,6034-Bajcsy-Zsilinszky út 65 (nyugati),2026-01-01,2026-01-31,294,2026_01.xlsx,start
+6035,6035-Podmaniczky utca 5.,2026-01-13,2026-01-31,7,2026_01.xlsx,start
+6036,6036-Bajcsy-Zsilinszky út 21 (Ó utca),2026-01-30,2026-01-30,1,2026_01.xlsx,start
+6037,6037-Lázár utca 1,2026-01-28,2026-01-28,1,2026_01.xlsx,start
+6038,6038-Zichy Jenő u. 6,2026-01-27,2026-01-27,1,2026_01.xlsx,start
+6039,6039-Deák Ferenc tér 6,2026-01-01,2026-01-28,15,2026_01.xlsx,start
+6040,6040-Király utca 4,2026-01-04,2026-01-27,16,2026_01.xlsx,start
+6041,6041-Vasvári Pál utca 1,2026-01-01,2026-01-29,11,2026_01.xlsx,start
+6042,6042-Nagymező utca 2,2026-01-09,2026-01-29,4,2026_01.xlsx,start
+6043,6043-Hegedű u. 1/a,2026-01-01,2026-01-28,11,2026_01.xlsx,start
+6045,6045-Nagymező u. 12,2026-01-02,2026-01-31,5,2026_01.xlsx,start
+6046,6046-Nagymező u. 32,2026-01-07,2026-01-14,2,2026_01.xlsx,start
+6047,6047-Paulay Ede u. 12,2026-01-12,2026-01-27,4,2026_01.xlsx,start
+6048,6048-Ó utca 34.,2026-01-04,2026-01-26,4,2026_01.xlsx,start
+6049,6049-Zichy Jenő u. 31,2026-01-01,2026-01-31,65,2026_01.xlsx,start
+6050,6050-Dessewffy u. 19,2026-01-25,2026-01-30,5,2026_01.xlsx,start
+6051,6051-Király u. 20,2026-01-11,2026-01-23,3,2026_01.xlsx,start
+6052,6052-Székely Mihály utca 2,2026-01-02,2026-01-29,22,2026_01.xlsx,start
+6053,6053-Révay u. 26,2026-01-17,2026-01-31,6,2026_01.xlsx,start
+6054,6054-Dessewffy u. 2,2026-01-03,2026-01-26,8,2026_01.xlsx,start
+6055,6055-Bajcsy-Zsilinszky út 33,2026-01-14,2026-01-24,2,2026_01.xlsx,start
+6056,6056-Hajós u. 43,2026-01-03,2026-01-28,3,2026_01.xlsx,start
+6057,6057-Nagymező u. 41,2026-01-05,2026-01-14,5,2026_01.xlsx,start
+6058,6058-Székely Mihály u. 16,2026-01-27,2026-01-29,3,2026_01.xlsx,start
+6059,6059-Révay u. 16,2026-01-01,2026-01-01,1,2026_01.xlsx,start
+6061,6061-Ó utca 51,2026-01-02,2026-01-28,5,2026_01.xlsx,start
+6062,6062-Zichy Jenő utca 51,2026-01-01,2026-01-30,42,2026_01.xlsx,start
+6063,6063-Jókai utca 22,2026-01-06,2026-01-19,2,2026_01.xlsx,start
+6064,6064-Podmaniczky utca 21.,2026-01-07,2026-01-29,5,2026_01.xlsx,start
+6065,6065-Király u. 14,2026-01-02,2026-01-28,6,2026_01.xlsx,start
+6067,6067-Dessewffy u. 33,2026-01-20,2026-01-30,4,2026_01.xlsx,start
+6068,6068-Teréz krt. 11,2026-01-29,2026-01-29,1,2026_01.xlsx,start
+6069,6069-Révay utca 1,2026-01-16,2026-01-29,16,2026_01.xlsx,start
+6070,6070-Ó u. 12,2026-01-05,2026-01-31,3,2026_01.xlsx,start
+6071,6071-Lázár utca 7,2026-01-01,2026-01-10,7,2026_01.xlsx,start
+6072,6072-Bajcsy-Zsilinszky u. 59,2026-01-02,2026-01-23,6,2026_01.xlsx,start
+6074,6074-Hajós u. 14,2026-01-02,2026-01-31,12,2026_01.xlsx,start
+6077,6077-Dessewffy u. 36,2026-01-30,2026-01-30,1,2026_01.xlsx,start
+6079,6079-Dalszínház utca 2,2026-01-17,2026-01-22,3,2026_01.xlsx,start
+6080,6080-Nagymező u. 47,2026-01-01,2026-01-30,13,2026_01.xlsx,start
+6081,6081-Bajcsy-Zsilinszky út 47,2026-01-20,2026-01-30,4,2026_01.xlsx,start
+6083,6083-Zichy Jenő utca 2,2026-01-09,2026-01-21,3,2026_01.xlsx,start
+6084,6084-Oktogon 3,2026-01-02,2026-01-31,30,2026_01.xlsx,start
+6101,6101-Kármán utca 4,2026-01-01,2026-01-29,32,2026_01.xlsx,start
+6102,6102-Eötvös utca 53,2026-01-26,2026-01-26,2,2026_01.xlsx,start
+6103,6103-Eötvös utca 39,2026-01-01,2026-01-18,8,2026_01.xlsx,start
+6104,6104-Eötvös utca 21,2026-01-10,2026-01-27,3,2026_01.xlsx,start
+6106,6106-Szófia utca 8,2026-01-09,2026-01-28,7,2026_01.xlsx,start
+6107,6107-Király utca 74,2026-01-01,2026-01-31,19,2026_01.xlsx,start
+6108,6108-Andrássy út 61,2026-01-26,2026-01-26,1,2026_01.xlsx,start
+6109,6109-Csengery utca 48,2026-01-01,2026-01-31,54,2026_01.xlsx,start
+6111,6111-Király utca 82,2026-01-05,2026-01-30,13,2026_01.xlsx,start
+6112,6112-Vörösmarty utca 77,2026-01-02,2026-01-10,3,2026_01.xlsx,start
+6113,6113-Vörösmarty utca 63,2026-01-09,2026-01-11,3,2026_01.xlsx,start
+6115,6115-Andrássy út 67,2026-01-03,2026-01-31,7,2026_01.xlsx,start
+6116,6116-Vörösmarty utca 26,2026-01-20,2026-01-20,1,2026_01.xlsx,start
+6117,6117-Hunyadi tér 8,2026-01-13,2026-01-30,6,2026_01.xlsx,start
+6119,6119-Szondi utca 36,2026-01-01,2026-01-30,61,2026_01.xlsx,start
+6120,6120-Izabella utca 73,2026-01-31,2026-01-31,1,2026_01.xlsx,start
+6121,6121-Aradi utca 34,2026-01-05,2026-01-31,3,2026_01.xlsx,start
+6122,6122-Andrássy út 73,2026-01-16,2026-01-16,1,2026_01.xlsx,start
+6123,6123-Szófia utca 22,2026-01-08,2026-01-31,8,2026_01.xlsx,start
+6124,6124-Király utca 98,2026-01-01,2026-01-30,73,2026_01.xlsx,start
+6125,6125-Rózsa utca 98,2026-01-21,2026-01-26,7,2026_01.xlsx,start
+6126,6126-Szondi utca 35,2026-01-25,2026-01-29,4,2026_01.xlsx,start
+6127,6127-Rózsa utca 76,2026-01-03,2026-01-30,4,2026_01.xlsx,start
+6128,6128-Rózsa utca 66,2026-01-04,2026-01-30,11,2026_01.xlsx,start
+6129,6129-Andrássy út 77,2026-01-28,2026-01-28,1,2026_01.xlsx,start
+6134,6134-Szondi utca 44/a,2026-01-03,2026-01-12,3,2026_01.xlsx,start
+6135,6135-Szív utca 38,2026-01-03,2026-01-31,18,2026_01.xlsx,start
+6136,6136-Szív utca 28,2026-01-11,2026-01-25,3,2026_01.xlsx,start
+6137,6137-Andrássy út 81,2026-01-01,2026-01-29,15,2026_01.xlsx,start
+6138,6138-Szív utca 19,2026-01-02,2026-01-30,9,2026_01.xlsx,start
+6139,6139-Szív utca 9,2026-01-02,2026-01-28,6,2026_01.xlsx,start
+6140,6140-Lövölde tér 6,2026-01-02,2026-01-31,22,2026_01.xlsx,start
+6141,6141-Bajnok utca 33,2026-01-23,2026-01-23,1,2026_01.xlsx,start
+6142,6142-Bajnok utca 21,2026-01-17,2026-01-17,1,2026_01.xlsx,start
+6143,6143-Bajnok utca 9,2026-01-22,2026-01-24,3,2026_01.xlsx,start
+6144,6144-Bajnok utca 2/a,2026-01-24,2026-01-24,2,2026_01.xlsx,start
+6145,6145-Szinyei Merse Pál utca 36,2026-01-16,2026-01-28,3,2026_01.xlsx,start
+6146,6146-Szinyei Merse Pál utca 19,2026-01-02,2026-01-30,28,2026_01.xlsx,start
+6147,6147-Szinyei Merse Pál utca 7,2026-01-08,2026-01-31,10,2026_01.xlsx,start
+6149,6149-Benczúr utca 35/b,2026-01-28,2026-01-28,1,2026_01.xlsx,start
+6150,6150-Felső erdősor 20,2026-01-02,2026-01-26,6,2026_01.xlsx,start
+6151,6151-Felső erdősor 7,2026-01-05,2026-01-28,4,2026_01.xlsx,start
+6153,6153-Székely Bertalan utca 29,2026-01-02,2026-01-30,10,2026_01.xlsx,start
+6154,6154-Szondi utca 58,2026-01-03,2026-01-31,17,2026_01.xlsx,start
+6155,6155-Kmety György utca 16,2026-01-07,2026-01-30,7,2026_01.xlsx,start
+6156,6156-Aradi utca 59,2026-01-28,2026-01-29,2,2026_01.xlsx,start
+6159,6159-Bajza utca 38,2026-01-15,2026-01-28,10,2026_01.xlsx,start
+6161,6161-Benczúr utca 15,2026-01-08,2026-01-23,2,2026_01.xlsx,start
+6162,6162-Városligeti fasor 14 (Bajza),2026-01-01,2026-01-30,32,2026_01.xlsx,start
+6163,6163-Podmaniczky utca 95,2026-01-13,2026-01-13,1,2026_01.xlsx,start
+6164,6164-Munkácsy Mihály utca 18,2026-01-02,2026-01-21,20,2026_01.xlsx,start
+6165,6165-Munkácsy Mihály utca 26-el szemben,2026-01-06,2026-01-31,7,2026_01.xlsx,start
+6166,6166-Munkácsy Mihály utca 10.,2026-01-16,2026-01-16,1,2026_01.xlsx,start
+6168,6168-Andrássy út 111,2026-01-23,2026-01-23,2,2026_01.xlsx,start
+6170,6170-Benczúr utca 28,2026-01-23,2026-01-23,1,2026_01.xlsx,start
+6173,6173-Rippl Rónai utca 42,2026-01-26,2026-01-27,3,2026_01.xlsx,start
+6174,6174-Rippl Rónai utca 29,2026-01-11,2026-01-28,10,2026_01.xlsx,start
+6175,6175-Lendvay utca 22,2026-01-09,2026-01-22,3,2026_01.xlsx,start
+6176,6176-Andrássy út 124,2026-01-28,2026-01-28,1,2026_01.xlsx,start
+6177,6177-Délibáb utca 30,2026-01-31,2026-01-31,1,2026_01.xlsx,start
+6178,6178-Bajza utca 49-51,2026-01-05,2026-01-29,7,2026_01.xlsx,start
+6180,6180-Lendvay utca 29,2026-01-02,2026-01-21,7,2026_01.xlsx,start
+6183,6183-Benczúr utca 38,2026-01-03,2026-01-26,7,2026_01.xlsx,start
+6184,6184-Podmaniczky utca 81,2026-01-15,2026-01-28,12,2026_01.xlsx,start
+6186,6186-Városligeti fasor 42 a,2026-01-04,2026-01-30,4,2026_01.xlsx,start
+6187,6187-Izabella utca 46,2026-01-05,2026-01-31,2,2026_01.xlsx,start
+6189,6189-Vörösmarty utca 49-51,2026-01-03,2026-01-31,4,2026_01.xlsx,start
+6191,6191-Nagymező utca 29,2026-01-01,2026-01-29,33,2026_01.xlsx,start
+6192,6192-Bajza utca 58,2026-01-03,2026-01-28,14,2026_01.xlsx,start
+6193,6193-Jókai tér 10,2026-01-28,2026-01-30,3,2026_01.xlsx,start
+6195,6195-Csengery utca 60,2026-01-01,2026-01-31,19,2026_01.xlsx,start
+6196,6196-Csengery utca 88,2026-01-08,2026-01-30,5,2026_01.xlsx,start
+6198,6198-Andrássy út 66,2026-01-03,2026-01-29,9,2026_01.xlsx,start
+6199,6199-Podmaniczky utca Bubi állomás,2026-01-02,2026-01-20,11,2026_01.xlsx,start
+6200,6200-Teréz krt. 22.,2026-01-19,2026-01-19,1,2026_01.xlsx,start
+9013,9013-CsepelGyár-Kiszállításra vár ,2026-01-05,2026-01-17,2,2026_01.xlsx,start
+9998,9998-Közbringa-Déli,2026-01-16,2026-01-18,5,2026_01.xlsx,start
+0101,0101-Batthyány tér,2026-01-01,2026-01-31,370,2026_01.xlsx,end
+0102,0102-Szilágyi Dezső tér,2026-01-01,2026-01-31,161,2026_01.xlsx,end
+0103,0103-Clark Ádám tér,2026-01-01,2026-01-31,197,2026_01.xlsx,end
+0104,0104-Döbrentei tér,2026-01-01,2026-01-31,155,2026_01.xlsx,end
+0105,0105-Déli pályaudvar,2026-01-01,2026-01-31,142,2026_01.xlsx,end
+0106,0106-Krisztina tér,2026-01-01,2026-01-31,198,2026_01.xlsx,end
+0107,0107-Alkotás utca - Márvány utca,2026-01-01,2026-01-31,53,2026_01.xlsx,end
+0201,0201-Margit híd - Buda,2026-01-01,2026-01-31,251,2026_01.xlsx,end
+0202,0202-Horvát utca,2026-01-01,2026-01-30,117,2026_01.xlsx,end
+0203,0203-Bem József tér,2026-01-01,2026-01-31,101,2026_01.xlsx,end
+0204,0204-Széna tér,2026-01-02,2026-01-31,99,2026_01.xlsx,end
+0205,0205-Császár - Komjádi Uszoda,2026-01-01,2026-01-31,150,2026_01.xlsx,end
+0206,0206-Fény utcai piac,2026-01-01,2026-01-31,73,2026_01.xlsx,end
+0207,0207-Mechwart liget,2026-01-01,2026-01-31,100,2026_01.xlsx,end
+0208,0208-Millenáris park - Fény utca,2026-01-01,2026-01-30,35,2026_01.xlsx,end
+0209,0209-Margit körút - Tölgyfa utca,2026-01-01,2026-01-31,98,2026_01.xlsx,end
+0210,0210-Széll Kálmán tér,2026-01-01,2026-01-31,121,2026_01.xlsx,end
+0211,0211-Csalogány utca - Medve utca,2026-01-01,2026-01-31,162,2026_01.xlsx,end
+0212,0212-Zsigmond tér,2026-01-01,2026-01-31,66,2026_01.xlsx,end
+0213,0213-Millenáris,2026-01-02,2026-01-31,23,2026_01.xlsx,end
+0301,0301-Kolosy tér,2026-01-01,2026-01-31,83,2026_01.xlsx,end
+0302,0302-Szépvölgyi út H,2026-01-01,2026-01-31,97,2026_01.xlsx,end
+0303,0303-Bécsi út - Óbudai Egyetem,2026-01-01,2026-01-31,44,2026_01.xlsx,end
+0304,0304-Lajos utca - Nagyszombat utca,2026-01-01,2026-01-31,75,2026_01.xlsx,end
+0305,0305-Szent Margit Kórház,2026-01-01,2026-01-31,33,2026_01.xlsx,end
+0306,0306-Kiscelli utca - Zápor utca,2026-01-01,2026-01-31,76,2026_01.xlsx,end
+0307,0307-Szentlélek tér H,2026-01-01,2026-01-31,69,2026_01.xlsx,end
+0308,0308-Flórián tér,2026-01-03,2026-01-30,60,2026_01.xlsx,end
+0309,0309-Tímár utca H,2026-01-01,2026-01-31,56,2026_01.xlsx,end
+0310,0310-Kiscelli utca - Pacsirtamező utca,2026-01-02,2026-01-31,41,2026_01.xlsx,end
+0311,0311-Kórház utca - Polgár utca,2026-01-01,2026-01-28,23,2026_01.xlsx,end
+0312,0312-Szőlő utca - Vörösvári út,2026-01-01,2026-01-31,37,2026_01.xlsx,end
+0313,0313-Óbudai rendelőintézet,2026-01-03,2026-01-31,24,2026_01.xlsx,end
+0314,0314-Bécsi út - Vörösvári út,2026-01-01,2026-01-31,22,2026_01.xlsx,end
+0315,0315-Raktár utca - Szentendrei út,2026-01-01,2026-01-30,33,2026_01.xlsx,end
+0501,0501-Szent István körút - Vígszínház,2026-01-01,2026-01-31,144,2026_01.xlsx,end
+0502,0502-Szalay utca - Falk Miksa utca,2026-01-01,2026-01-31,143,2026_01.xlsx,end
+0503,0503-Bajcsy-Zsilinszky út - Kálmán Imre utca,2026-01-01,2026-01-31,116,2026_01.xlsx,end
+0504,0504-Vécsey utca,2026-01-01,2026-01-31,188,2026_01.xlsx,end
+0505,0505-Podmaniczky tér,2026-01-01,2026-01-31,219,2026_01.xlsx,end
+0506,0506-Szabadság tér,2026-01-01,2026-01-31,193,2026_01.xlsx,end
+0507,0507-Akadémia,2026-01-01,2026-01-31,201,2026_01.xlsx,end
+0508,0508-Erzsébet tér,2026-01-01,2026-01-31,141,2026_01.xlsx,end
+0509,0509-Eötvös tér,2026-01-01,2026-01-31,44,2026_01.xlsx,end
+0511,0511-Vigadó tér,2026-01-01,2026-01-31,139,2026_01.xlsx,end
+0512,0512-Vitkovics Mihály utca - Városház utca,2026-01-01,2026-01-30,144,2026_01.xlsx,end
+0513,0513-Március 15. tér,2026-01-01,2026-01-31,74,2026_01.xlsx,end
+0514,0514-Károlyi utca,2026-01-01,2026-01-30,152,2026_01.xlsx,end
+0515,0515-Fővám tér,2026-01-01,2026-01-31,230,2026_01.xlsx,end
+0516,0516-Ferenciek tere,2026-01-01,2026-01-31,188,2026_01.xlsx,end
+0517,0517-Városháza Park,2026-01-01,2026-01-31,126,2026_01.xlsx,end
+0518,0518-Deák tér,2026-01-01,2026-01-30,87,2026_01.xlsx,end
+0601,0601-Teréz körút - Király utca,2026-01-01,2026-01-31,71,2026_01.xlsx,end
+0602,0602-Hősök tere,2026-01-01,2026-01-31,91,2026_01.xlsx,end
+0603,0603-Nyugati pályaudvar,2026-01-01,2026-01-31,260,2026_01.xlsx,end
+0604,0604-Kodály körönd,2026-01-01,2026-01-31,136,2026_01.xlsx,end
+0605,0605-Teréz körút - Szondi utca,2026-01-02,2026-01-31,20,2026_01.xlsx,end
+0606,0606-Lövölde tér,2026-01-01,2026-01-31,208,2026_01.xlsx,end
+0607,0607-Oktogon,2026-01-01,2026-01-31,174,2026_01.xlsx,end
+0608,0608-Jókai utca - Zichy Jenő utca,2026-01-05,2026-01-29,17,2026_01.xlsx,end
+0609,0609-Andrássy út - Nagymező utca,2026-01-01,2026-01-31,117,2026_01.xlsx,end
+0610,0610-Andrássy út - Káldy Gyula utca,2026-01-03,2026-01-31,28,2026_01.xlsx,end
+0611,0611-Nyugati tér,2026-01-02,2026-01-30,30,2026_01.xlsx,end
+0612,0612-Városligeti fasor - Dózsa György út,2026-01-01,2026-01-30,118,2026_01.xlsx,end
+0613,0613-Ferdinánd híd - Podmaniczky utca,2026-01-01,2026-01-31,45,2026_01.xlsx,end
+0614,0614-Westend,2026-01-02,2026-01-31,37,2026_01.xlsx,end
+0615,0615-Pullman Hotel - Nagymező utca,2026-01-02,2026-01-29,38,2026_01.xlsx,end
+0616,0616-Hunyadi tér,2026-01-01,2026-01-31,19,2026_01.xlsx,end
+0617,0617-Nyugati pályaudvar M (Podmaniczky utca),2026-01-01,2026-01-31,75,2026_01.xlsx,end
+0618,0618-Szondi utca – Izabella utca,2026-01-03,2026-01-29,20,2026_01.xlsx,end
+0619,0619-Szondi utca – Bajza utca,2026-01-01,2026-01-31,134,2026_01.xlsx,end
+0620,0620-Westend - Balzac utca,2026-01-02,2026-01-31,134,2026_01.xlsx,end
+0701,0701-Gozsdu udvar,2026-01-01,2026-01-31,116,2026_01.xlsx,end
+0702,0702-Dózsa György út - Dembinszky utca,2026-01-01,2026-01-31,284,2026_01.xlsx,end
+0703,0703-Garay tér,2026-01-01,2026-01-31,204,2026_01.xlsx,end
+0704,0704-Klauzál tér,2026-01-01,2026-01-31,155,2026_01.xlsx,end
+0705,0705-Erzsébet körút - Wesselényi utca,2026-01-01,2026-01-31,131,2026_01.xlsx,end
+0706,0706-Rózsák tere,2026-01-01,2026-01-31,153,2026_01.xlsx,end
+0707,0707-Kéthly Anna tér,2026-01-01,2026-01-30,145,2026_01.xlsx,end
+0708,0708-Wesselényi utca - Síp utca,2026-01-01,2026-01-31,166,2026_01.xlsx,end
+0709,0709-Rumbach Sebestyén utca - BKK,2026-01-02,2026-01-31,186,2026_01.xlsx,end
+0710,0710-Almássy tér,2026-01-01,2026-01-31,183,2026_01.xlsx,end
+0711,0711-Bethlen Gábor tér,2026-01-01,2026-01-31,235,2026_01.xlsx,end
+0712,0712-Károly körút (Astoria M) - Zsinagóga,2026-01-01,2026-01-31,94,2026_01.xlsx,end
+0801,0801-Gyulai Pál utca - Rákóczi út,2026-01-01,2026-01-31,101,2026_01.xlsx,end
+0802,0802-Astoria,2026-01-01,2026-01-31,234,2026_01.xlsx,end
+0804,0804-Rákóczi tér,2026-01-01,2026-01-31,230,2026_01.xlsx,end
+0805,0805-Bródy Sándor utca - Múzeum körút,2026-01-01,2026-01-31,98,2026_01.xlsx,end
+0806,0806-József körút - Baross utca,2026-01-01,2026-01-31,286,2026_01.xlsx,end
+0807,0807-Mikszáth Kálmán tér,2026-01-01,2026-01-31,179,2026_01.xlsx,end
+0808,0808-Keleti pályaudvar,2026-01-01,2026-01-31,345,2026_01.xlsx,end
+0809,0809-Blaha Lujza tér M,2026-01-01,2026-01-31,330,2026_01.xlsx,end
+0810,0810-Horváth Mihály tér,2026-01-01,2026-01-31,168,2026_01.xlsx,end
+0811,0811-II. János Pál Pápa tér M,2026-01-01,2026-01-31,265,2026_01.xlsx,end
+0812,0812-Corvin sétány,2026-01-01,2026-01-31,493,2026_01.xlsx,end
+0813,0813-Semmelweis Klinikák M,2026-01-01,2026-01-31,427,2026_01.xlsx,end
+0814,0814-Tömő utca - Illés utca,2026-01-01,2026-01-31,165,2026_01.xlsx,end
+0815,0815-Diószegi Sámuel utca - Elnök utca,2026-01-02,2026-01-31,68,2026_01.xlsx,end
+0816,0816-Szenes Iván tér,2026-01-01,2026-01-30,47,2026_01.xlsx,end
+0817,0817-Nagyvárad tér M - NKE,2026-01-02,2026-01-31,137,2026_01.xlsx,end
+0818,0818-Ludovika tér,2026-01-01,2026-01-29,76,2026_01.xlsx,end
+0819,0819-Mátyás tér,2026-01-01,2026-01-31,211,2026_01.xlsx,end
+0820,0820-Teleki László tér,2026-01-01,2026-01-31,150,2026_01.xlsx,end
+0821,0821-Kálvária tér,2026-01-01,2026-01-31,169,2026_01.xlsx,end
+0822,0822-Szigony utca - Práter utca,2026-01-01,2026-01-31,319,2026_01.xlsx,end
+0823,0823-Bródy Sándor utca - Horánszky utca,2026-01-01,2026-01-31,141,2026_01.xlsx,end
+0824,0824-Blaha Lujza tér M - Márkus Emília utca,2026-01-02,2026-01-31,43,2026_01.xlsx,end
+0825,0825-Orczy tér,2026-01-02,2026-01-31,58,2026_01.xlsx,end
+0826,0826-Arena Mall bevásárlóközpont,2026-01-01,2026-01-31,76,2026_01.xlsx,end
+0901,0901-Markusovszky tér,2026-01-02,2026-01-31,163,2026_01.xlsx,end
+0902,0902-Üllői út - Ferenc Körút,2026-01-02,2026-01-31,252,2026_01.xlsx,end
+0903,0903-Corvinus Egyetem,2026-01-01,2026-01-31,216,2026_01.xlsx,end
+0904,0904-Boráros tér,2026-01-01,2026-01-31,162,2026_01.xlsx,end
+0905,0905-Kálvin tér,2026-01-01,2026-01-31,339,2026_01.xlsx,end
+0906,0906-Ferenc tér,2026-01-01,2026-01-31,304,2026_01.xlsx,end
+0907,0907-SOTE - Vendel utca,2026-01-01,2026-01-31,182,2026_01.xlsx,end
+0908,0908-Bakáts tér,2026-01-01,2026-01-31,185,2026_01.xlsx,end
+0909,0909-MÜPA-Nemzeti Színház H,2026-01-01,2026-01-31,129,2026_01.xlsx,end
+0910,0910-Népliget M (buszpályaudvar),2026-01-02,2026-01-31,54,2026_01.xlsx,end
+0911,0911-Ráday utca - Kinizsi utca,2026-01-01,2026-01-31,305,2026_01.xlsx,end
+0912,0912-Tóth Kálmán utca - Soroksári út,2026-01-01,2026-01-30,129,2026_01.xlsx,end
+0913,0913-Ecseri út M,2026-01-06,2026-01-31,25,2026_01.xlsx,end
+0914,0914-Pöttyös utca M,2026-01-02,2026-01-31,61,2026_01.xlsx,end
+0915,0915-Haller utca - Tűzoltó utca,2026-01-02,2026-01-31,74,2026_01.xlsx,end
+0916,0916-Ferencváros vasútállomás - Fék utca,2026-01-02,2026-01-29,40,2026_01.xlsx,end
+0917,0917-Kerekerdő Park,2026-01-01,2026-01-31,386,2026_01.xlsx,end
+0918,0918-Liliom utca - Tűzoltó utca,2026-01-01,2026-01-31,188,2026_01.xlsx,end
+0919,0919-Nagyvárad tér M - Vágóhíd utca,2026-01-05,2026-01-31,31,2026_01.xlsx,end
+0920,0920-Budapest Park,2026-01-01,2026-01-31,63,2026_01.xlsx,end
+0921,0921-Mester utca - Ferenc körút,2026-01-01,2026-01-31,168,2026_01.xlsx,end
+0922,0922-Haller utca – Mester utca,2026-01-01,2026-01-31,130,2026_01.xlsx,end
+0923,0923-Nádasdy utca (játszótér),2026-01-01,2026-01-31,156,2026_01.xlsx,end
+0924,0924-Haller utca - Soroksári út,2026-01-01,2026-01-30,152,2026_01.xlsx,end
+0925,0925-K&H Bank székház - Lechner Ödön fasor,2026-01-01,2026-01-31,62,2026_01.xlsx,end
+0926,0926-Metrodom - Vaskapu utca,2026-01-01,2026-01-31,61,2026_01.xlsx,end
+1101,1101-Szent Gellért tér,2026-01-01,2026-01-31,322,2026_01.xlsx,end
+1102,1102-Műegyetem,2026-01-03,2026-01-30,42,2026_01.xlsx,end
+1103,1103-Gárdonyi tér,2026-01-01,2026-01-31,204,2026_01.xlsx,end
+1104,1104-Petőfi híd - Buda,2026-01-01,2026-01-31,139,2026_01.xlsx,end
+1105,1105-Kőrösy József utca,2026-01-02,2026-01-31,128,2026_01.xlsx,end
+1106,1106-Budafoki út - Schönherz Kollégium,2026-01-01,2026-01-31,142,2026_01.xlsx,end
+1107,1107-Móricz Zsigmond körtér,2026-01-01,2026-01-31,274,2026_01.xlsx,end
+1108,1108-Pázmány Péter sétány - ELTE,2026-01-01,2026-01-31,299,2026_01.xlsx,end
+1109,1109-Újbuda-központ M,2026-01-01,2026-01-31,165,2026_01.xlsx,end
+1110,1110-Villányi út - Tas vezér utca,2026-01-01,2026-01-30,76,2026_01.xlsx,end
+1111,1111-Kosztolányi Dezső tér,2026-01-01,2026-01-31,167,2026_01.xlsx,end
+1112,1112-Bertalan Lajos utca - Stoczek utca,2026-01-02,2026-01-31,98,2026_01.xlsx,end
+1113,1113-Villányi út - Karolina út,2026-01-02,2026-01-31,57,2026_01.xlsx,end
+1114,1114-Bertalan Lajos utca - Műegyetem rakpart,2026-01-02,2026-01-31,77,2026_01.xlsx,end
+1115,"1115-Műegyetem, Q épület",2026-01-01,2026-01-31,214,2026_01.xlsx,end
+1116,1116-Egry József utca,2026-01-04,2026-01-31,35,2026_01.xlsx,end
+1117,1117-Műegyetem rakpart – R épület,2026-01-01,2026-01-29,51,2026_01.xlsx,end
+1118,1118-Pázmány Péter sétány - Északi tömb,2026-01-02,2026-01-30,65,2026_01.xlsx,end
+1119,1119-Infopark - aluljáró,2026-01-01,2026-01-31,203,2026_01.xlsx,end
+1120,1120-Budapart Gate,2026-01-01,2026-01-31,161,2026_01.xlsx,end
+1121,1121-Csóka utca - Bogyó utca,2026-01-01,2026-01-31,110,2026_01.xlsx,end
+1122,1122-Szent Gellért-templom,2026-01-05,2026-01-28,32,2026_01.xlsx,end
+1123,1123-Karolina út - Tétényi út,2026-01-01,2026-01-31,105,2026_01.xlsx,end
+1124,1124-Vahot utca - Wartha Vince utca,2026-01-01,2026-01-31,48,2026_01.xlsx,end
+1125,1125-Bikás park M,2026-01-01,2026-01-31,132,2026_01.xlsx,end
+1126,1126-Szent Imre Kórház,2026-01-01,2026-01-31,46,2026_01.xlsx,end
+1127,1127-Fraknó utca - Bánk Bán utca,2026-01-03,2026-01-31,32,2026_01.xlsx,end
+1128,1128-Csonka János tér,2026-01-01,2026-01-31,102,2026_01.xlsx,end
+1129,1129-Bogdánfy utca - Neumann János utca,2026-01-01,2026-01-31,133,2026_01.xlsx,end
+1130,1130-Hauszmann Alajos utca - Fehérvári út,2026-01-01,2026-01-31,84,2026_01.xlsx,end
+1131,1131-Kelenföld vasútállomás M (Etele tér),2026-01-02,2026-01-31,277,2026_01.xlsx,end
+1132,1132-Budafoki út - Karinthy Frigyes út,2026-01-01,2026-01-31,122,2026_01.xlsx,end
+1133,1133-Vincellér utca - Bocskai út,2026-01-01,2026-01-30,100,2026_01.xlsx,end
+1134,1134-Hengermalom út – Budafoki út,2026-01-01,2026-01-31,145,2026_01.xlsx,end
+1135,1135-Hauszmann Alajos utca - Szerémi út,2026-01-01,2026-01-31,65,2026_01.xlsx,end
+1136,1136-Etele út - Fehérvári út,2026-01-01,2026-01-31,67,2026_01.xlsx,end
+1137,1137-Kopaszi-gát,2026-01-01,2026-01-31,55,2026_01.xlsx,end
+1138,1138-E.ON - Hengermalom út,2026-01-02,2026-01-31,64,2026_01.xlsx,end
+1139,1139-Bornemissza tér,2026-01-02,2026-01-31,42,2026_01.xlsx,end
+1141,1141-Barázda utca,2026-01-01,2026-01-30,89,2026_01.xlsx,end
+1142,1142-Kalotaszeg utca,2026-01-01,2026-01-31,100,2026_01.xlsx,end
+1201,1201-BAH csomópont,2026-01-01,2026-01-30,37,2026_01.xlsx,end
+1202,1202-MOM Park,2026-01-01,2026-01-30,63,2026_01.xlsx,end
+1203,1203-Csörsz utca - MOM Kulturális Központ,2026-01-03,2026-01-27,16,2026_01.xlsx,end
+1204,1204-Városmajor - Nyúl utca,2026-01-01,2026-01-31,16,2026_01.xlsx,end
+1205,1205-Szilágyi Erzsébet fasor - Fogaskerekű,2026-01-04,2026-01-28,11,2026_01.xlsx,end
+1206,1206-Szent János Kórház,2026-01-01,2026-01-31,72,2026_01.xlsx,end
+1301,1301-Jászai Mari tér,2026-01-01,2026-01-31,385,2026_01.xlsx,end
+1302,1302-Szent István park,2026-01-01,2026-01-31,158,2026_01.xlsx,end
+1303,1303-Váci út - Victor Hugo utca,2026-01-02,2026-01-31,122,2026_01.xlsx,end
+1304,1304-Margitsziget,2026-01-01,2026-01-31,207,2026_01.xlsx,end
+1305,1305-Pannónia utca - Raoul Wallenberg utca,2026-01-02,2026-01-31,112,2026_01.xlsx,end
+1306,1306-Váci út-Bulcsú utca,2026-01-01,2026-01-31,227,2026_01.xlsx,end
+1307,1307-Dózsa György út M,2026-01-01,2026-01-31,164,2026_01.xlsx,end
+1308,1308-Hajós Alfréd Uszoda,2026-01-01,2026-01-31,360,2026_01.xlsx,end
+1309,1309-Palatinus Strand,2026-01-01,2026-01-31,144,2026_01.xlsx,end
+1310,1310-Zenélőkút,2026-01-01,2026-01-31,133,2026_01.xlsx,end
+1311,1311-Duna Aréna,2026-01-01,2026-01-31,148,2026_01.xlsx,end
+1312,1312-Forgách utca M,2026-01-01,2026-01-31,102,2026_01.xlsx,end
+1313,1313-Göncz Árpád Városközpont,2026-01-01,2026-01-31,71,2026_01.xlsx,end
+1314,1314-Árpád-híd M-József Attila Színház,2026-01-01,2026-01-31,130,2026_01.xlsx,end
+1315,1315-Párkány utca - Viza utca,2026-01-01,2026-01-31,275,2026_01.xlsx,end
+1316,1316-Kárpát utca - Tisza utca,2026-01-01,2026-01-31,127,2026_01.xlsx,end
+1317,1317-Népfürdő utca - Dunavirág utca,2026-01-01,2026-01-31,176,2026_01.xlsx,end
+1318,1318-Gogol utca - Pozsonyi utca,2026-01-01,2026-01-31,146,2026_01.xlsx,end
+1319,1319-Váci út - Süllő utca,2026-01-01,2026-01-31,154,2026_01.xlsx,end
+1320,1320-Béke tér,2026-01-01,2026-01-31,149,2026_01.xlsx,end
+1321,1321-Kassák Lajos utca,2026-01-01,2026-01-31,223,2026_01.xlsx,end
+1322,1322-Rákosrendező vasútállomás,2026-01-01,2026-01-31,122,2026_01.xlsx,end
+1323,1323-Hajdú utca - Szegedi út,2026-01-01,2026-01-31,101,2026_01.xlsx,end
+1324,1324-Pap Károly utca,2026-01-01,2026-01-31,100,2026_01.xlsx,end
+1325,1325-EY - Váci út 20.,2026-01-01,2026-01-30,78,2026_01.xlsx,end
+1326,1326-Groupama Green Court – Kassák Lajos utca,2026-01-03,2026-01-31,73,2026_01.xlsx,end
+1327,1327-Spirál irodaház - Dózsa György út,2026-01-01,2026-01-31,136,2026_01.xlsx,end
+1328,1328-Lőportár utca - Kassák Lajos utca,2026-01-01,2026-01-31,88,2026_01.xlsx,end
+1401,1401-Széchenyi fürdő,2026-01-01,2026-01-31,58,2026_01.xlsx,end
+1402,1402-Vágány utca-Róbert Károly körút,2026-01-01,2026-01-31,60,2026_01.xlsx,end
+1403,1403-Városligeti Műjégpálya és Csónakázótó,2026-01-01,2026-01-31,100,2026_01.xlsx,end
+1404,1404-Olof Palme sétány - Dvořák sétány,2026-01-01,2026-01-30,127,2026_01.xlsx,end
+1405,1405-Zichy Géza utca – Ajtósi Dürer sor,2026-01-01,2026-01-31,77,2026_01.xlsx,end
+1406,1406-Egressy út - Stefánia út,2026-01-01,2026-01-30,76,2026_01.xlsx,end
+1407,1407-Stefánia út - Thököly út,2026-01-02,2026-01-31,72,2026_01.xlsx,end
+1408,1408-Zugló vasútállomás,2026-01-01,2026-01-31,69,2026_01.xlsx,end
+1409,1409-Kacsóh Pongrác út,2026-01-03,2026-01-31,50,2026_01.xlsx,end
+1410,1410-Papp László Budapest Sportaréna,2026-01-01,2026-01-31,185,2026_01.xlsx,end
+1411,1411-Reiner Frigyes park,2026-01-01,2026-01-31,164,2026_01.xlsx,end
+6001,6001-Teréz krt. 34 (Zichy),2026-01-22,2026-01-29,7,2026_01.xlsx,end
+6002,6002-Teréz krt. 1,2026-01-03,2026-01-26,17,2026_01.xlsx,end
+6003,6003-Teréz krt. 2 (Király),2026-01-01,2026-01-31,160,2026_01.xlsx,end
+6004,6004-Oktogon 1,2026-01-02,2026-01-25,6,2026_01.xlsx,end
+6005,6005-Oktogon 2,2026-01-06,2026-01-31,9,2026_01.xlsx,end
+6006,6006-Teréz krt. 8,2026-01-02,2026-01-31,4,2026_01.xlsx,end
+6007,6007-Teréz krt. 7,2026-01-01,2026-01-01,1,2026_01.xlsx,end
+6008,6008-Teréz krt. 17,2026-01-04,2026-01-28,14,2026_01.xlsx,end
+6009,6009-Teréz krt. 23,2026-01-05,2026-01-30,3,2026_01.xlsx,end
+6010,6010-Teréz krt. 27,2026-01-02,2026-01-30,5,2026_01.xlsx,end
+6011,6011-Podmaniczky u. 22,2026-01-02,2026-01-30,30,2026_01.xlsx,end
+6012,6012-Teréz krt. 53,2026-01-01,2026-01-30,16,2026_01.xlsx,end
+6013,6013-Nyugati tér,2026-01-02,2026-01-31,58,2026_01.xlsx,end
+6014,6014-Teréz krt. 62,2026-01-03,2026-01-13,4,2026_01.xlsx,end
+6015,6015-Teréz krt. 58,2026-01-01,2026-01-26,5,2026_01.xlsx,end
+6016,6016-Teréz krt. 44,2026-01-02,2026-01-31,21,2026_01.xlsx,end
+6017,6017-Teréz krt. 24,2026-01-18,2026-01-31,7,2026_01.xlsx,end
+6018,6018-Teréz krt. 41,2026-01-01,2026-01-30,110,2026_01.xlsx,end
+6019,6019-Jókai utca 40,2026-01-15,2026-01-24,3,2026_01.xlsx,end
+6020,6020-Nyugati tér 1,2026-01-05,2026-01-27,7,2026_01.xlsx,end
+6021,6021-Bajcsy-Zsilinszky út 9,2026-01-02,2026-01-31,27,2026_01.xlsx,end
+6022,6022-Andrássy út 1,2026-01-03,2026-01-24,11,2026_01.xlsx,end
+6023,6023-Andrássy út 2,2026-01-04,2026-01-26,6,2026_01.xlsx,end
+6025,6025-Andrássy út 11,2026-01-01,2026-01-31,54,2026_01.xlsx,end
+6027,6027-Andrássy út 19,2026-01-04,2026-01-04,1,2026_01.xlsx,end
+6028,6028-Andrássy út 24,2026-01-23,2026-01-29,3,2026_01.xlsx,end
+6029,6029-Andrássy út 29,2026-01-29,2026-01-29,1,2026_01.xlsx,end
+6030,6030-Andrássy út 35,2026-01-01,2026-01-30,58,2026_01.xlsx,end
+6031,6031-Andrássy út 28,2026-01-02,2026-01-30,9,2026_01.xlsx,end
+6032,6032-Liszt Ferenc tér 12,2026-01-01,2026-01-30,7,2026_01.xlsx,end
+6033,6033-Andrássy út 44,2026-01-03,2026-01-30,8,2026_01.xlsx,end
+6034,6034-Bajcsy-Zsilinszky út 65 (nyugati),2026-01-01,2026-01-31,248,2026_01.xlsx,end
+6035,6035-Podmaniczky utca 5.,2026-01-02,2026-01-31,9,2026_01.xlsx,end
+6036,6036-Bajcsy-Zsilinszky út 21 (Ó utca),2026-01-01,2026-01-28,8,2026_01.xlsx,end
+6037,6037-Lázár utca 1,2026-01-16,2026-01-28,3,2026_01.xlsx,end
+6038,6038-Zichy Jenő u. 6,2026-01-26,2026-01-29,2,2026_01.xlsx,end
+6039,6039-Deák Ferenc tér 6,2026-01-02,2026-01-31,13,2026_01.xlsx,end
+6040,6040-Király utca 4,2026-01-04,2026-01-27,18,2026_01.xlsx,end
+6041,6041-Vasvári Pál utca 1,2026-01-01,2026-01-28,11,2026_01.xlsx,end
+6042,6042-Nagymező utca 2,2026-01-09,2026-01-29,4,2026_01.xlsx,end
+6043,6043-Hegedű u. 1/a,2026-01-01,2026-01-28,10,2026_01.xlsx,end
+6045,6045-Nagymező u. 12,2026-01-01,2026-01-28,10,2026_01.xlsx,end
+6046,6046-Nagymező u. 32,2026-01-06,2026-01-19,3,2026_01.xlsx,end
+6047,6047-Paulay Ede u. 12,2026-01-02,2026-01-26,6,2026_01.xlsx,end
+6048,6048-Ó utca 34.,2026-01-05,2026-01-27,8,2026_01.xlsx,end
+6049,6049-Zichy Jenő u. 31,2026-01-01,2026-01-31,50,2026_01.xlsx,end
+6050,6050-Dessewffy u. 19,2026-01-25,2026-01-30,5,2026_01.xlsx,end
+6051,6051-Király u. 20,2026-01-06,2026-01-24,6,2026_01.xlsx,end
+6052,6052-Székely Mihály utca 2,2026-01-01,2026-01-28,23,2026_01.xlsx,end
+6053,6053-Révay u. 26,2026-01-14,2026-01-31,6,2026_01.xlsx,end
+6054,6054-Dessewffy u. 2,2026-01-03,2026-01-31,9,2026_01.xlsx,end
+6055,6055-Bajcsy-Zsilinszky út 33,2026-01-14,2026-01-22,2,2026_01.xlsx,end
+6056,6056-Hajós u. 43,2026-01-02,2026-01-27,5,2026_01.xlsx,end
+6057,6057-Nagymező u. 41,2026-01-05,2026-01-22,5,2026_01.xlsx,end
+6058,6058-Székely Mihály u. 16,2026-01-26,2026-01-29,3,2026_01.xlsx,end
+6059,6059-Révay u. 16,2026-01-01,2026-01-27,8,2026_01.xlsx,end
+6061,6061-Ó utca 51,2026-01-11,2026-01-31,6,2026_01.xlsx,end
+6062,6062-Zichy Jenő utca 51,2026-01-03,2026-01-30,36,2026_01.xlsx,end
+6063,6063-Jókai utca 22,2026-01-04,2026-01-29,5,2026_01.xlsx,end
+6064,6064-Podmaniczky utca 21.,2026-01-07,2026-01-29,5,2026_01.xlsx,end
+6065,6065-Király u. 14,2026-01-05,2026-01-31,15,2026_01.xlsx,end
+6067,6067-Dessewffy u. 33,2026-01-07,2026-01-29,4,2026_01.xlsx,end
+6068,6068-Teréz krt. 11,2026-01-29,2026-01-29,1,2026_01.xlsx,end
+6069,6069-Révay utca 1,2026-01-04,2026-01-29,15,2026_01.xlsx,end
+6070,6070-Ó u. 12,2026-01-03,2026-01-06,2,2026_01.xlsx,end
+6071,6071-Lázár utca 7,2026-01-01,2026-01-30,7,2026_01.xlsx,end
+6072,6072-Bajcsy-Zsilinszky u. 59,2026-01-02,2026-01-23,16,2026_01.xlsx,end
+6073,6073-Podmaniczky utca 16.,2026-01-06,2026-01-06,1,2026_01.xlsx,end
+6074,6074-Hajós u. 14,2026-01-03,2026-01-31,12,2026_01.xlsx,end
+6075,6075-Ó u. 42,2026-01-23,2026-01-23,1,2026_01.xlsx,end
+6076,6076-Mozsár u. 5,2026-01-06,2026-01-10,2,2026_01.xlsx,end
+6077,6077-Dessewffy u. 36,2026-01-24,2026-01-24,1,2026_01.xlsx,end
+6078,6078-Weiner Leó u. 16,2026-01-07,2026-01-20,2,2026_01.xlsx,end
+6079,6079-Dalszínház utca 2,2026-01-14,2026-01-22,3,2026_01.xlsx,end
+6080,6080-Nagymező u. 47,2026-01-01,2026-01-29,14,2026_01.xlsx,end
+6081,6081-Bajcsy-Zsilinszky út 47,2026-01-05,2026-01-29,14,2026_01.xlsx,end
+6083,6083-Zichy Jenő utca 2,2026-01-05,2026-01-27,9,2026_01.xlsx,end
+6084,6084-Oktogon 3,2026-01-01,2026-01-31,56,2026_01.xlsx,end
+6101,6101-Kármán utca 4,2026-01-02,2026-01-30,35,2026_01.xlsx,end
+6102,6102-Eötvös utca 53,2026-01-09,2026-01-28,4,2026_01.xlsx,end
+6103,6103-Eötvös utca 39,2026-01-01,2026-01-29,7,2026_01.xlsx,end
+6104,6104-Eötvös utca 21,2026-01-01,2026-01-27,9,2026_01.xlsx,end
+6106,6106-Szófia utca 8,2026-01-09,2026-01-28,6,2026_01.xlsx,end
+6107,6107-Király utca 74,2026-01-01,2026-01-31,26,2026_01.xlsx,end
+6108,6108-Andrássy út 61,2026-01-02,2026-01-26,6,2026_01.xlsx,end
+6109,6109-Csengery utca 48,2026-01-01,2026-01-31,41,2026_01.xlsx,end
+6111,6111-Király utca 82,2026-01-05,2026-01-30,13,2026_01.xlsx,end
+6112,6112-Vörösmarty utca 77,2026-01-01,2026-01-07,4,2026_01.xlsx,end
+6113,6113-Vörösmarty utca 63,2026-01-08,2026-01-11,3,2026_01.xlsx,end
+6114,6114-Aradi utca 25,2026-01-27,2026-01-27,1,2026_01.xlsx,end
+6115,6115-Andrássy út 67,2026-01-03,2026-01-29,8,2026_01.xlsx,end
+6116,6116-Vörösmarty utca 26,2026-01-01,2026-01-28,5,2026_01.xlsx,end
+6117,6117-Hunyadi tér 8,2026-01-13,2026-01-30,6,2026_01.xlsx,end
+6119,6119-Szondi utca 36,2026-01-01,2026-01-30,54,2026_01.xlsx,end
+6120,6120-Izabella utca 73,2026-01-30,2026-01-30,1,2026_01.xlsx,end
+6121,6121-Aradi utca 34,2026-01-03,2026-01-31,3,2026_01.xlsx,end
+6122,6122-Andrássy út 73,2026-01-15,2026-01-26,2,2026_01.xlsx,end
+6123,6123-Szófia utca 22,2026-01-07,2026-01-30,8,2026_01.xlsx,end
+6124,6124-Király utca 98,2026-01-01,2026-01-30,72,2026_01.xlsx,end
+6125,6125-Rózsa utca 98,2026-01-02,2026-01-24,5,2026_01.xlsx,end
+6126,6126-Szondi utca 35,2026-01-25,2026-01-28,5,2026_01.xlsx,end
+6127,6127-Rózsa utca 76,2026-01-02,2026-01-30,4,2026_01.xlsx,end
+6128,6128-Rózsa utca 66,2026-01-04,2026-01-30,10,2026_01.xlsx,end
+6129,6129-Andrássy út 77,2026-01-28,2026-01-28,1,2026_01.xlsx,end
+6134,6134-Szondi utca 44/a,2026-01-02,2026-01-29,5,2026_01.xlsx,end
+6135,6135-Szív utca 38,2026-01-03,2026-01-30,18,2026_01.xlsx,end
+6136,6136-Szív utca 28,2026-01-02,2026-01-25,3,2026_01.xlsx,end
+6137,6137-Andrássy út 81,2026-01-03,2026-01-27,11,2026_01.xlsx,end
+6138,6138-Szív utca 19,2026-01-03,2026-01-31,15,2026_01.xlsx,end
+6139,6139-Szív utca 9,2026-01-01,2026-01-28,6,2026_01.xlsx,end
+6140,6140-Lövölde tér 6,2026-01-02,2026-01-30,24,2026_01.xlsx,end
+6141,6141-Bajnok utca 33,2026-01-11,2026-01-31,4,2026_01.xlsx,end
+6142,6142-Bajnok utca 21,2026-01-16,2026-01-16,1,2026_01.xlsx,end
+6143,6143-Bajnok utca 9,2026-01-22,2026-01-22,3,2026_01.xlsx,end
+6144,6144-Bajnok utca 2/a,2026-01-07,2026-01-28,7,2026_01.xlsx,end
+6145,6145-Szinyei Merse Pál utca 36,2026-01-15,2026-01-30,5,2026_01.xlsx,end
+6146,6146-Szinyei Merse Pál utca 19,2026-01-02,2026-01-29,27,2026_01.xlsx,end
+6147,6147-Szinyei Merse Pál utca 7,2026-01-08,2026-01-31,10,2026_01.xlsx,end
+6149,6149-Benczúr utca 35/b,2026-01-24,2026-01-24,1,2026_01.xlsx,end
+6150,6150-Felső erdősor 20,2026-01-02,2026-01-28,7,2026_01.xlsx,end
+6151,6151-Felső erdősor 7,2026-01-03,2026-01-30,6,2026_01.xlsx,end
+6153,6153-Székely Bertalan utca 29,2026-01-02,2026-01-29,10,2026_01.xlsx,end
+6154,6154-Szondi utca 58,2026-01-01,2026-01-30,18,2026_01.xlsx,end
+6155,6155-Kmety György utca 16,2026-01-15,2026-01-30,6,2026_01.xlsx,end
+6156,6156-Aradi utca 59,2026-01-22,2026-01-28,3,2026_01.xlsx,end
+6158,6158-Bajza utca 41,2026-01-05,2026-01-23,6,2026_01.xlsx,end
+6159,6159-Bajza utca 38,2026-01-14,2026-01-28,9,2026_01.xlsx,end
+6161,6161-Benczúr utca 15,2026-01-06,2026-01-22,2,2026_01.xlsx,end
+6162,6162-Városligeti fasor 14 (Bajza),2026-01-01,2026-01-29,32,2026_01.xlsx,end
+6163,6163-Podmaniczky utca 95,2026-01-13,2026-01-13,1,2026_01.xlsx,end
+6164,6164-Munkácsy Mihály utca 18,2026-01-02,2026-01-21,19,2026_01.xlsx,end
+6165,6165-Munkácsy Mihály utca 26-el szemben,2026-01-12,2026-01-30,6,2026_01.xlsx,end
+6166,6166-Munkácsy Mihály utca 10.,2026-01-12,2026-01-12,1,2026_01.xlsx,end
+6168,6168-Andrássy út 111,2026-01-23,2026-01-23,2,2026_01.xlsx,end
+6170,6170-Benczúr utca 28,2026-01-22,2026-01-23,2,2026_01.xlsx,end
+6172,6172-Andrássy út 129,2026-01-02,2026-01-28,4,2026_01.xlsx,end
+6173,6173-Rippl Rónai utca 42,2026-01-26,2026-01-27,3,2026_01.xlsx,end
+6174,6174-Rippl Rónai utca 29,2026-01-11,2026-01-28,10,2026_01.xlsx,end
+6175,6175-Lendvay utca 22,2026-01-07,2026-01-22,3,2026_01.xlsx,end
+6176,6176-Andrássy út 124,2026-01-28,2026-01-28,2,2026_01.xlsx,end
+6177,6177-Délibáb utca 30,2026-01-27,2026-01-31,2,2026_01.xlsx,end
+6178,6178-Bajza utca 49-51,2026-01-05,2026-01-29,9,2026_01.xlsx,end
+6180,6180-Lendvay utca 29,2026-01-02,2026-01-21,9,2026_01.xlsx,end
+6183,6183-Benczúr utca 38,2026-01-02,2026-01-24,7,2026_01.xlsx,end
+6184,6184-Podmaniczky utca 81,2026-01-14,2026-01-28,12,2026_01.xlsx,end
+6186,6186-Városligeti fasor 42 a,2026-01-03,2026-01-28,6,2026_01.xlsx,end
+6187,6187-Izabella utca 46,2026-01-05,2026-01-31,2,2026_01.xlsx,end
+6189,6189-Vörösmarty utca 49-51,2026-01-01,2026-01-30,6,2026_01.xlsx,end
+6191,6191-Nagymező utca 29,2026-01-01,2026-01-30,31,2026_01.xlsx,end
+6192,6192-Bajza utca 58,2026-01-03,2026-01-31,29,2026_01.xlsx,end
+6193,6193-Jókai tér 10,2026-01-23,2026-01-29,5,2026_01.xlsx,end
+6195,6195-Csengery utca 60,2026-01-02,2026-01-31,17,2026_01.xlsx,end
+6196,6196-Csengery utca 88,2026-01-07,2026-01-31,7,2026_01.xlsx,end
+6198,6198-Andrássy út 66,2026-01-02,2026-01-31,8,2026_01.xlsx,end
+6199,6199-Podmaniczky utca Bubi állomás,2026-01-02,2026-01-30,17,2026_01.xlsx,end
+6200,6200-Teréz krt. 22.,2026-01-09,2026-01-24,5,2026_01.xlsx,end
+0101,0101-Batthyány tér,2026-02-01,2026-02-28,752,2026_02.xlsx,start
+0102,0102-Szilágyi Dezső tér,2026-02-01,2026-02-28,259,2026_02.xlsx,start
+0103,0103-Clark Ádám tér,2026-02-01,2026-02-28,355,2026_02.xlsx,start
+0104,0104-Döbrentei tér,2026-02-01,2026-02-28,235,2026_02.xlsx,start
+0105,0105-Déli pályaudvar,2026-02-01,2026-02-28,233,2026_02.xlsx,start
+0106,0106-Krisztina tér,2026-02-01,2026-02-28,296,2026_02.xlsx,start
+0107,0107-Alkotás utca - Márvány utca,2026-02-01,2026-02-28,62,2026_02.xlsx,start
+0201,0201-Margit híd - Buda,2026-02-01,2026-02-28,408,2026_02.xlsx,start
+0202,0202-Horvát utca,2026-02-01,2026-02-28,161,2026_02.xlsx,start
+0203,0203-Bem József tér,2026-02-01,2026-02-28,227,2026_02.xlsx,start
+0204,0204-Széna tér,2026-02-01,2026-02-28,163,2026_02.xlsx,start
+0205,0205-Császár - Komjádi Uszoda,2026-02-01,2026-02-28,220,2026_02.xlsx,start
+0206,0206-Fény utcai piac,2026-02-01,2026-02-28,100,2026_02.xlsx,start
+0207,0207-Mechwart liget,2026-02-01,2026-02-28,163,2026_02.xlsx,start
+0208,0208-Millenáris park - Fény utca,2026-02-04,2026-02-28,46,2026_02.xlsx,start
+0209,0209-Margit körút - Tölgyfa utca,2026-02-01,2026-02-28,191,2026_02.xlsx,start
+0210,0210-Széll Kálmán tér,2026-02-01,2026-02-28,176,2026_02.xlsx,start
+0211,0211-Csalogány utca - Medve utca,2026-02-01,2026-02-28,288,2026_02.xlsx,start
+0212,0212-Zsigmond tér,2026-02-01,2026-02-28,104,2026_02.xlsx,start
+0213,0213-Millenáris,2026-02-01,2026-02-28,60,2026_02.xlsx,start
+0301,0301-Kolosy tér,2026-02-02,2026-02-28,125,2026_02.xlsx,start
+0302,0302-Szépvölgyi út H,2026-02-01,2026-02-27,192,2026_02.xlsx,start
+0303,0303-Bécsi út - Óbudai Egyetem,2026-02-02,2026-02-28,128,2026_02.xlsx,start
+0304,0304-Lajos utca - Nagyszombat utca,2026-02-01,2026-02-28,156,2026_02.xlsx,start
+0305,0305-Szent Margit Kórház,2026-02-01,2026-02-28,41,2026_02.xlsx,start
+0306,0306-Kiscelli utca - Zápor utca,2026-02-01,2026-02-28,116,2026_02.xlsx,start
+0307,0307-Szentlélek tér H,2026-02-02,2026-02-28,122,2026_02.xlsx,start
+0308,0308-Flórián tér,2026-02-01,2026-02-28,129,2026_02.xlsx,start
+0309,0309-Tímár utca H,2026-02-01,2026-02-28,95,2026_02.xlsx,start
+0310,0310-Kiscelli utca - Pacsirtamező utca,2026-02-01,2026-02-28,65,2026_02.xlsx,start
+0311,0311-Kórház utca - Polgár utca,2026-02-05,2026-02-28,41,2026_02.xlsx,start
+0312,0312-Szőlő utca - Vörösvári út,2026-02-02,2026-02-27,84,2026_02.xlsx,start
+0313,0313-Óbudai rendelőintézet,2026-02-02,2026-02-28,31,2026_02.xlsx,start
+0314,0314-Bécsi út - Vörösvári út,2026-02-02,2026-02-28,57,2026_02.xlsx,start
+0315,0315-Raktár utca - Szentendrei út,2026-02-01,2026-02-28,72,2026_02.xlsx,start
+0501,0501-Szent István körút - Vígszínház,2026-02-01,2026-02-28,223,2026_02.xlsx,start
+0502,0502-Szalay utca - Falk Miksa utca,2026-02-01,2026-02-28,344,2026_02.xlsx,start
+0503,0503-Bajcsy-Zsilinszky út - Kálmán Imre utca,2026-02-01,2026-02-28,165,2026_02.xlsx,start
+0504,0504-Vécsey utca,2026-02-01,2026-02-28,315,2026_02.xlsx,start
+0505,0505-Podmaniczky tér,2026-02-01,2026-02-28,350,2026_02.xlsx,start
+0506,0506-Szabadság tér,2026-02-01,2026-02-28,356,2026_02.xlsx,start
+0507,0507-Akadémia,2026-02-01,2026-02-28,288,2026_02.xlsx,start
+0508,0508-Erzsébet tér,2026-02-01,2026-02-28,296,2026_02.xlsx,start
+0509,0509-Eötvös tér,2026-02-02,2026-02-28,118,2026_02.xlsx,start
+0511,0511-Vigadó tér,2026-02-01,2026-02-28,251,2026_02.xlsx,start
+0512,0512-Vitkovics Mihály utca - Városház utca,2026-02-01,2026-02-28,197,2026_02.xlsx,start
+0513,0513-Március 15. tér,2026-02-01,2026-02-28,145,2026_02.xlsx,start
+0514,0514-Károlyi utca,2026-02-01,2026-02-28,276,2026_02.xlsx,start
+0515,0515-Fővám tér,2026-02-01,2026-02-28,454,2026_02.xlsx,start
+0516,0516-Ferenciek tere,2026-02-01,2026-02-28,360,2026_02.xlsx,start
+0517,0517-Városháza Park,2026-02-01,2026-02-28,232,2026_02.xlsx,start
+0518,0518-Deák tér,2026-02-01,2026-02-28,134,2026_02.xlsx,start
+0601,0601-Teréz körút - Király utca,2026-02-01,2026-02-28,53,2026_02.xlsx,start
+0602,0602-Hősök tere,2026-02-01,2026-02-28,159,2026_02.xlsx,start
+0603,0603-Nyugati pályaudvar,2026-02-01,2026-02-28,421,2026_02.xlsx,start
+0604,0604-Kodály körönd,2026-02-01,2026-02-28,260,2026_02.xlsx,start
+0605,0605-Teréz körút - Szondi utca,2026-02-02,2026-02-28,25,2026_02.xlsx,start
+0606,0606-Lövölde tér,2026-02-01,2026-02-28,318,2026_02.xlsx,start
+0607,0607-Oktogon,2026-02-01,2026-02-28,347,2026_02.xlsx,start
+0608,0608-Jókai utca - Zichy Jenő utca,2026-02-06,2026-02-27,13,2026_02.xlsx,start
+0609,0609-Andrássy út - Nagymező utca,2026-02-01,2026-02-28,164,2026_02.xlsx,start
+0610,0610-Andrássy út - Káldy Gyula utca,2026-02-02,2026-02-28,34,2026_02.xlsx,start
+0611,0611-Nyugati tér,2026-02-18,2026-02-28,5,2026_02.xlsx,start
+0612,0612-Városligeti fasor - Dózsa György út,2026-02-01,2026-02-28,154,2026_02.xlsx,start
+0613,0613-Ferdinánd híd - Podmaniczky utca,2026-02-01,2026-02-28,79,2026_02.xlsx,start
+0614,0614-Westend,2026-02-01,2026-02-27,60,2026_02.xlsx,start
+0615,0615-Pullman Hotel - Nagymező utca,2026-02-02,2026-02-28,47,2026_02.xlsx,start
+0616,0616-Hunyadi tér,2026-02-05,2026-02-27,27,2026_02.xlsx,start
+0617,0617-Nyugati pályaudvar M (Podmaniczky utca),2026-02-01,2026-02-28,136,2026_02.xlsx,start
+0618,0618-Szondi utca – Izabella utca,2026-02-03,2026-02-28,21,2026_02.xlsx,start
+0619,0619-Szondi utca – Bajza utca,2026-02-01,2026-02-28,171,2026_02.xlsx,start
+0620,0620-Westend - Balzac utca,2026-02-01,2026-02-28,160,2026_02.xlsx,start
+0701,0701-Gozsdu udvar,2026-02-01,2026-02-28,141,2026_02.xlsx,start
+0702,0702-Dózsa György út - Dembinszky utca,2026-02-01,2026-02-28,441,2026_02.xlsx,start
+0703,0703-Garay tér,2026-02-01,2026-02-28,331,2026_02.xlsx,start
+0704,0704-Klauzál tér,2026-02-01,2026-02-28,279,2026_02.xlsx,start
+0705,0705-Erzsébet körút - Wesselényi utca,2026-02-01,2026-02-28,241,2026_02.xlsx,start
+0706,0706-Rózsák tere,2026-02-01,2026-02-28,227,2026_02.xlsx,start
+0707,0707-Kéthly Anna tér,2026-02-01,2026-02-28,221,2026_02.xlsx,start
+0708,0708-Wesselényi utca - Síp utca,2026-02-01,2026-02-28,255,2026_02.xlsx,start
+0709,0709-Rumbach Sebestyén utca - BKK,2026-02-01,2026-02-28,289,2026_02.xlsx,start
+0710,0710-Almássy tér,2026-02-01,2026-02-28,224,2026_02.xlsx,start
+0711,0711-Bethlen Gábor tér,2026-02-01,2026-02-28,355,2026_02.xlsx,start
+0712,0712-Károly körút (Astoria M) - Zsinagóga,2026-02-01,2026-02-28,139,2026_02.xlsx,start
+0801,0801-Gyulai Pál utca - Rákóczi út,2026-02-01,2026-02-28,170,2026_02.xlsx,start
+0802,0802-Astoria,2026-02-01,2026-02-28,467,2026_02.xlsx,start
+0804,0804-Rákóczi tér,2026-02-01,2026-02-28,403,2026_02.xlsx,start
+0805,0805-Bródy Sándor utca - Múzeum körút,2026-02-01,2026-02-28,105,2026_02.xlsx,start
+0806,0806-József körút - Baross utca,2026-02-01,2026-02-28,438,2026_02.xlsx,start
+0807,0807-Mikszáth Kálmán tér,2026-02-01,2026-02-28,325,2026_02.xlsx,start
+0808,0808-Keleti pályaudvar,2026-02-01,2026-02-28,553,2026_02.xlsx,start
+0809,0809-Blaha Lujza tér M,2026-02-01,2026-02-28,560,2026_02.xlsx,start
+0810,0810-Horváth Mihály tér,2026-02-01,2026-02-28,244,2026_02.xlsx,start
+0811,0811-II. János Pál Pápa tér M,2026-02-01,2026-02-28,440,2026_02.xlsx,start
+0812,0812-Corvin sétány,2026-02-01,2026-02-28,802,2026_02.xlsx,start
+0813,0813-Semmelweis Klinikák M,2026-02-01,2026-02-28,591,2026_02.xlsx,start
+0814,0814-Tömő utca - Illés utca,2026-02-01,2026-02-28,281,2026_02.xlsx,start
+0815,0815-Diószegi Sámuel utca - Elnök utca,2026-02-01,2026-02-28,119,2026_02.xlsx,start
+0816,0816-Szenes Iván tér,2026-02-01,2026-02-27,69,2026_02.xlsx,start
+0817,0817-Nagyvárad tér M - NKE,2026-02-01,2026-02-28,231,2026_02.xlsx,start
+0818,0818-Ludovika tér,2026-02-01,2026-02-28,52,2026_02.xlsx,start
+0819,0819-Mátyás tér,2026-02-01,2026-02-28,391,2026_02.xlsx,start
+0820,0820-Teleki László tér,2026-02-01,2026-02-28,274,2026_02.xlsx,start
+0821,0821-Kálvária tér,2026-02-01,2026-02-28,253,2026_02.xlsx,start
+0822,0822-Szigony utca - Práter utca,2026-02-01,2026-02-28,608,2026_02.xlsx,start
+0823,0823-Bródy Sándor utca - Horánszky utca,2026-02-01,2026-02-28,302,2026_02.xlsx,start
+0824,0824-Blaha Lujza tér M - Márkus Emília utca,2026-02-02,2026-02-28,92,2026_02.xlsx,start
+0825,0825-Orczy tér,2026-02-01,2026-02-28,114,2026_02.xlsx,start
+0826,0826-Arena Mall bevásárlóközpont,2026-02-01,2026-02-28,86,2026_02.xlsx,start
+0901,0901-Markusovszky tér,2026-02-01,2026-02-28,218,2026_02.xlsx,start
+0902,0902-Üllői út - Ferenc Körút,2026-02-01,2026-02-28,422,2026_02.xlsx,start
+0903,0903-Corvinus Egyetem,2026-02-01,2026-02-28,423,2026_02.xlsx,start
+0904,0904-Boráros tér,2026-02-01,2026-02-28,375,2026_02.xlsx,start
+0905,0905-Kálvin tér,2026-02-01,2026-02-28,594,2026_02.xlsx,start
+0906,0906-Ferenc tér,2026-02-01,2026-02-28,436,2026_02.xlsx,start
+0907,0907-SOTE - Vendel utca,2026-02-01,2026-02-28,365,2026_02.xlsx,start
+0908,0908-Bakáts tér,2026-02-01,2026-02-28,297,2026_02.xlsx,start
+0909,0909-MÜPA-Nemzeti Színház H,2026-02-01,2026-02-28,312,2026_02.xlsx,start
+0910,0910-Népliget M (buszpályaudvar),2026-02-01,2026-02-28,111,2026_02.xlsx,start
+0911,0911-Ráday utca - Kinizsi utca,2026-02-01,2026-02-28,509,2026_02.xlsx,start
+0912,0912-Tóth Kálmán utca - Soroksári út,2026-02-01,2026-02-27,181,2026_02.xlsx,start
+0913,0913-Ecseri út M,2026-02-01,2026-02-28,73,2026_02.xlsx,start
+0914,0914-Pöttyös utca M,2026-02-01,2026-02-28,132,2026_02.xlsx,start
+0915,0915-Haller utca - Tűzoltó utca,2026-02-01,2026-02-28,166,2026_02.xlsx,start
+0916,0916-Ferencváros vasútállomás - Fék utca,2026-02-01,2026-02-28,75,2026_02.xlsx,start
+0917,0917-Kerekerdő Park,2026-02-01,2026-02-28,623,2026_02.xlsx,start
+0918,0918-Liliom utca - Tűzoltó utca,2026-02-01,2026-02-28,346,2026_02.xlsx,start
+0919,0919-Nagyvárad tér M - Vágóhíd utca,2026-02-02,2026-02-28,39,2026_02.xlsx,start
+0920,0920-Budapest Park,2026-02-01,2026-02-28,131,2026_02.xlsx,start
+0921,0921-Mester utca - Ferenc körút,2026-02-01,2026-02-28,311,2026_02.xlsx,start
+0922,0922-Haller utca – Mester utca,2026-02-01,2026-02-28,207,2026_02.xlsx,start
+0923,0923-Nádasdy utca (játszótér),2026-02-01,2026-02-28,241,2026_02.xlsx,start
+0924,0924-Haller utca - Soroksári út,2026-02-01,2026-02-28,275,2026_02.xlsx,start
+0925,0925-K&H Bank székház - Lechner Ödön fasor,2026-02-02,2026-02-28,141,2026_02.xlsx,start
+0926,0926-Metrodom - Vaskapu utca,2026-02-01,2026-02-28,132,2026_02.xlsx,start
+1101,1101-Szent Gellért tér,2026-02-01,2026-02-28,608,2026_02.xlsx,start
+1102,1102-Műegyetem,2026-02-02,2026-02-28,108,2026_02.xlsx,start
+1103,1103-Gárdonyi tér,2026-02-01,2026-02-28,368,2026_02.xlsx,start
+1104,1104-Petőfi híd - Buda,2026-02-01,2026-02-28,339,2026_02.xlsx,start
+1105,1105-Kőrösy József utca,2026-02-01,2026-02-28,238,2026_02.xlsx,start
+1106,1106-Budafoki út - Schönherz Kollégium,2026-02-01,2026-02-28,287,2026_02.xlsx,start
+1107,1107-Móricz Zsigmond körtér,2026-02-01,2026-02-28,458,2026_02.xlsx,start
+1108,1108-Pázmány Péter sétány - ELTE,2026-02-01,2026-02-28,525,2026_02.xlsx,start
+1109,1109-Újbuda-központ M,2026-02-01,2026-02-28,310,2026_02.xlsx,start
+1110,1110-Villányi út - Tas vezér utca,2026-02-02,2026-02-28,119,2026_02.xlsx,start
+1111,1111-Kosztolányi Dezső tér,2026-02-01,2026-02-28,315,2026_02.xlsx,start
+1112,1112-Bertalan Lajos utca - Stoczek utca,2026-02-01,2026-02-28,259,2026_02.xlsx,start
+1113,1113-Villányi út - Karolina út,2026-02-02,2026-02-28,114,2026_02.xlsx,start
+1114,1114-Bertalan Lajos utca - Műegyetem rakpart,2026-02-01,2026-02-28,234,2026_02.xlsx,start
+1115,"1115-Műegyetem, Q épület",2026-02-01,2026-02-28,604,2026_02.xlsx,start
+1116,1116-Egry József utca,2026-02-01,2026-02-27,174,2026_02.xlsx,start
+1117,1117-Műegyetem rakpart – R épület,2026-02-02,2026-02-28,91,2026_02.xlsx,start
+1118,1118-Pázmány Péter sétány - Északi tömb,2026-02-01,2026-02-28,250,2026_02.xlsx,start
+1119,1119-Infopark - aluljáró,2026-02-01,2026-02-28,360,2026_02.xlsx,start
+1120,1120-Budapart Gate,2026-02-02,2026-02-28,329,2026_02.xlsx,start
+1121,1121-Csóka utca - Bogyó utca,2026-02-01,2026-02-28,190,2026_02.xlsx,start
+1122,1122-Szent Gellért-templom,2026-02-03,2026-02-28,34,2026_02.xlsx,start
+1123,1123-Karolina út - Tétényi út,2026-02-01,2026-02-28,184,2026_02.xlsx,start
+1124,1124-Vahot utca - Wartha Vince utca,2026-02-01,2026-02-28,90,2026_02.xlsx,start
+1125,1125-Bikás park M,2026-02-01,2026-02-28,170,2026_02.xlsx,start
+1126,1126-Szent Imre Kórház,2026-02-01,2026-02-28,79,2026_02.xlsx,start
+1127,1127-Fraknó utca - Bánk Bán utca,2026-02-01,2026-02-28,73,2026_02.xlsx,start
+1128,1128-Csonka János tér,2026-02-02,2026-02-28,192,2026_02.xlsx,start
+1129,1129-Bogdánfy utca - Neumann János utca,2026-02-01,2026-02-28,266,2026_02.xlsx,start
+1130,1130-Hauszmann Alajos utca - Fehérvári út,2026-02-01,2026-02-28,160,2026_02.xlsx,start
+1131,1131-Kelenföld vasútállomás M (Etele tér),2026-02-01,2026-02-28,482,2026_02.xlsx,start
+1132,1132-Budafoki út - Karinthy Frigyes út,2026-02-02,2026-02-28,182,2026_02.xlsx,start
+1133,1133-Vincellér utca - Bocskai út,2026-02-01,2026-02-28,186,2026_02.xlsx,start
+1134,1134-Hengermalom út – Budafoki út,2026-02-01,2026-02-28,243,2026_02.xlsx,start
+1135,1135-Hauszmann Alajos utca - Szerémi út,2026-02-01,2026-02-28,116,2026_02.xlsx,start
+1136,1136-Etele út - Fehérvári út,2026-02-01,2026-02-28,157,2026_02.xlsx,start
+1137,1137-Kopaszi-gát,2026-02-01,2026-02-28,99,2026_02.xlsx,start
+1138,1138-E.ON - Hengermalom út,2026-02-01,2026-02-28,93,2026_02.xlsx,start
+1139,1139-Bornemissza tér,2026-02-02,2026-02-28,60,2026_02.xlsx,start
+1140,1140-Andor utca - Fehérvári út,2026-02-06,2026-02-28,72,2026_02.xlsx,start
+1141,1141-Barázda utca,2026-02-01,2026-02-28,114,2026_02.xlsx,start
+1142,1142-Kalotaszeg utca,2026-02-02,2026-02-28,100,2026_02.xlsx,start
+1201,1201-BAH csomópont,2026-02-01,2026-02-28,60,2026_02.xlsx,start
+1202,1202-MOM Park,2026-02-01,2026-02-28,70,2026_02.xlsx,start
+1203,1203-Csörsz utca - MOM Kulturális Központ,2026-02-04,2026-02-28,23,2026_02.xlsx,start
+1204,1204-Városmajor - Nyúl utca,2026-02-01,2026-02-28,43,2026_02.xlsx,start
+1205,1205-Szilágyi Erzsébet fasor - Fogaskerekű,2026-02-02,2026-02-28,19,2026_02.xlsx,start
+1206,1206-Szent János Kórház,2026-02-01,2026-02-28,111,2026_02.xlsx,start
+1301,1301-Jászai Mari tér,2026-02-01,2026-02-28,879,2026_02.xlsx,start
+1302,1302-Szent István park,2026-02-01,2026-02-28,286,2026_02.xlsx,start
+1303,1303-Váci út - Victor Hugo utca,2026-02-01,2026-02-28,225,2026_02.xlsx,start
+1304,1304-Margitsziget,2026-02-01,2026-02-28,736,2026_02.xlsx,start
+1305,1305-Pannónia utca - Raoul Wallenberg utca,2026-02-01,2026-02-28,202,2026_02.xlsx,start
+1306,1306-Váci út-Bulcsú utca,2026-02-01,2026-02-28,596,2026_02.xlsx,start
+1307,1307-Dózsa György út M,2026-02-01,2026-02-28,269,2026_02.xlsx,start
+1308,1308-Hajós Alfréd Uszoda,2026-02-01,2026-02-28,740,2026_02.xlsx,start
+1309,1309-Palatinus Strand,2026-02-01,2026-02-28,319,2026_02.xlsx,start
+1310,1310-Zenélőkút,2026-02-01,2026-02-28,449,2026_02.xlsx,start
+1311,1311-Duna Aréna,2026-02-01,2026-02-28,218,2026_02.xlsx,start
+1312,1312-Forgách utca M,2026-02-01,2026-02-28,211,2026_02.xlsx,start
+1313,1313-Göncz Árpád Városközpont,2026-02-01,2026-02-28,167,2026_02.xlsx,start
+1314,1314-Árpád-híd M-József Attila Színház,2026-02-01,2026-02-28,192,2026_02.xlsx,start
+1315,1315-Párkány utca - Viza utca,2026-02-01,2026-02-28,439,2026_02.xlsx,start
+1316,1316-Kárpát utca - Tisza utca,2026-02-01,2026-02-28,216,2026_02.xlsx,start
+1317,1317-Népfürdő utca - Dunavirág utca,2026-02-01,2026-02-28,304,2026_02.xlsx,start
+1318,1318-Gogol utca - Pozsonyi utca,2026-02-01,2026-02-28,254,2026_02.xlsx,start
+1319,1319-Váci út - Süllő utca,2026-02-01,2026-02-28,256,2026_02.xlsx,start
+1320,1320-Béke tér,2026-02-01,2026-02-28,287,2026_02.xlsx,start
+1321,1321-Kassák Lajos utca,2026-02-01,2026-02-28,370,2026_02.xlsx,start
+1322,1322-Rákosrendező vasútállomás,2026-02-01,2026-02-28,230,2026_02.xlsx,start
+1323,1323-Hajdú utca - Szegedi út,2026-02-01,2026-02-28,183,2026_02.xlsx,start
+1324,1324-Pap Károly utca,2026-02-01,2026-02-28,186,2026_02.xlsx,start
+1325,1325-EY - Váci út 20.,2026-02-02,2026-02-28,103,2026_02.xlsx,start
+1326,1326-Groupama Green Court – Kassák Lajos utca,2026-02-01,2026-02-28,109,2026_02.xlsx,start
+1327,1327-Spirál irodaház - Dózsa György út,2026-02-01,2026-02-28,112,2026_02.xlsx,start
+1328,1328-Lőportár utca - Kassák Lajos utca,2026-02-01,2026-02-28,133,2026_02.xlsx,start
+1401,1401-Széchenyi fürdő,2026-02-01,2026-02-28,118,2026_02.xlsx,start
+1402,1402-Vágány utca-Róbert Károly körút,2026-02-01,2026-02-28,110,2026_02.xlsx,start
+1403,1403-Városligeti Műjégpálya és Csónakázótó,2026-02-01,2026-02-28,205,2026_02.xlsx,start
+1404,1404-Olof Palme sétány - Dvořák sétány,2026-02-01,2026-02-28,289,2026_02.xlsx,start
+1405,1405-Zichy Géza utca – Ajtósi Dürer sor,2026-02-01,2026-02-28,194,2026_02.xlsx,start
+1406,1406-Egressy út - Stefánia út,2026-02-01,2026-02-28,144,2026_02.xlsx,start
+1407,1407-Stefánia út - Thököly út,2026-02-02,2026-02-28,86,2026_02.xlsx,start
+1408,1408-Zugló vasútállomás,2026-02-01,2026-02-28,125,2026_02.xlsx,start
+1409,1409-Kacsóh Pongrác út,2026-02-01,2026-02-28,110,2026_02.xlsx,start
+1410,1410-Papp László Budapest Sportaréna,2026-02-01,2026-02-28,313,2026_02.xlsx,start
+1411,1411-Reiner Frigyes park,2026-02-01,2026-02-28,180,2026_02.xlsx,start
+6001,6001-Teréz krt. 34 (Zichy),2026-02-02,2026-02-08,5,2026_02.xlsx,start
+6002,6002-Teréz krt. 1,2026-02-03,2026-02-28,26,2026_02.xlsx,start
+6003,6003-Teréz krt. 2 (Király),2026-02-01,2026-02-28,239,2026_02.xlsx,start
+6004,6004-Oktogon 1,2026-02-10,2026-02-25,11,2026_02.xlsx,start
+6005,6005-Oktogon 2,2026-02-01,2026-02-26,16,2026_02.xlsx,start
+6006,6006-Teréz krt. 8,2026-02-08,2026-02-08,2,2026_02.xlsx,start
+6007,6007-Teréz krt. 7,2026-02-02,2026-02-02,1,2026_02.xlsx,start
+6008,6008-Teréz krt. 17,2026-02-04,2026-02-26,3,2026_02.xlsx,start
+6009,6009-Teréz krt. 23,2026-02-07,2026-02-27,9,2026_02.xlsx,start
+6010,6010-Teréz krt. 27,2026-02-28,2026-02-28,1,2026_02.xlsx,start
+6011,6011-Podmaniczky u. 22,2026-02-03,2026-02-26,23,2026_02.xlsx,start
+6012,6012-Teréz krt. 53,2026-02-02,2026-02-25,14,2026_02.xlsx,start
+6013,6013-Nyugati tér,2026-02-05,2026-02-28,15,2026_02.xlsx,start
+6014,6014-Teréz krt. 62,2026-02-05,2026-02-12,4,2026_02.xlsx,start
+6015,6015-Teréz krt. 58,2026-02-02,2026-02-06,3,2026_02.xlsx,start
+6016,6016-Teréz krt. 44,2026-02-05,2026-02-26,15,2026_02.xlsx,start
+6017,6017-Teréz krt. 24,2026-02-02,2026-02-28,10,2026_02.xlsx,start
+6018,6018-Teréz krt. 41,2026-02-02,2026-02-28,145,2026_02.xlsx,start
+6019,6019-Jókai utca 40,2026-02-03,2026-02-27,8,2026_02.xlsx,start
+6020,6020-Nyugati tér 1,2026-02-01,2026-02-28,28,2026_02.xlsx,start
+6021,6021-Bajcsy-Zsilinszky út 9,2026-02-06,2026-02-28,9,2026_02.xlsx,start
+6022,6022-Andrássy út 1,2026-02-14,2026-02-26,9,2026_02.xlsx,start
+6023,6023-Andrássy út 2,2026-02-04,2026-02-28,20,2026_02.xlsx,start
+6025,6025-Andrássy út 11,2026-02-01,2026-02-28,75,2026_02.xlsx,start
+6027,6027-Andrássy út 19,2026-02-22,2026-02-22,1,2026_02.xlsx,start
+6028,6028-Andrássy út 24,2026-02-04,2026-02-25,11,2026_02.xlsx,start
+6029,6029-Andrássy út 29,2026-02-08,2026-02-08,1,2026_02.xlsx,start
+6030,6030-Andrássy út 35,2026-02-02,2026-02-28,84,2026_02.xlsx,start
+6031,6031-Andrássy út 28,2026-02-06,2026-02-25,6,2026_02.xlsx,start
+6032,6032-Liszt Ferenc tér 12,2026-02-11,2026-02-28,13,2026_02.xlsx,start
+6033,6033-Andrássy út 44,2026-02-01,2026-02-28,9,2026_02.xlsx,start
+6034,6034-Bajcsy-Zsilinszky út 65 (nyugati),2026-02-01,2026-02-28,418,2026_02.xlsx,start
+6035,6035-Podmaniczky utca 5.,2026-02-01,2026-02-01,1,2026_02.xlsx,start
+6036,6036-Bajcsy-Zsilinszky út 21 (Ó utca),2026-02-09,2026-02-09,1,2026_02.xlsx,start
+6037,6037-Lázár utca 1,2026-02-05,2026-02-28,14,2026_02.xlsx,start
+6038,6038-Zichy Jenő u. 6,2026-02-21,2026-02-28,3,2026_02.xlsx,start
+6039,6039-Deák Ferenc tér 6,2026-02-05,2026-02-28,16,2026_02.xlsx,start
+6040,6040-Király utca 4,2026-02-01,2026-02-28,44,2026_02.xlsx,start
+6041,6041-Vasvári Pál utca 1,2026-02-01,2026-02-28,17,2026_02.xlsx,start
+6042,6042-Nagymező utca 2,2026-02-02,2026-02-28,18,2026_02.xlsx,start
+6043,6043-Hegedű u. 1/a,2026-02-03,2026-02-28,48,2026_02.xlsx,start
+6045,6045-Nagymező u. 12,2026-02-12,2026-02-25,5,2026_02.xlsx,start
+6046,6046-Nagymező u. 32,2026-02-08,2026-02-09,4,2026_02.xlsx,start
+6047,6047-Paulay Ede u. 12,2026-02-03,2026-02-11,2,2026_02.xlsx,start
+6048,6048-Ó utca 34.,2026-02-22,2026-02-28,7,2026_02.xlsx,start
+6049,6049-Zichy Jenő u. 31,2026-02-02,2026-02-28,80,2026_02.xlsx,start
+6050,6050-Dessewffy u. 19,2026-02-07,2026-02-27,20,2026_02.xlsx,start
+6051,6051-Király u. 20,2026-02-05,2026-02-28,12,2026_02.xlsx,start
+6052,6052-Székely Mihály utca 2,2026-02-01,2026-02-27,23,2026_02.xlsx,start
+6053,6053-Révay u. 26,2026-02-08,2026-02-25,11,2026_02.xlsx,start
+6054,6054-Dessewffy u. 2,2026-02-06,2026-02-28,20,2026_02.xlsx,start
+6055,6055-Bajcsy-Zsilinszky út 33,2026-02-10,2026-02-10,1,2026_02.xlsx,start
+6056,6056-Hajós u. 43,2026-02-01,2026-02-25,7,2026_02.xlsx,start
+6057,6057-Nagymező u. 41,2026-02-04,2026-02-27,3,2026_02.xlsx,start
+6058,6058-Székely Mihály u. 16,2026-02-03,2026-02-27,11,2026_02.xlsx,start
+6059,6059-Révay u. 16,2026-02-19,2026-02-27,2,2026_02.xlsx,start
+6061,6061-Ó utca 51,2026-02-12,2026-02-27,8,2026_02.xlsx,start
+6062,6062-Zichy Jenő utca 51,2026-02-02,2026-02-28,69,2026_02.xlsx,start
+6063,6063-Jókai utca 22,2026-02-04,2026-02-25,3,2026_02.xlsx,start
+6064,6064-Podmaniczky utca 21.,2026-02-01,2026-02-26,10,2026_02.xlsx,start
+6065,6065-Király u. 14,2026-02-02,2026-02-21,13,2026_02.xlsx,start
+6067,6067-Dessewffy u. 33,2026-02-04,2026-02-04,1,2026_02.xlsx,start
+6068,6068-Teréz krt. 11,2026-02-07,2026-02-26,2,2026_02.xlsx,start
+6069,6069-Révay utca 1,2026-02-02,2026-02-28,30,2026_02.xlsx,start
+6070,6070-Ó u. 12,2026-02-02,2026-02-28,12,2026_02.xlsx,start
+6071,6071-Lázár utca 7,2026-02-02,2026-02-24,6,2026_02.xlsx,start
+6072,6072-Bajcsy-Zsilinszky u. 59,2026-02-05,2026-02-28,12,2026_02.xlsx,start
+6073,6073-Podmaniczky utca 16.,2026-02-05,2026-02-24,2,2026_02.xlsx,start
+6074,6074-Hajós u. 14,2026-02-01,2026-02-27,18,2026_02.xlsx,start
+6075,6075-Ó u. 42,2026-02-23,2026-02-23,1,2026_02.xlsx,start
+6078,6078-Weiner Leó u. 16,2026-02-20,2026-02-23,2,2026_02.xlsx,start
+6079,6079-Dalszínház utca 2,2026-02-02,2026-02-27,5,2026_02.xlsx,start
+6080,6080-Nagymező u. 47,2026-02-04,2026-02-28,10,2026_02.xlsx,start
+6081,6081-Bajcsy-Zsilinszky út 47,2026-02-09,2026-02-28,6,2026_02.xlsx,start
+6083,6083-Zichy Jenő utca 2,2026-02-09,2026-02-28,14,2026_02.xlsx,start
+6084,6084-Oktogon 3,2026-02-04,2026-02-28,30,2026_02.xlsx,start
+6101,6101-Kármán utca 4,2026-02-01,2026-02-28,74,2026_02.xlsx,start
+6102,6102-Eötvös utca 53,2026-02-09,2026-02-27,3,2026_02.xlsx,start
+6103,6103-Eötvös utca 39,2026-02-10,2026-02-27,5,2026_02.xlsx,start
+6104,6104-Eötvös utca 21,2026-02-02,2026-02-20,4,2026_02.xlsx,start
+6106,6106-Szófia utca 8,2026-02-02,2026-02-24,4,2026_02.xlsx,start
+6107,6107-Király utca 74,2026-02-01,2026-02-27,9,2026_02.xlsx,start
+6108,6108-Andrássy út 61,2026-02-25,2026-02-25,1,2026_02.xlsx,start
+6109,6109-Csengery utca 48,2026-02-01,2026-02-28,62,2026_02.xlsx,start
+6111,6111-Király utca 82,2026-02-02,2026-02-28,32,2026_02.xlsx,start
+6112,6112-Vörösmarty utca 77,2026-02-07,2026-02-17,7,2026_02.xlsx,start
+6113,6113-Vörösmarty utca 63,2026-02-06,2026-02-28,11,2026_02.xlsx,start
+6114,6114-Aradi utca 25,2026-02-08,2026-02-28,6,2026_02.xlsx,start
+6115,6115-Andrássy út 67,2026-02-05,2026-02-22,12,2026_02.xlsx,start
+6116,6116-Vörösmarty utca 26,2026-02-17,2026-02-17,1,2026_02.xlsx,start
+6117,6117-Hunyadi tér 8,2026-02-01,2026-02-28,10,2026_02.xlsx,start
+6119,6119-Szondi utca 36,2026-02-04,2026-02-28,96,2026_02.xlsx,start
+6120,6120-Izabella utca 73,2026-02-11,2026-02-25,4,2026_02.xlsx,start
+6121,6121-Aradi utca 34,2026-02-02,2026-02-20,4,2026_02.xlsx,start
+6122,6122-Andrássy út 73,2026-02-21,2026-02-28,2,2026_02.xlsx,start
+6123,6123-Szófia utca 22,2026-02-02,2026-02-27,18,2026_02.xlsx,start
+6124,6124-Király utca 98,2026-02-01,2026-02-28,76,2026_02.xlsx,start
+6125,6125-Rózsa utca 98,2026-02-12,2026-02-19,2,2026_02.xlsx,start
+6126,6126-Szondi utca 35,2026-02-02,2026-02-26,7,2026_02.xlsx,start
+6127,6127-Rózsa utca 76,2026-02-04,2026-02-21,10,2026_02.xlsx,start
+6128,6128-Rózsa utca 66,2026-02-02,2026-02-28,46,2026_02.xlsx,start
+6129,6129-Andrássy út 77,2026-02-18,2026-02-18,1,2026_02.xlsx,start
+6134,6134-Szondi utca 44/a,2026-02-05,2026-02-28,11,2026_02.xlsx,start
+6135,6135-Szív utca 38,2026-02-01,2026-02-28,19,2026_02.xlsx,start
+6136,6136-Szív utca 28,2026-02-10,2026-02-14,2,2026_02.xlsx,start
+6137,6137-Andrássy út 81,2026-02-01,2026-02-28,47,2026_02.xlsx,start
+6138,6138-Szív utca 19,2026-02-01,2026-02-28,22,2026_02.xlsx,start
+6139,6139-Szív utca 9,2026-02-05,2026-02-26,14,2026_02.xlsx,start
+6140,6140-Lövölde tér 6,2026-02-01,2026-02-28,48,2026_02.xlsx,start
+6141,6141-Bajnok utca 33,2026-02-01,2026-02-28,11,2026_02.xlsx,start
+6142,6142-Bajnok utca 21,2026-02-01,2026-02-28,5,2026_02.xlsx,start
+6143,6143-Bajnok utca 9,2026-02-02,2026-02-28,9,2026_02.xlsx,start
+6144,6144-Bajnok utca 2/a,2026-02-03,2026-02-03,1,2026_02.xlsx,start
+6145,6145-Szinyei Merse Pál utca 36,2026-02-02,2026-02-26,5,2026_02.xlsx,start
+6146,6146-Szinyei Merse Pál utca 19,2026-02-02,2026-02-28,29,2026_02.xlsx,start
+6147,6147-Szinyei Merse Pál utca 7,2026-02-01,2026-02-25,13,2026_02.xlsx,start
+6150,6150-Felső erdősor 20,2026-02-18,2026-02-26,2,2026_02.xlsx,start
+6151,6151-Felső erdősor 7,2026-02-11,2026-02-27,9,2026_02.xlsx,start
+6153,6153-Székely Bertalan utca 29,2026-02-02,2026-02-28,21,2026_02.xlsx,start
+6154,6154-Szondi utca 58,2026-02-03,2026-02-27,14,2026_02.xlsx,start
+6155,6155-Kmety György utca 16,2026-02-02,2026-02-28,31,2026_02.xlsx,start
+6156,6156-Aradi utca 59,2026-02-03,2026-02-27,7,2026_02.xlsx,start
+6159,6159-Bajza utca 38,2026-02-11,2026-02-28,18,2026_02.xlsx,start
+6161,6161-Benczúr utca 15,2026-02-02,2026-02-15,5,2026_02.xlsx,start
+6162,6162-Városligeti fasor 14 (Bajza),2026-02-02,2026-02-25,39,2026_02.xlsx,start
+6164,6164-Munkácsy Mihály utca 18,2026-02-02,2026-02-26,18,2026_02.xlsx,start
+6165,6165-Munkácsy Mihály utca 26-el szemben,2026-02-05,2026-02-27,9,2026_02.xlsx,start
+6166,6166-Munkácsy Mihály utca 10.,2026-02-13,2026-02-20,2,2026_02.xlsx,start
+6167,6167-Andrássy út 112,2026-02-21,2026-02-21,1,2026_02.xlsx,start
+6169,6169-Munkácsy Mihály utca 4,2026-02-26,2026-02-26,1,2026_02.xlsx,start
+6170,6170-Benczúr utca 28,2026-02-02,2026-02-27,12,2026_02.xlsx,start
+6172,6172-Andrássy út 129,2026-02-17,2026-02-17,1,2026_02.xlsx,start
+6173,6173-Rippl Rónai utca 42,2026-02-10,2026-02-28,14,2026_02.xlsx,start
+6174,6174-Rippl Rónai utca 29,2026-02-04,2026-02-28,6,2026_02.xlsx,start
+6175,6175-Lendvay utca 22,2026-02-03,2026-02-05,2,2026_02.xlsx,start
+6176,6176-Andrássy út 124,2026-02-13,2026-02-28,3,2026_02.xlsx,start
+6177,6177-Délibáb utca 30,2026-02-24,2026-02-24,1,2026_02.xlsx,start
+6178,6178-Bajza utca 49-51,2026-02-03,2026-02-26,14,2026_02.xlsx,start
+6180,6180-Lendvay utca 29,2026-02-02,2026-02-25,7,2026_02.xlsx,start
+6182,6182-Rippl Rónai utca 5,2026-02-14,2026-02-28,15,2026_02.xlsx,start
+6183,6183-Benczúr utca 38,2026-02-01,2026-02-28,24,2026_02.xlsx,start
+6184,6184-Podmaniczky utca 81,2026-02-06,2026-02-26,9,2026_02.xlsx,start
+6186,6186-Városligeti fasor 42 a,2026-02-02,2026-02-27,10,2026_02.xlsx,start
+6187,6187-Izabella utca 46,2026-02-11,2026-02-27,7,2026_02.xlsx,start
+6189,6189-Vörösmarty utca 49-51,2026-02-16,2026-02-16,1,2026_02.xlsx,start
+6190,6190-Andrássy út 78.,2026-02-17,2026-02-17,1,2026_02.xlsx,start
+6191,6191-Nagymező utca 29,2026-02-02,2026-02-24,28,2026_02.xlsx,start
+6192,6192-Bajza utca 58,2026-02-01,2026-02-28,12,2026_02.xlsx,start
+6193,6193-Jókai tér 10,2026-02-08,2026-02-24,6,2026_02.xlsx,start
+6195,6195-Csengery utca 60,2026-02-02,2026-02-27,22,2026_02.xlsx,start
+6196,6196-Csengery utca 88,2026-02-02,2026-02-26,13,2026_02.xlsx,start
+6198,6198-Andrássy út 66,2026-02-01,2026-02-27,10,2026_02.xlsx,start
+6199,6199-Podmaniczky utca Bubi állomás,2026-02-13,2026-02-28,6,2026_02.xlsx,start
+6200,6200-Teréz krt. 22.,2026-02-05,2026-02-10,4,2026_02.xlsx,start
+9013,9013-CsepelGyár-Kiszállításra vár ,2026-02-13,2026-02-18,2,2026_02.xlsx,start
+9015,9015-Közbringa-Mini6,2026-02-23,2026-02-27,4,2026_02.xlsx,start
+9994,9994-IT,2026-02-12,2026-02-12,1,2026_02.xlsx,start
+9998,9998-Közbringa-Déli,2026-02-12,2026-02-26,4,2026_02.xlsx,start
+9999,9999-Közbringa-Műhely,2026-02-06,2026-02-20,3,2026_02.xlsx,start
+0101,0101-Batthyány tér,2026-02-01,2026-02-28,751,2026_02.xlsx,end
+0102,0102-Szilágyi Dezső tér,2026-02-02,2026-02-28,268,2026_02.xlsx,end
+0103,0103-Clark Ádám tér,2026-02-01,2026-02-28,359,2026_02.xlsx,end
+0104,0104-Döbrentei tér,2026-02-01,2026-02-28,235,2026_02.xlsx,end
+0105,0105-Déli pályaudvar,2026-02-01,2026-02-28,223,2026_02.xlsx,end
+0106,0106-Krisztina tér,2026-02-01,2026-02-28,301,2026_02.xlsx,end
+0107,0107-Alkotás utca - Márvány utca,2026-02-02,2026-02-27,61,2026_02.xlsx,end
+0201,0201-Margit híd - Buda,2026-02-01,2026-02-28,407,2026_02.xlsx,end
+0202,0202-Horvát utca,2026-02-01,2026-02-28,158,2026_02.xlsx,end
+0203,0203-Bem József tér,2026-02-01,2026-02-28,229,2026_02.xlsx,end
+0204,0204-Széna tér,2026-02-01,2026-02-28,157,2026_02.xlsx,end
+0205,0205-Császár - Komjádi Uszoda,2026-02-01,2026-02-28,217,2026_02.xlsx,end
+0206,0206-Fény utcai piac,2026-02-01,2026-02-28,104,2026_02.xlsx,end
+0207,0207-Mechwart liget,2026-02-01,2026-02-28,160,2026_02.xlsx,end
+0208,0208-Millenáris park - Fény utca,2026-02-01,2026-02-28,43,2026_02.xlsx,end
+0209,0209-Margit körút - Tölgyfa utca,2026-02-01,2026-02-28,184,2026_02.xlsx,end
+0210,0210-Széll Kálmán tér,2026-02-01,2026-02-28,164,2026_02.xlsx,end
+0211,0211-Csalogány utca - Medve utca,2026-02-01,2026-02-28,289,2026_02.xlsx,end
+0212,0212-Zsigmond tér,2026-02-01,2026-02-28,98,2026_02.xlsx,end
+0213,0213-Millenáris,2026-02-01,2026-02-28,55,2026_02.xlsx,end
+0301,0301-Kolosy tér,2026-02-02,2026-02-28,123,2026_02.xlsx,end
+0302,0302-Szépvölgyi út H,2026-02-02,2026-02-28,186,2026_02.xlsx,end
+0303,0303-Bécsi út - Óbudai Egyetem,2026-02-03,2026-02-28,135,2026_02.xlsx,end
+0304,0304-Lajos utca - Nagyszombat utca,2026-02-01,2026-02-28,160,2026_02.xlsx,end
+0305,0305-Szent Margit Kórház,2026-02-02,2026-02-28,40,2026_02.xlsx,end
+0306,0306-Kiscelli utca - Zápor utca,2026-02-01,2026-02-28,116,2026_02.xlsx,end
+0307,0307-Szentlélek tér H,2026-02-01,2026-02-28,125,2026_02.xlsx,end
+0308,0308-Flórián tér,2026-02-01,2026-02-28,128,2026_02.xlsx,end
+0309,0309-Tímár utca H,2026-02-02,2026-02-28,95,2026_02.xlsx,end
+0310,0310-Kiscelli utca - Pacsirtamező utca,2026-02-02,2026-02-28,62,2026_02.xlsx,end
+0311,0311-Kórház utca - Polgár utca,2026-02-05,2026-02-28,44,2026_02.xlsx,end
+0312,0312-Szőlő utca - Vörösvári út,2026-02-02,2026-02-28,87,2026_02.xlsx,end
+0313,0313-Óbudai rendelőintézet,2026-02-02,2026-02-28,33,2026_02.xlsx,end
+0314,0314-Bécsi út - Vörösvári út,2026-02-02,2026-02-28,58,2026_02.xlsx,end
+0315,0315-Raktár utca - Szentendrei út,2026-02-02,2026-02-28,75,2026_02.xlsx,end
+0501,0501-Szent István körút - Vígszínház,2026-02-01,2026-02-28,224,2026_02.xlsx,end
+0502,0502-Szalay utca - Falk Miksa utca,2026-02-01,2026-02-28,357,2026_02.xlsx,end
+0503,0503-Bajcsy-Zsilinszky út - Kálmán Imre utca,2026-02-01,2026-02-28,154,2026_02.xlsx,end
+0504,0504-Vécsey utca,2026-02-01,2026-02-28,321,2026_02.xlsx,end
+0505,0505-Podmaniczky tér,2026-02-01,2026-02-28,318,2026_02.xlsx,end
+0506,0506-Szabadság tér,2026-02-01,2026-02-28,358,2026_02.xlsx,end
+0507,0507-Akadémia,2026-02-01,2026-02-28,288,2026_02.xlsx,end
+0508,0508-Erzsébet tér,2026-02-01,2026-02-28,271,2026_02.xlsx,end
+0509,0509-Eötvös tér,2026-02-02,2026-02-28,119,2026_02.xlsx,end
+0511,0511-Vigadó tér,2026-02-01,2026-02-28,254,2026_02.xlsx,end
+0512,0512-Vitkovics Mihály utca - Városház utca,2026-02-01,2026-02-28,202,2026_02.xlsx,end
+0513,0513-Március 15. tér,2026-02-03,2026-02-28,132,2026_02.xlsx,end
+0514,0514-Károlyi utca,2026-02-01,2026-02-28,279,2026_02.xlsx,end
+0515,0515-Fővám tér,2026-02-01,2026-02-28,456,2026_02.xlsx,end
+0516,0516-Ferenciek tere,2026-02-01,2026-02-28,356,2026_02.xlsx,end
+0517,0517-Városháza Park,2026-02-01,2026-02-28,215,2026_02.xlsx,end
+0518,0518-Deák tér,2026-02-01,2026-02-28,135,2026_02.xlsx,end
+0601,0601-Teréz körút - Király utca,2026-02-02,2026-02-28,69,2026_02.xlsx,end
+0602,0602-Hősök tere,2026-02-01,2026-02-28,150,2026_02.xlsx,end
+0603,0603-Nyugati pályaudvar,2026-02-01,2026-02-28,412,2026_02.xlsx,end
+0604,0604-Kodály körönd,2026-02-01,2026-02-28,230,2026_02.xlsx,end
+0605,0605-Teréz körút - Szondi utca,2026-02-02,2026-02-27,22,2026_02.xlsx,end
+0606,0606-Lövölde tér,2026-02-01,2026-02-28,315,2026_02.xlsx,end
+0607,0607-Oktogon,2026-02-01,2026-02-28,308,2026_02.xlsx,end
+0608,0608-Jókai utca - Zichy Jenő utca,2026-02-05,2026-02-28,17,2026_02.xlsx,end
+0609,0609-Andrássy út - Nagymező utca,2026-02-01,2026-02-28,134,2026_02.xlsx,end
+0610,0610-Andrássy út - Káldy Gyula utca,2026-02-01,2026-02-28,35,2026_02.xlsx,end
+0611,0611-Nyugati tér,2026-02-01,2026-02-28,33,2026_02.xlsx,end
+0612,0612-Városligeti fasor - Dózsa György út,2026-02-01,2026-02-28,156,2026_02.xlsx,end
+0613,0613-Ferdinánd híd - Podmaniczky utca,2026-02-01,2026-02-28,66,2026_02.xlsx,end
+0614,0614-Westend,2026-02-01,2026-02-27,61,2026_02.xlsx,end
+0615,0615-Pullman Hotel - Nagymező utca,2026-02-02,2026-02-28,31,2026_02.xlsx,end
+0616,0616-Hunyadi tér,2026-02-01,2026-02-28,23,2026_02.xlsx,end
+0617,0617-Nyugati pályaudvar M (Podmaniczky utca),2026-02-01,2026-02-28,117,2026_02.xlsx,end
+0618,0618-Szondi utca – Izabella utca,2026-02-02,2026-02-28,33,2026_02.xlsx,end
+0619,0619-Szondi utca – Bajza utca,2026-02-01,2026-02-28,151,2026_02.xlsx,end
+0620,0620-Westend - Balzac utca,2026-02-01,2026-02-28,162,2026_02.xlsx,end
+0701,0701-Gozsdu udvar,2026-02-01,2026-02-28,136,2026_02.xlsx,end
+0702,0702-Dózsa György út - Dembinszky utca,2026-02-01,2026-02-28,443,2026_02.xlsx,end
+0703,0703-Garay tér,2026-02-01,2026-02-28,333,2026_02.xlsx,end
+0704,0704-Klauzál tér,2026-02-01,2026-02-28,283,2026_02.xlsx,end
+0705,0705-Erzsébet körút - Wesselényi utca,2026-02-01,2026-02-28,244,2026_02.xlsx,end
+0706,0706-Rózsák tere,2026-02-01,2026-02-28,227,2026_02.xlsx,end
+0707,0707-Kéthly Anna tér,2026-02-02,2026-02-28,220,2026_02.xlsx,end
+0708,0708-Wesselényi utca - Síp utca,2026-02-01,2026-02-28,252,2026_02.xlsx,end
+0709,0709-Rumbach Sebestyén utca - BKK,2026-02-01,2026-02-28,259,2026_02.xlsx,end
+0710,0710-Almássy tér,2026-02-01,2026-02-28,227,2026_02.xlsx,end
+0711,0711-Bethlen Gábor tér,2026-02-01,2026-02-28,357,2026_02.xlsx,end
+0712,0712-Károly körút (Astoria M) - Zsinagóga,2026-02-01,2026-02-28,146,2026_02.xlsx,end
+0801,0801-Gyulai Pál utca - Rákóczi út,2026-02-01,2026-02-28,165,2026_02.xlsx,end
+0802,0802-Astoria,2026-02-01,2026-02-28,465,2026_02.xlsx,end
+0804,0804-Rákóczi tér,2026-02-01,2026-02-28,401,2026_02.xlsx,end
+0805,0805-Bródy Sándor utca - Múzeum körút,2026-02-01,2026-02-28,106,2026_02.xlsx,end
+0806,0806-József körút - Baross utca,2026-02-01,2026-02-28,438,2026_02.xlsx,end
+0807,0807-Mikszáth Kálmán tér,2026-02-01,2026-02-28,311,2026_02.xlsx,end
+0808,0808-Keleti pályaudvar,2026-02-01,2026-02-28,536,2026_02.xlsx,end
+0809,0809-Blaha Lujza tér M,2026-02-01,2026-02-28,564,2026_02.xlsx,end
+0810,0810-Horváth Mihály tér,2026-02-01,2026-02-28,249,2026_02.xlsx,end
+0811,0811-II. János Pál Pápa tér M,2026-02-01,2026-02-28,442,2026_02.xlsx,end
+0812,0812-Corvin sétány,2026-02-01,2026-02-28,803,2026_02.xlsx,end
+0813,0813-Semmelweis Klinikák M,2026-02-01,2026-02-28,592,2026_02.xlsx,end
+0814,0814-Tömő utca - Illés utca,2026-02-01,2026-02-28,270,2026_02.xlsx,end
+0815,0815-Diószegi Sámuel utca - Elnök utca,2026-02-01,2026-02-28,116,2026_02.xlsx,end
+0816,0816-Szenes Iván tér,2026-02-01,2026-02-28,56,2026_02.xlsx,end
+0817,0817-Nagyvárad tér M - NKE,2026-02-01,2026-02-28,234,2026_02.xlsx,end
+0818,0818-Ludovika tér,2026-02-01,2026-02-28,53,2026_02.xlsx,end
+0819,0819-Mátyás tér,2026-02-01,2026-02-28,391,2026_02.xlsx,end
+0820,0820-Teleki László tér,2026-02-01,2026-02-28,273,2026_02.xlsx,end
+0821,0821-Kálvária tér,2026-02-01,2026-02-28,246,2026_02.xlsx,end
+0822,0822-Szigony utca - Práter utca,2026-02-01,2026-02-28,604,2026_02.xlsx,end
+0823,0823-Bródy Sándor utca - Horánszky utca,2026-02-01,2026-02-28,313,2026_02.xlsx,end
+0824,0824-Blaha Lujza tér M - Márkus Emília utca,2026-02-02,2026-02-28,91,2026_02.xlsx,end
+0825,0825-Orczy tér,2026-02-01,2026-02-28,113,2026_02.xlsx,end
+0826,0826-Arena Mall bevásárlóközpont,2026-02-01,2026-02-28,91,2026_02.xlsx,end
+0901,0901-Markusovszky tér,2026-02-01,2026-02-28,215,2026_02.xlsx,end
+0902,0902-Üllői út - Ferenc Körút,2026-02-01,2026-02-28,425,2026_02.xlsx,end
+0903,0903-Corvinus Egyetem,2026-02-01,2026-02-28,418,2026_02.xlsx,end
+0904,0904-Boráros tér,2026-02-01,2026-02-28,378,2026_02.xlsx,end
+0905,0905-Kálvin tér,2026-02-01,2026-02-28,589,2026_02.xlsx,end
+0906,0906-Ferenc tér,2026-02-01,2026-02-28,447,2026_02.xlsx,end
+0907,0907-SOTE - Vendel utca,2026-02-01,2026-02-28,355,2026_02.xlsx,end
+0908,0908-Bakáts tér,2026-02-01,2026-02-28,290,2026_02.xlsx,end
+0909,0909-MÜPA-Nemzeti Színház H,2026-02-01,2026-02-28,300,2026_02.xlsx,end
+0910,0910-Népliget M (buszpályaudvar),2026-02-01,2026-02-28,105,2026_02.xlsx,end
+0911,0911-Ráday utca - Kinizsi utca,2026-02-01,2026-02-28,506,2026_02.xlsx,end
+0912,0912-Tóth Kálmán utca - Soroksári út,2026-02-01,2026-02-27,194,2026_02.xlsx,end
+0913,0913-Ecseri út M,2026-02-01,2026-02-28,80,2026_02.xlsx,end
+0914,0914-Pöttyös utca M,2026-02-01,2026-02-28,124,2026_02.xlsx,end
+0915,0915-Haller utca - Tűzoltó utca,2026-02-01,2026-02-27,146,2026_02.xlsx,end
+0916,0916-Ferencváros vasútállomás - Fék utca,2026-02-01,2026-02-28,57,2026_02.xlsx,end
+0917,0917-Kerekerdő Park,2026-02-01,2026-02-28,624,2026_02.xlsx,end
+0918,0918-Liliom utca - Tűzoltó utca,2026-02-01,2026-02-28,343,2026_02.xlsx,end
+0919,0919-Nagyvárad tér M - Vágóhíd utca,2026-02-02,2026-02-28,28,2026_02.xlsx,end
+0920,0920-Budapest Park,2026-02-01,2026-02-28,126,2026_02.xlsx,end
+0921,0921-Mester utca - Ferenc körút,2026-02-01,2026-02-28,308,2026_02.xlsx,end
+0922,0922-Haller utca – Mester utca,2026-02-01,2026-02-28,189,2026_02.xlsx,end
+0923,0923-Nádasdy utca (játszótér),2026-02-01,2026-02-28,239,2026_02.xlsx,end
+0924,0924-Haller utca - Soroksári út,2026-02-01,2026-02-28,268,2026_02.xlsx,end
+0925,0925-K&H Bank székház - Lechner Ödön fasor,2026-02-01,2026-02-27,98,2026_02.xlsx,end
+0926,0926-Metrodom - Vaskapu utca,2026-02-02,2026-02-28,115,2026_02.xlsx,end
+1101,1101-Szent Gellért tér,2026-02-01,2026-02-28,609,2026_02.xlsx,end
+1102,1102-Műegyetem,2026-02-02,2026-02-28,98,2026_02.xlsx,end
+1103,1103-Gárdonyi tér,2026-02-01,2026-02-28,362,2026_02.xlsx,end
+1104,1104-Petőfi híd - Buda,2026-02-01,2026-02-28,286,2026_02.xlsx,end
+1105,1105-Kőrösy József utca,2026-02-01,2026-02-28,238,2026_02.xlsx,end
+1106,1106-Budafoki út - Schönherz Kollégium,2026-02-01,2026-02-28,271,2026_02.xlsx,end
+1107,1107-Móricz Zsigmond körtér,2026-02-01,2026-02-28,442,2026_02.xlsx,end
+1108,1108-Pázmány Péter sétány - ELTE,2026-02-01,2026-02-28,524,2026_02.xlsx,end
+1109,1109-Újbuda-központ M,2026-02-01,2026-02-28,301,2026_02.xlsx,end
+1110,1110-Villányi út - Tas vezér utca,2026-02-01,2026-02-28,122,2026_02.xlsx,end
+1111,1111-Kosztolányi Dezső tér,2026-02-01,2026-02-28,312,2026_02.xlsx,end
+1112,1112-Bertalan Lajos utca - Stoczek utca,2026-02-01,2026-02-28,255,2026_02.xlsx,end
+1113,1113-Villányi út - Karolina út,2026-02-01,2026-02-28,115,2026_02.xlsx,end
+1114,1114-Bertalan Lajos utca - Műegyetem rakpart,2026-02-02,2026-02-28,222,2026_02.xlsx,end
+1115,"1115-Műegyetem, Q épület",2026-02-01,2026-02-28,594,2026_02.xlsx,end
+1116,1116-Egry József utca,2026-02-01,2026-02-28,175,2026_02.xlsx,end
+1117,1117-Műegyetem rakpart – R épület,2026-02-02,2026-02-28,93,2026_02.xlsx,end
+1118,1118-Pázmány Péter sétány - Északi tömb,2026-02-01,2026-02-28,235,2026_02.xlsx,end
+1119,1119-Infopark - aluljáró,2026-02-01,2026-02-28,361,2026_02.xlsx,end
+1120,1120-Budapart Gate,2026-02-01,2026-02-28,325,2026_02.xlsx,end
+1121,1121-Csóka utca - Bogyó utca,2026-02-01,2026-02-28,174,2026_02.xlsx,end
+1122,1122-Szent Gellért-templom,2026-02-02,2026-02-28,37,2026_02.xlsx,end
+1123,1123-Karolina út - Tétényi út,2026-02-01,2026-02-28,165,2026_02.xlsx,end
+1124,1124-Vahot utca - Wartha Vince utca,2026-02-01,2026-02-28,81,2026_02.xlsx,end
+1125,1125-Bikás park M,2026-02-01,2026-02-28,172,2026_02.xlsx,end
+1126,1126-Szent Imre Kórház,2026-02-01,2026-02-28,81,2026_02.xlsx,end
+1127,1127-Fraknó utca - Bánk Bán utca,2026-02-01,2026-02-28,64,2026_02.xlsx,end
+1128,1128-Csonka János tér,2026-02-02,2026-02-28,195,2026_02.xlsx,end
+1129,1129-Bogdánfy utca - Neumann János utca,2026-02-01,2026-02-28,267,2026_02.xlsx,end
+1130,1130-Hauszmann Alajos utca - Fehérvári út,2026-02-01,2026-02-28,156,2026_02.xlsx,end
+1131,1131-Kelenföld vasútállomás M (Etele tér),2026-02-01,2026-02-28,487,2026_02.xlsx,end
+1132,1132-Budafoki út - Karinthy Frigyes út,2026-02-01,2026-02-28,181,2026_02.xlsx,end
+1133,1133-Vincellér utca - Bocskai út,2026-02-01,2026-02-28,186,2026_02.xlsx,end
+1134,1134-Hengermalom út – Budafoki út,2026-02-01,2026-02-28,241,2026_02.xlsx,end
+1135,1135-Hauszmann Alajos utca - Szerémi út,2026-02-01,2026-02-28,118,2026_02.xlsx,end
+1136,1136-Etele út - Fehérvári út,2026-02-01,2026-02-28,159,2026_02.xlsx,end
+1137,1137-Kopaszi-gát,2026-02-02,2026-02-28,102,2026_02.xlsx,end
+1138,1138-E.ON - Hengermalom út,2026-02-01,2026-02-28,93,2026_02.xlsx,end
+1139,1139-Bornemissza tér,2026-02-02,2026-02-28,59,2026_02.xlsx,end
+1140,1140-Andor utca - Fehérvári út,2026-02-05,2026-02-28,83,2026_02.xlsx,end
+1141,1141-Barázda utca,2026-02-01,2026-02-28,114,2026_02.xlsx,end
+1142,1142-Kalotaszeg utca,2026-02-02,2026-02-28,109,2026_02.xlsx,end
+1201,1201-BAH csomópont,2026-02-01,2026-02-28,58,2026_02.xlsx,end
+1202,1202-MOM Park,2026-02-02,2026-02-27,58,2026_02.xlsx,end
+1203,1203-Csörsz utca - MOM Kulturális Központ,2026-02-01,2026-02-28,22,2026_02.xlsx,end
+1204,1204-Városmajor - Nyúl utca,2026-02-01,2026-02-28,42,2026_02.xlsx,end
+1205,1205-Szilágyi Erzsébet fasor - Fogaskerekű,2026-02-01,2026-02-28,19,2026_02.xlsx,end
+1206,1206-Szent János Kórház,2026-02-01,2026-02-28,111,2026_02.xlsx,end
+1301,1301-Jászai Mari tér,2026-02-01,2026-02-28,881,2026_02.xlsx,end
+1302,1302-Szent István park,2026-02-01,2026-02-28,284,2026_02.xlsx,end
+1303,1303-Váci út - Victor Hugo utca,2026-02-01,2026-02-28,223,2026_02.xlsx,end
+1304,1304-Margitsziget,2026-02-01,2026-02-28,725,2026_02.xlsx,end
+1305,1305-Pannónia utca - Raoul Wallenberg utca,2026-02-01,2026-02-28,202,2026_02.xlsx,end
+1306,1306-Váci út-Bulcsú utca,2026-02-01,2026-02-28,597,2026_02.xlsx,end
+1307,1307-Dózsa György út M,2026-02-01,2026-02-28,264,2026_02.xlsx,end
+1308,1308-Hajós Alfréd Uszoda,2026-02-01,2026-02-28,746,2026_02.xlsx,end
+1309,1309-Palatinus Strand,2026-02-01,2026-02-28,323,2026_02.xlsx,end
+1310,1310-Zenélőkút,2026-02-01,2026-02-28,460,2026_02.xlsx,end
+1311,1311-Duna Aréna,2026-02-01,2026-02-28,216,2026_02.xlsx,end
+1312,1312-Forgách utca M,2026-02-01,2026-02-28,210,2026_02.xlsx,end
+1313,1313-Göncz Árpád Városközpont,2026-02-01,2026-02-28,172,2026_02.xlsx,end
+1314,1314-Árpád-híd M-József Attila Színház,2026-02-02,2026-02-28,187,2026_02.xlsx,end
+1315,1315-Párkány utca - Viza utca,2026-02-01,2026-02-28,437,2026_02.xlsx,end
+1316,1316-Kárpát utca - Tisza utca,2026-02-01,2026-02-28,212,2026_02.xlsx,end
+1317,1317-Népfürdő utca - Dunavirág utca,2026-02-01,2026-02-28,297,2026_02.xlsx,end
+1318,1318-Gogol utca - Pozsonyi utca,2026-02-01,2026-02-28,253,2026_02.xlsx,end
+1319,1319-Váci út - Süllő utca,2026-02-02,2026-02-28,248,2026_02.xlsx,end
+1320,1320-Béke tér,2026-02-01,2026-02-28,292,2026_02.xlsx,end
+1321,1321-Kassák Lajos utca,2026-02-01,2026-02-28,367,2026_02.xlsx,end
+1322,1322-Rákosrendező vasútállomás,2026-02-01,2026-02-28,234,2026_02.xlsx,end
+1323,1323-Hajdú utca - Szegedi út,2026-02-01,2026-02-28,185,2026_02.xlsx,end
+1324,1324-Pap Károly utca,2026-02-01,2026-02-28,190,2026_02.xlsx,end
+1325,1325-EY - Váci út 20.,2026-02-02,2026-02-28,100,2026_02.xlsx,end
+1326,1326-Groupama Green Court – Kassák Lajos utca,2026-02-01,2026-02-28,104,2026_02.xlsx,end
+1327,1327-Spirál irodaház - Dózsa György út,2026-02-01,2026-02-28,105,2026_02.xlsx,end
+1328,1328-Lőportár utca - Kassák Lajos utca,2026-02-01,2026-02-28,130,2026_02.xlsx,end
+1401,1401-Széchenyi fürdő,2026-02-01,2026-02-28,108,2026_02.xlsx,end
+1402,1402-Vágány utca-Róbert Károly körút,2026-02-01,2026-02-28,108,2026_02.xlsx,end
+1403,1403-Városligeti Műjégpálya és Csónakázótó,2026-02-01,2026-02-28,209,2026_02.xlsx,end
+1404,1404-Olof Palme sétány - Dvořák sétány,2026-02-01,2026-02-28,291,2026_02.xlsx,end
+1405,1405-Zichy Géza utca – Ajtósi Dürer sor,2026-02-01,2026-02-28,185,2026_02.xlsx,end
+1406,1406-Egressy út - Stefánia út,2026-02-01,2026-02-28,139,2026_02.xlsx,end
+1407,1407-Stefánia út - Thököly út,2026-02-01,2026-02-28,81,2026_02.xlsx,end
+1408,1408-Zugló vasútállomás,2026-02-02,2026-02-28,115,2026_02.xlsx,end
+1409,1409-Kacsóh Pongrác út,2026-02-01,2026-02-28,119,2026_02.xlsx,end
+1410,1410-Papp László Budapest Sportaréna,2026-02-01,2026-02-28,309,2026_02.xlsx,end
+1411,1411-Reiner Frigyes park,2026-02-01,2026-02-28,177,2026_02.xlsx,end
+6001,6001-Teréz krt. 34 (Zichy),2026-02-02,2026-02-28,9,2026_02.xlsx,end
+6002,6002-Teréz krt. 1,2026-02-06,2026-02-28,15,2026_02.xlsx,end
+6003,6003-Teréz krt. 2 (Király),2026-02-01,2026-02-28,227,2026_02.xlsx,end
+6004,6004-Oktogon 1,2026-02-10,2026-02-26,10,2026_02.xlsx,end
+6005,6005-Oktogon 2,2026-02-04,2026-02-25,13,2026_02.xlsx,end
+6006,6006-Teréz krt. 8,2026-02-08,2026-02-24,2,2026_02.xlsx,end
+6007,6007-Teréz krt. 7,2026-02-02,2026-02-28,7,2026_02.xlsx,end
+6008,6008-Teréz krt. 17,2026-02-02,2026-02-27,10,2026_02.xlsx,end
+6009,6009-Teréz krt. 23,2026-02-02,2026-02-27,6,2026_02.xlsx,end
+6010,6010-Teréz krt. 27,2026-02-08,2026-02-28,6,2026_02.xlsx,end
+6011,6011-Podmaniczky u. 22,2026-02-02,2026-02-28,35,2026_02.xlsx,end
+6012,6012-Teréz krt. 53,2026-02-02,2026-02-27,20,2026_02.xlsx,end
+6013,6013-Nyugati tér,2026-02-05,2026-02-28,21,2026_02.xlsx,end
+6014,6014-Teréz krt. 62,2026-02-09,2026-02-28,9,2026_02.xlsx,end
+6015,6015-Teréz krt. 58,2026-02-04,2026-02-25,6,2026_02.xlsx,end
+6016,6016-Teréz krt. 44,2026-02-03,2026-02-27,27,2026_02.xlsx,end
+6017,6017-Teréz krt. 24,2026-02-02,2026-02-25,12,2026_02.xlsx,end
+6018,6018-Teréz krt. 41,2026-02-01,2026-02-28,128,2026_02.xlsx,end
+6019,6019-Jókai utca 40,2026-02-02,2026-02-28,9,2026_02.xlsx,end
+6020,6020-Nyugati tér 1,2026-02-01,2026-02-28,25,2026_02.xlsx,end
+6021,6021-Bajcsy-Zsilinszky út 9,2026-02-03,2026-02-28,24,2026_02.xlsx,end
+6022,6022-Andrássy út 1,2026-02-04,2026-02-28,14,2026_02.xlsx,end
+6023,6023-Andrássy út 2,2026-02-03,2026-02-28,22,2026_02.xlsx,end
+6025,6025-Andrássy út 11,2026-02-02,2026-02-28,71,2026_02.xlsx,end
+6027,6027-Andrássy út 19,2026-02-22,2026-02-25,3,2026_02.xlsx,end
+6028,6028-Andrássy út 24,2026-02-03,2026-02-25,10,2026_02.xlsx,end
+6029,6029-Andrássy út 29,2026-02-13,2026-02-20,2,2026_02.xlsx,end
+6030,6030-Andrássy út 35,2026-02-02,2026-02-28,89,2026_02.xlsx,end
+6031,6031-Andrássy út 28,2026-02-02,2026-02-26,13,2026_02.xlsx,end
+6032,6032-Liszt Ferenc tér 12,2026-02-02,2026-02-27,14,2026_02.xlsx,end
+6033,6033-Andrássy út 44,2026-02-17,2026-02-28,9,2026_02.xlsx,end
+6034,6034-Bajcsy-Zsilinszky út 65 (nyugati),2026-02-01,2026-02-28,371,2026_02.xlsx,end
+6035,6035-Podmaniczky utca 5.,2026-02-01,2026-02-16,3,2026_02.xlsx,end
+6036,6036-Bajcsy-Zsilinszky út 21 (Ó utca),2026-02-04,2026-02-28,23,2026_02.xlsx,end
+6037,6037-Lázár utca 1,2026-02-05,2026-02-28,12,2026_02.xlsx,end
+6038,6038-Zichy Jenő u. 6,2026-02-07,2026-02-27,5,2026_02.xlsx,end
+6039,6039-Deák Ferenc tér 6,2026-02-05,2026-02-28,30,2026_02.xlsx,end
+6040,6040-Király utca 4,2026-02-01,2026-02-28,47,2026_02.xlsx,end
+6041,6041-Vasvári Pál utca 1,2026-02-01,2026-02-28,18,2026_02.xlsx,end
+6042,6042-Nagymező utca 2,2026-02-01,2026-02-27,22,2026_02.xlsx,end
+6043,6043-Hegedű u. 1/a,2026-02-01,2026-02-28,47,2026_02.xlsx,end
+6045,6045-Nagymező u. 12,2026-02-10,2026-02-28,12,2026_02.xlsx,end
+6046,6046-Nagymező u. 32,2026-02-07,2026-02-26,10,2026_02.xlsx,end
+6047,6047-Paulay Ede u. 12,2026-02-03,2026-02-11,2,2026_02.xlsx,end
+6048,6048-Ó utca 34.,2026-02-11,2026-02-28,12,2026_02.xlsx,end
+6049,6049-Zichy Jenő u. 31,2026-02-01,2026-02-28,67,2026_02.xlsx,end
+6050,6050-Dessewffy u. 19,2026-02-08,2026-02-28,20,2026_02.xlsx,end
+6051,6051-Király u. 20,2026-02-03,2026-02-28,19,2026_02.xlsx,end
+6052,6052-Székely Mihály utca 2,2026-02-01,2026-02-28,26,2026_02.xlsx,end
+6053,6053-Révay u. 26,2026-02-08,2026-02-25,9,2026_02.xlsx,end
+6054,6054-Dessewffy u. 2,2026-02-06,2026-02-27,16,2026_02.xlsx,end
+6055,6055-Bajcsy-Zsilinszky út 33,2026-02-09,2026-02-25,3,2026_02.xlsx,end
+6056,6056-Hajós u. 43,2026-02-01,2026-02-24,7,2026_02.xlsx,end
+6057,6057-Nagymező u. 41,2026-02-04,2026-02-27,5,2026_02.xlsx,end
+6058,6058-Székely Mihály u. 16,2026-02-02,2026-02-27,10,2026_02.xlsx,end
+6059,6059-Révay u. 16,2026-02-04,2026-02-28,5,2026_02.xlsx,end
+6061,6061-Ó utca 51,2026-02-11,2026-02-28,12,2026_02.xlsx,end
+6062,6062-Zichy Jenő utca 51,2026-02-02,2026-02-28,58,2026_02.xlsx,end
+6063,6063-Jókai utca 22,2026-02-04,2026-02-28,10,2026_02.xlsx,end
+6064,6064-Podmaniczky utca 21.,2026-02-01,2026-02-24,7,2026_02.xlsx,end
+6065,6065-Király u. 14,2026-02-02,2026-02-26,20,2026_02.xlsx,end
+6067,6067-Dessewffy u. 33,2026-02-04,2026-02-26,5,2026_02.xlsx,end
+6068,6068-Teréz krt. 11,2026-02-05,2026-02-26,6,2026_02.xlsx,end
+6069,6069-Révay utca 1,2026-02-02,2026-02-28,30,2026_02.xlsx,end
+6070,6070-Ó u. 12,2026-02-02,2026-02-28,15,2026_02.xlsx,end
+6071,6071-Lázár utca 7,2026-02-01,2026-02-24,11,2026_02.xlsx,end
+6072,6072-Bajcsy-Zsilinszky u. 59,2026-02-05,2026-02-28,28,2026_02.xlsx,end
+6073,6073-Podmaniczky utca 16.,2026-02-05,2026-02-23,4,2026_02.xlsx,end
+6074,6074-Hajós u. 14,2026-02-02,2026-02-27,18,2026_02.xlsx,end
+6075,6075-Ó u. 42,2026-02-22,2026-02-22,1,2026_02.xlsx,end
+6076,6076-Mozsár u. 5,2026-02-07,2026-02-28,7,2026_02.xlsx,end
+6077,6077-Dessewffy u. 36,2026-02-13,2026-02-22,3,2026_02.xlsx,end
+6078,6078-Weiner Leó u. 16,2026-02-20,2026-02-23,2,2026_02.xlsx,end
+6079,6079-Dalszínház utca 2,2026-02-02,2026-02-27,7,2026_02.xlsx,end
+6080,6080-Nagymező u. 47,2026-02-04,2026-02-28,14,2026_02.xlsx,end
+6081,6081-Bajcsy-Zsilinszky út 47,2026-02-05,2026-02-26,10,2026_02.xlsx,end
+6082,6082-Lovag u. 7,2026-02-23,2026-02-23,1,2026_02.xlsx,end
+6083,6083-Zichy Jenő utca 2,2026-02-01,2026-02-27,26,2026_02.xlsx,end
+6084,6084-Oktogon 3,2026-02-01,2026-02-28,61,2026_02.xlsx,end
+6101,6101-Kármán utca 4,2026-02-02,2026-02-28,75,2026_02.xlsx,end
+6102,6102-Eötvös utca 53,2026-02-09,2026-02-25,3,2026_02.xlsx,end
+6103,6103-Eötvös utca 39,2026-02-04,2026-02-27,7,2026_02.xlsx,end
+6104,6104-Eötvös utca 21,2026-02-02,2026-02-20,4,2026_02.xlsx,end
+6106,6106-Szófia utca 8,2026-02-02,2026-02-27,6,2026_02.xlsx,end
+6107,6107-Király utca 74,2026-02-06,2026-02-27,9,2026_02.xlsx,end
+6108,6108-Andrássy út 61,2026-02-05,2026-02-28,7,2026_02.xlsx,end
+6109,6109-Csengery utca 48,2026-02-03,2026-02-28,57,2026_02.xlsx,end
+6111,6111-Király utca 82,2026-02-01,2026-02-27,32,2026_02.xlsx,end
+6112,6112-Vörösmarty utca 77,2026-02-07,2026-02-17,7,2026_02.xlsx,end
+6113,6113-Vörösmarty utca 63,2026-02-05,2026-02-28,13,2026_02.xlsx,end
+6114,6114-Aradi utca 25,2026-02-07,2026-02-28,6,2026_02.xlsx,end
+6115,6115-Andrássy út 67,2026-02-05,2026-02-20,8,2026_02.xlsx,end
+6116,6116-Vörösmarty utca 26,2026-02-07,2026-02-25,6,2026_02.xlsx,end
+6117,6117-Hunyadi tér 8,2026-02-01,2026-02-28,12,2026_02.xlsx,end
+6119,6119-Szondi utca 36,2026-02-02,2026-02-28,78,2026_02.xlsx,end
+6120,6120-Izabella utca 73,2026-02-10,2026-02-25,4,2026_02.xlsx,end
+6121,6121-Aradi utca 34,2026-02-01,2026-02-20,6,2026_02.xlsx,end
+6122,6122-Andrássy út 73,2026-02-28,2026-02-28,1,2026_02.xlsx,end
+6123,6123-Szófia utca 22,2026-02-01,2026-02-27,16,2026_02.xlsx,end
+6124,6124-Király utca 98,2026-02-01,2026-02-28,77,2026_02.xlsx,end
+6125,6125-Rózsa utca 98,2026-02-11,2026-02-25,4,2026_02.xlsx,end
+6126,6126-Szondi utca 35,2026-02-02,2026-02-26,13,2026_02.xlsx,end
+6127,6127-Rózsa utca 76,2026-02-02,2026-02-19,8,2026_02.xlsx,end
+6128,6128-Rózsa utca 66,2026-02-02,2026-02-28,45,2026_02.xlsx,end
+6129,6129-Andrássy út 77,2026-02-18,2026-02-18,1,2026_02.xlsx,end
+6134,6134-Szondi utca 44/a,2026-02-04,2026-02-28,10,2026_02.xlsx,end
+6135,6135-Szív utca 38,2026-02-02,2026-02-28,23,2026_02.xlsx,end
+6136,6136-Szív utca 28,2026-02-10,2026-02-27,7,2026_02.xlsx,end
+6137,6137-Andrássy út 81,2026-02-01,2026-02-28,42,2026_02.xlsx,end
+6138,6138-Szív utca 19,2026-02-01,2026-02-28,39,2026_02.xlsx,end
+6139,6139-Szív utca 9,2026-02-05,2026-02-26,16,2026_02.xlsx,end
+6140,6140-Lövölde tér 6,2026-02-04,2026-02-28,48,2026_02.xlsx,end
+6141,6141-Bajnok utca 33,2026-02-10,2026-02-28,10,2026_02.xlsx,end
+6142,6142-Bajnok utca 21,2026-02-01,2026-02-28,8,2026_02.xlsx,end
+6143,6143-Bajnok utca 9,2026-02-01,2026-02-28,12,2026_02.xlsx,end
+6144,6144-Bajnok utca 2/a,2026-02-03,2026-02-15,5,2026_02.xlsx,end
+6145,6145-Szinyei Merse Pál utca 36,2026-02-01,2026-02-26,5,2026_02.xlsx,end
+6146,6146-Szinyei Merse Pál utca 19,2026-02-02,2026-02-28,33,2026_02.xlsx,end
+6147,6147-Szinyei Merse Pál utca 7,2026-02-01,2026-02-25,12,2026_02.xlsx,end
+6150,6150-Felső erdősor 20,2026-02-04,2026-02-25,8,2026_02.xlsx,end
+6151,6151-Felső erdősor 7,2026-02-02,2026-02-26,13,2026_02.xlsx,end
+6153,6153-Székely Bertalan utca 29,2026-02-02,2026-02-27,21,2026_02.xlsx,end
+6154,6154-Szondi utca 58,2026-02-02,2026-02-27,15,2026_02.xlsx,end
+6155,6155-Kmety György utca 16,2026-02-02,2026-02-27,32,2026_02.xlsx,end
+6156,6156-Aradi utca 59,2026-02-02,2026-02-27,7,2026_02.xlsx,end
+6158,6158-Bajza utca 41,2026-02-04,2026-02-25,10,2026_02.xlsx,end
+6159,6159-Bajza utca 38,2026-02-11,2026-02-28,18,2026_02.xlsx,end
+6161,6161-Benczúr utca 15,2026-02-02,2026-02-14,5,2026_02.xlsx,end
+6162,6162-Városligeti fasor 14 (Bajza),2026-02-01,2026-02-28,41,2026_02.xlsx,end
+6164,6164-Munkácsy Mihály utca 18,2026-02-02,2026-02-28,20,2026_02.xlsx,end
+6165,6165-Munkácsy Mihály utca 26-el szemben,2026-02-04,2026-02-27,10,2026_02.xlsx,end
+6166,6166-Munkácsy Mihály utca 10.,2026-02-13,2026-02-20,2,2026_02.xlsx,end
+6167,6167-Andrássy út 112,2026-02-19,2026-02-26,2,2026_02.xlsx,end
+6169,6169-Munkácsy Mihály utca 4,2026-02-26,2026-02-26,1,2026_02.xlsx,end
+6170,6170-Benczúr utca 28,2026-02-02,2026-02-26,12,2026_02.xlsx,end
+6172,6172-Andrássy út 129,2026-02-01,2026-02-28,11,2026_02.xlsx,end
+6173,6173-Rippl Rónai utca 42,2026-02-08,2026-02-27,16,2026_02.xlsx,end
+6174,6174-Rippl Rónai utca 29,2026-02-04,2026-02-28,7,2026_02.xlsx,end
+6175,6175-Lendvay utca 22,2026-02-02,2026-02-05,2,2026_02.xlsx,end
+6176,6176-Andrássy út 124,2026-02-13,2026-02-26,2,2026_02.xlsx,end
+6177,6177-Délibáb utca 30,2026-02-13,2026-02-23,2,2026_02.xlsx,end
+6178,6178-Bajza utca 49-51,2026-02-03,2026-02-26,14,2026_02.xlsx,end
+6180,6180-Lendvay utca 29,2026-02-02,2026-02-25,8,2026_02.xlsx,end
+6182,6182-Rippl Rónai utca 5,2026-02-13,2026-02-27,15,2026_02.xlsx,end
+6183,6183-Benczúr utca 38,2026-02-06,2026-02-28,24,2026_02.xlsx,end
+6184,6184-Podmaniczky utca 81,2026-02-05,2026-02-26,10,2026_02.xlsx,end
+6186,6186-Városligeti fasor 42 a,2026-02-02,2026-02-27,10,2026_02.xlsx,end
+6187,6187-Izabella utca 46,2026-02-09,2026-02-28,10,2026_02.xlsx,end
+6189,6189-Vörösmarty utca 49-51,2026-02-16,2026-02-28,3,2026_02.xlsx,end
+6190,6190-Andrássy út 78.,2026-02-27,2026-02-27,1,2026_02.xlsx,end
+6191,6191-Nagymező utca 29,2026-02-02,2026-02-27,45,2026_02.xlsx,end
+6192,6192-Bajza utca 58,2026-02-06,2026-02-28,20,2026_02.xlsx,end
+6193,6193-Jókai tér 10,2026-02-16,2026-02-20,5,2026_02.xlsx,end
+6195,6195-Csengery utca 60,2026-02-01,2026-02-27,22,2026_02.xlsx,end
+6196,6196-Csengery utca 88,2026-02-05,2026-02-26,12,2026_02.xlsx,end
+6198,6198-Andrássy út 66,2026-02-01,2026-02-27,13,2026_02.xlsx,end
+6199,6199-Podmaniczky utca Bubi állomás,2026-02-01,2026-02-27,12,2026_02.xlsx,end
+6200,6200-Teréz krt. 22.,2026-02-04,2026-02-26,6,2026_02.xlsx,end
+9994,9994-IT,2026-02-12,2026-02-12,1,2026_02.xlsx,end
+9998,9998-Közbringa-Déli,2026-02-26,2026-02-26,1,2026_02.xlsx,end
+0101,0101-Batthyány tér,2026-03-01,2026-03-05,256,2026_03.xlsx,start
+0102,0102-Szilágyi Dezső tér,2026-03-01,2026-03-05,93,2026_03.xlsx,start
+0103,0103-Clark Ádám tér,2026-03-01,2026-03-05,120,2026_03.xlsx,start
+0104,0104-Döbrentei tér,2026-03-01,2026-03-06,74,2026_03.xlsx,start
+0105,0105-Déli pályaudvar,2026-03-01,2026-03-05,54,2026_03.xlsx,start
+0106,0106-Krisztina tér,2026-03-01,2026-03-05,82,2026_03.xlsx,start
+0107,0107-Alkotás utca - Márvány utca,2026-03-02,2026-03-05,13,2026_03.xlsx,start
+0201,0201-Margit híd - Buda,2026-03-01,2026-03-05,147,2026_03.xlsx,start
+0202,0202-Horvát utca,2026-03-01,2026-03-05,49,2026_03.xlsx,start
+0203,0203-Bem József tér,2026-03-01,2026-03-05,78,2026_03.xlsx,start
+0204,0204-Széna tér,2026-03-01,2026-03-05,63,2026_03.xlsx,start
+0205,0205-Császár - Komjádi Uszoda,2026-03-01,2026-03-05,72,2026_03.xlsx,start
+0206,0206-Fény utcai piac,2026-03-01,2026-03-05,35,2026_03.xlsx,start
+0207,0207-Mechwart liget,2026-03-01,2026-03-05,50,2026_03.xlsx,start
+0208,0208-Millenáris park - Fény utca,2026-03-01,2026-03-05,19,2026_03.xlsx,start
+0209,0209-Margit körút - Tölgyfa utca,2026-03-01,2026-03-05,45,2026_03.xlsx,start
+0210,0210-Széll Kálmán tér,2026-03-01,2026-03-05,44,2026_03.xlsx,start
+0211,0211-Csalogány utca - Medve utca,2026-03-01,2026-03-05,84,2026_03.xlsx,start
+0212,0212-Zsigmond tér,2026-03-01,2026-03-05,31,2026_03.xlsx,start
+0213,0213-Millenáris,2026-03-01,2026-03-05,19,2026_03.xlsx,start
+0301,0301-Kolosy tér,2026-03-01,2026-03-05,35,2026_03.xlsx,start
+0302,0302-Szépvölgyi út H,2026-03-01,2026-03-05,54,2026_03.xlsx,start
+0303,0303-Bécsi út - Óbudai Egyetem,2026-03-01,2026-03-05,60,2026_03.xlsx,start
+0304,0304-Lajos utca - Nagyszombat utca,2026-03-01,2026-03-05,50,2026_03.xlsx,start
+0305,0305-Szent Margit Kórház,2026-03-02,2026-03-05,9,2026_03.xlsx,start
+0306,0306-Kiscelli utca - Zápor utca,2026-03-01,2026-03-05,15,2026_03.xlsx,start
+0307,0307-Szentlélek tér H,2026-03-01,2026-03-05,32,2026_03.xlsx,start
+0308,0308-Flórián tér,2026-03-01,2026-03-05,37,2026_03.xlsx,start
+0309,0309-Tímár utca H,2026-03-02,2026-03-05,21,2026_03.xlsx,start
+0310,0310-Kiscelli utca - Pacsirtamező utca,2026-03-01,2026-03-05,20,2026_03.xlsx,start
+0311,0311-Kórház utca - Polgár utca,2026-03-01,2026-03-05,26,2026_03.xlsx,start
+0312,0312-Szőlő utca - Vörösvári út,2026-03-01,2026-03-05,29,2026_03.xlsx,start
+0313,0313-Óbudai rendelőintézet,2026-03-02,2026-03-05,18,2026_03.xlsx,start
+0314,0314-Bécsi út - Vörösvári út,2026-03-01,2026-03-05,26,2026_03.xlsx,start
+0315,0315-Raktár utca - Szentendrei út,2026-03-01,2026-03-05,39,2026_03.xlsx,start
+0501,0501-Szent István körút - Vígszínház,2026-03-01,2026-03-05,59,2026_03.xlsx,start
+0502,0502-Szalay utca - Falk Miksa utca,2026-03-01,2026-03-05,100,2026_03.xlsx,start
+0503,0503-Bajcsy-Zsilinszky út - Kálmán Imre utca,2026-03-01,2026-03-05,49,2026_03.xlsx,start
+0504,0504-Vécsey utca,2026-03-01,2026-03-05,126,2026_03.xlsx,start
+0505,0505-Podmaniczky tér,2026-03-01,2026-03-05,107,2026_03.xlsx,start
+0506,0506-Szabadság tér,2026-03-01,2026-03-05,107,2026_03.xlsx,start
+0507,0507-Akadémia,2026-03-01,2026-03-05,62,2026_03.xlsx,start
+0508,0508-Erzsébet tér,2026-03-01,2026-03-05,111,2026_03.xlsx,start
+0509,0509-Eötvös tér,2026-03-01,2026-03-05,70,2026_03.xlsx,start
+0511,0511-Vigadó tér,2026-03-01,2026-03-05,69,2026_03.xlsx,start
+0512,0512-Vitkovics Mihály utca - Városház utca,2026-03-01,2026-03-05,76,2026_03.xlsx,start
+0513,0513-Március 15. tér,2026-03-01,2026-03-05,59,2026_03.xlsx,start
+0514,0514-Károlyi utca,2026-03-01,2026-03-05,101,2026_03.xlsx,start
+0515,0515-Fővám tér,2026-03-01,2026-03-05,170,2026_03.xlsx,start
+0516,0516-Ferenciek tere,2026-03-01,2026-03-05,104,2026_03.xlsx,start
+0517,0517-Városháza Park,2026-03-01,2026-03-06,118,2026_03.xlsx,start
+0518,0518-Deák tér,2026-03-01,2026-03-05,42,2026_03.xlsx,start
+0601,0601-Teréz körút - Király utca,2026-03-01,2026-03-06,14,2026_03.xlsx,start
+0602,0602-Hősök tere,2026-03-01,2026-03-06,59,2026_03.xlsx,start
+0603,0603-Nyugati pályaudvar,2026-03-01,2026-03-05,92,2026_03.xlsx,start
+0604,0604-Kodály körönd,2026-03-01,2026-03-05,86,2026_03.xlsx,start
+0605,0605-Teréz körút - Szondi utca,2026-03-01,2026-03-04,4,2026_03.xlsx,start
+0606,0606-Lövölde tér,2026-03-01,2026-03-05,106,2026_03.xlsx,start
+0607,0607-Oktogon,2026-03-01,2026-03-06,118,2026_03.xlsx,start
+0608,0608-Jókai utca - Zichy Jenő utca,2026-03-01,2026-03-05,4,2026_03.xlsx,start
+0609,0609-Andrássy út - Nagymező utca,2026-03-01,2026-03-05,37,2026_03.xlsx,start
+0610,0610-Andrássy út - Káldy Gyula utca,2026-03-02,2026-03-05,7,2026_03.xlsx,start
+0611,0611-Nyugati tér,2026-03-02,2026-03-04,2,2026_03.xlsx,start
+0612,0612-Városligeti fasor - Dózsa György út,2026-03-01,2026-03-05,66,2026_03.xlsx,start
+0613,0613-Ferdinánd híd - Podmaniczky utca,2026-03-01,2026-03-05,20,2026_03.xlsx,start
+0614,0614-Westend,2026-03-01,2026-03-05,15,2026_03.xlsx,start
+0615,0615-Pullman Hotel - Nagymező utca,2026-03-01,2026-03-05,14,2026_03.xlsx,start
+0616,0616-Hunyadi tér,2026-03-01,2026-03-05,9,2026_03.xlsx,start
+0617,0617-Nyugati pályaudvar M (Podmaniczky utca),2026-03-01,2026-03-05,50,2026_03.xlsx,start
+0618,0618-Szondi utca – Izabella utca,2026-03-01,2026-03-04,3,2026_03.xlsx,start
+0619,0619-Szondi utca – Bajza utca,2026-03-01,2026-03-05,55,2026_03.xlsx,start
+0620,0620-Westend - Balzac utca,2026-03-01,2026-03-05,39,2026_03.xlsx,start
+0701,0701-Gozsdu udvar,2026-03-01,2026-03-05,43,2026_03.xlsx,start
+0702,0702-Dózsa György út - Dembinszky utca,2026-03-01,2026-03-05,117,2026_03.xlsx,start
+0703,0703-Garay tér,2026-03-01,2026-03-05,84,2026_03.xlsx,start
+0704,0704-Klauzál tér,2026-03-01,2026-03-06,75,2026_03.xlsx,start
+0705,0705-Erzsébet körút - Wesselényi utca,2026-03-01,2026-03-06,67,2026_03.xlsx,start
+0706,0706-Rózsák tere,2026-03-01,2026-03-05,61,2026_03.xlsx,start
+0707,0707-Kéthly Anna tér,2026-03-01,2026-03-06,43,2026_03.xlsx,start
+0708,0708-Wesselényi utca - Síp utca,2026-03-01,2026-03-06,67,2026_03.xlsx,start
+0709,0709-Rumbach Sebestyén utca - BKK,2026-03-01,2026-03-05,88,2026_03.xlsx,start
+0710,0710-Almássy tér,2026-03-01,2026-03-06,78,2026_03.xlsx,start
+0711,0711-Bethlen Gábor tér,2026-03-01,2026-03-06,90,2026_03.xlsx,start
+0712,0712-Károly körút (Astoria M) - Zsinagóga,2026-03-01,2026-03-06,63,2026_03.xlsx,start
+0801,0801-Gyulai Pál utca - Rákóczi út,2026-03-01,2026-03-05,58,2026_03.xlsx,start
+0802,0802-Astoria,2026-03-01,2026-03-05,149,2026_03.xlsx,start
+0804,0804-Rákóczi tér,2026-03-01,2026-03-05,115,2026_03.xlsx,start
+0805,0805-Bródy Sándor utca - Múzeum körút,2026-03-02,2026-03-05,49,2026_03.xlsx,start
+0806,0806-József körút - Baross utca,2026-03-01,2026-03-06,169,2026_03.xlsx,start
+0807,0807-Mikszáth Kálmán tér,2026-03-01,2026-03-05,105,2026_03.xlsx,start
+0808,0808-Keleti pályaudvar,2026-03-01,2026-03-06,150,2026_03.xlsx,start
+0809,0809-Blaha Lujza tér M,2026-03-01,2026-03-05,168,2026_03.xlsx,start
+0810,0810-Horváth Mihály tér,2026-03-01,2026-03-05,94,2026_03.xlsx,start
+0811,0811-II. János Pál Pápa tér M,2026-03-01,2026-03-05,113,2026_03.xlsx,start
+0812,0812-Corvin sétány,2026-03-01,2026-03-05,223,2026_03.xlsx,start
+0813,0813-Semmelweis Klinikák M,2026-03-01,2026-03-05,166,2026_03.xlsx,start
+0814,0814-Tömő utca - Illés utca,2026-03-01,2026-03-05,81,2026_03.xlsx,start
+0815,0815-Diószegi Sámuel utca - Elnök utca,2026-03-01,2026-03-05,43,2026_03.xlsx,start
+0816,0816-Szenes Iván tér,2026-03-01,2026-03-05,15,2026_03.xlsx,start
+0817,0817-Nagyvárad tér M - NKE,2026-03-01,2026-03-05,81,2026_03.xlsx,start
+0818,0818-Ludovika tér,2026-03-01,2026-03-05,17,2026_03.xlsx,start
+0819,0819-Mátyás tér,2026-03-01,2026-03-05,109,2026_03.xlsx,start
+0820,0820-Teleki László tér,2026-03-01,2026-03-05,94,2026_03.xlsx,start
+0821,0821-Kálvária tér,2026-03-01,2026-03-06,83,2026_03.xlsx,start
+0822,0822-Szigony utca - Práter utca,2026-03-01,2026-03-05,154,2026_03.xlsx,start
+0823,0823-Bródy Sándor utca - Horánszky utca,2026-03-01,2026-03-05,84,2026_03.xlsx,start
+0824,0824-Blaha Lujza tér M - Márkus Emília utca,2026-03-01,2026-03-05,21,2026_03.xlsx,start
+0825,0825-Orczy tér,2026-03-01,2026-03-05,32,2026_03.xlsx,start
+0826,0826-Arena Mall bevásárlóközpont,2026-03-01,2026-03-05,23,2026_03.xlsx,start
+0901,0901-Markusovszky tér,2026-03-01,2026-03-05,80,2026_03.xlsx,start
+0902,0902-Üllői út - Ferenc Körút,2026-03-01,2026-03-05,135,2026_03.xlsx,start
+0903,0903-Corvinus Egyetem,2026-03-01,2026-03-05,151,2026_03.xlsx,start
+0904,0904-Boráros tér,2026-03-01,2026-03-05,123,2026_03.xlsx,start
+0905,0905-Kálvin tér,2026-03-01,2026-03-05,192,2026_03.xlsx,start
+0906,0906-Ferenc tér,2026-03-01,2026-03-05,142,2026_03.xlsx,start
+0907,0907-SOTE - Vendel utca,2026-03-01,2026-03-05,129,2026_03.xlsx,start
+0908,0908-Bakáts tér,2026-03-01,2026-03-05,84,2026_03.xlsx,start
+0909,0909-MÜPA-Nemzeti Színház H,2026-03-01,2026-03-05,123,2026_03.xlsx,start
+0910,0910-Népliget M (buszpályaudvar),2026-03-01,2026-03-05,36,2026_03.xlsx,start
+0911,0911-Ráday utca - Kinizsi utca,2026-03-01,2026-03-05,162,2026_03.xlsx,start
+0912,0912-Tóth Kálmán utca - Soroksári út,2026-03-01,2026-03-05,56,2026_03.xlsx,start
+0913,0913-Ecseri út M,2026-03-01,2026-03-05,45,2026_03.xlsx,start
+0914,0914-Pöttyös utca M,2026-03-01,2026-03-05,40,2026_03.xlsx,start
+0915,0915-Haller utca - Tűzoltó utca,2026-03-01,2026-03-05,33,2026_03.xlsx,start
+0916,0916-Ferencváros vasútállomás - Fék utca,2026-03-01,2026-03-04,15,2026_03.xlsx,start
+0917,0917-Kerekerdő Park,2026-03-01,2026-03-05,170,2026_03.xlsx,start
+0918,0918-Liliom utca - Tűzoltó utca,2026-03-01,2026-03-05,79,2026_03.xlsx,start
+0919,0919-Nagyvárad tér M - Vágóhíd utca,2026-03-02,2026-03-05,17,2026_03.xlsx,start
+0920,0920-Budapest Park,2026-03-01,2026-03-05,43,2026_03.xlsx,start
+0921,0921-Mester utca - Ferenc körút,2026-03-01,2026-03-05,104,2026_03.xlsx,start
+0922,0922-Haller utca – Mester utca,2026-03-01,2026-03-05,65,2026_03.xlsx,start
+0923,0923-Nádasdy utca (játszótér),2026-03-01,2026-03-05,70,2026_03.xlsx,start
+0924,0924-Haller utca - Soroksári út,2026-03-01,2026-03-05,74,2026_03.xlsx,start
+0925,0925-K&H Bank székház - Lechner Ödön fasor,2026-03-01,2026-03-05,41,2026_03.xlsx,start
+0926,0926-Metrodom - Vaskapu utca,2026-03-01,2026-03-05,30,2026_03.xlsx,start
+1101,1101-Szent Gellért tér,2026-03-01,2026-03-06,248,2026_03.xlsx,start
+1102,1102-Műegyetem,2026-03-01,2026-03-05,60,2026_03.xlsx,start
+1103,1103-Gárdonyi tér,2026-03-01,2026-03-06,119,2026_03.xlsx,start
+1104,1104-Petőfi híd - Buda,2026-03-01,2026-03-05,65,2026_03.xlsx,start
+1105,1105-Kőrösy József utca,2026-03-01,2026-03-05,84,2026_03.xlsx,start
+1106,1106-Budafoki út - Schönherz Kollégium,2026-03-01,2026-03-06,106,2026_03.xlsx,start
+1107,1107-Móricz Zsigmond körtér,2026-03-01,2026-03-06,141,2026_03.xlsx,start
+1108,1108-Pázmány Péter sétány - ELTE,2026-03-01,2026-03-05,189,2026_03.xlsx,start
+1109,1109-Újbuda-központ M,2026-03-01,2026-03-05,87,2026_03.xlsx,start
+1110,1110-Villányi út - Tas vezér utca,2026-03-01,2026-03-05,28,2026_03.xlsx,start
+1111,1111-Kosztolányi Dezső tér,2026-03-01,2026-03-05,65,2026_03.xlsx,start
+1112,1112-Bertalan Lajos utca - Stoczek utca,2026-03-01,2026-03-06,106,2026_03.xlsx,start
+1113,1113-Villányi út - Karolina út,2026-03-01,2026-03-05,37,2026_03.xlsx,start
+1114,1114-Bertalan Lajos utca - Műegyetem rakpart,2026-03-01,2026-03-05,81,2026_03.xlsx,start
+1115,"1115-Műegyetem, Q épület",2026-03-01,2026-03-05,204,2026_03.xlsx,start
+1116,1116-Egry József utca,2026-03-01,2026-03-05,79,2026_03.xlsx,start
+1117,1117-Műegyetem rakpart – R épület,2026-03-01,2026-03-05,40,2026_03.xlsx,start
+1118,1118-Pázmány Péter sétány - Északi tömb,2026-03-01,2026-03-05,88,2026_03.xlsx,start
+1119,1119-Infopark - aluljáró,2026-03-01,2026-03-05,116,2026_03.xlsx,start
+1120,1120-Budapart Gate,2026-03-01,2026-03-05,99,2026_03.xlsx,start
+1121,1121-Csóka utca - Bogyó utca,2026-03-01,2026-03-05,42,2026_03.xlsx,start
+1122,1122-Szent Gellért-templom,2026-03-01,2026-03-05,32,2026_03.xlsx,start
+1123,1123-Karolina út - Tétényi út,2026-03-01,2026-03-06,45,2026_03.xlsx,start
+1124,1124-Vahot utca - Wartha Vince utca,2026-03-01,2026-03-05,24,2026_03.xlsx,start
+1125,1125-Bikás park M,2026-03-01,2026-03-05,45,2026_03.xlsx,start
+1126,1126-Szent Imre Kórház,2026-03-01,2026-03-05,25,2026_03.xlsx,start
+1127,1127-Fraknó utca - Bánk Bán utca,2026-03-01,2026-03-05,30,2026_03.xlsx,start
+1128,1128-Csonka János tér,2026-03-01,2026-03-05,58,2026_03.xlsx,start
+1129,1129-Bogdánfy utca - Neumann János utca,2026-03-01,2026-03-05,72,2026_03.xlsx,start
+1130,1130-Hauszmann Alajos utca - Fehérvári út,2026-03-01,2026-03-05,46,2026_03.xlsx,start
+1131,1131-Kelenföld vasútállomás M (Etele tér),2026-03-01,2026-03-05,159,2026_03.xlsx,start
+1132,1132-Budafoki út - Karinthy Frigyes út,2026-03-01,2026-03-05,66,2026_03.xlsx,start
+1133,1133-Vincellér utca - Bocskai út,2026-03-01,2026-03-05,38,2026_03.xlsx,start
+1134,1134-Hengermalom út – Budafoki út,2026-03-01,2026-03-05,79,2026_03.xlsx,start
+1135,1135-Hauszmann Alajos utca - Szerémi út,2026-03-01,2026-03-05,34,2026_03.xlsx,start
+1136,1136-Etele út - Fehérvári út,2026-03-01,2026-03-05,52,2026_03.xlsx,start
+1137,1137-Kopaszi-gát,2026-03-01,2026-03-05,56,2026_03.xlsx,start
+1138,1138-E.ON - Hengermalom út,2026-03-01,2026-03-05,26,2026_03.xlsx,start
+1139,1139-Bornemissza tér,2026-03-01,2026-03-05,19,2026_03.xlsx,start
+1140,1140-Andor utca - Fehérvári út,2026-03-01,2026-03-05,61,2026_03.xlsx,start
+1141,1141-Barázda utca,2026-03-01,2026-03-05,30,2026_03.xlsx,start
+1142,1142-Kalotaszeg utca,2026-03-01,2026-03-05,41,2026_03.xlsx,start
+1201,1201-BAH csomópont,2026-03-01,2026-03-05,22,2026_03.xlsx,start
+1202,1202-MOM Park,2026-03-01,2026-03-05,16,2026_03.xlsx,start
+1203,1203-Csörsz utca - MOM Kulturális Központ,2026-03-02,2026-03-05,6,2026_03.xlsx,start
+1204,1204-Városmajor - Nyúl utca,2026-03-02,2026-03-05,19,2026_03.xlsx,start
+1205,1205-Szilágyi Erzsébet fasor - Fogaskerekű,2026-03-02,2026-03-05,3,2026_03.xlsx,start
+1206,1206-Szent János Kórház,2026-03-01,2026-03-05,40,2026_03.xlsx,start
+1301,1301-Jászai Mari tér,2026-03-01,2026-03-05,292,2026_03.xlsx,start
+1302,1302-Szent István park,2026-03-01,2026-03-05,96,2026_03.xlsx,start
+1303,1303-Váci út - Victor Hugo utca,2026-03-01,2026-03-05,61,2026_03.xlsx,start
+1304,1304-Margitsziget,2026-03-01,2026-03-05,321,2026_03.xlsx,start
+1305,1305-Pannónia utca - Raoul Wallenberg utca,2026-03-01,2026-03-05,66,2026_03.xlsx,start
+1306,1306-Váci út-Bulcsú utca,2026-03-01,2026-03-05,180,2026_03.xlsx,start
+1307,1307-Dózsa György út M,2026-03-01,2026-03-05,75,2026_03.xlsx,start
+1308,1308-Hajós Alfréd Uszoda,2026-03-01,2026-03-05,249,2026_03.xlsx,start
+1309,1309-Palatinus Strand,2026-03-01,2026-03-05,179,2026_03.xlsx,start
+1310,1310-Zenélőkút,2026-03-01,2026-03-05,186,2026_03.xlsx,start
+1311,1311-Duna Aréna,2026-03-01,2026-03-05,72,2026_03.xlsx,start
+1312,1312-Forgách utca M,2026-03-01,2026-03-05,56,2026_03.xlsx,start
+1313,1313-Göncz Árpád Városközpont,2026-03-01,2026-03-05,57,2026_03.xlsx,start
+1314,1314-Árpád-híd M-József Attila Színház,2026-03-01,2026-03-05,64,2026_03.xlsx,start
+1315,1315-Párkány utca - Viza utca,2026-03-01,2026-03-05,116,2026_03.xlsx,start
+1316,1316-Kárpát utca - Tisza utca,2026-03-01,2026-03-05,71,2026_03.xlsx,start
+1317,1317-Népfürdő utca - Dunavirág utca,2026-03-01,2026-03-05,114,2026_03.xlsx,start
+1318,1318-Gogol utca - Pozsonyi utca,2026-03-01,2026-03-05,61,2026_03.xlsx,start
+1319,1319-Váci út - Süllő utca,2026-03-01,2026-03-05,56,2026_03.xlsx,start
+1320,1320-Béke tér,2026-03-01,2026-03-05,82,2026_03.xlsx,start
+1321,1321-Kassák Lajos utca,2026-03-01,2026-03-05,108,2026_03.xlsx,start
+1322,1322-Rákosrendező vasútállomás,2026-03-01,2026-03-05,63,2026_03.xlsx,start
+1323,1323-Hajdú utca - Szegedi út,2026-03-01,2026-03-05,59,2026_03.xlsx,start
+1324,1324-Pap Károly utca,2026-03-01,2026-03-05,59,2026_03.xlsx,start
+1325,1325-EY - Váci út 20.,2026-03-01,2026-03-05,38,2026_03.xlsx,start
+1326,1326-Groupama Green Court – Kassák Lajos utca,2026-03-01,2026-03-05,36,2026_03.xlsx,start
+1327,1327-Spirál irodaház - Dózsa György út,2026-03-01,2026-03-05,26,2026_03.xlsx,start
+1328,1328-Lőportár utca - Kassák Lajos utca,2026-03-01,2026-03-05,33,2026_03.xlsx,start
+1401,1401-Széchenyi fürdő,2026-03-01,2026-03-05,37,2026_03.xlsx,start
+1402,1402-Vágány utca-Róbert Károly körút,2026-03-01,2026-03-05,39,2026_03.xlsx,start
+1403,1403-Városligeti Műjégpálya és Csónakázótó,2026-03-01,2026-03-05,40,2026_03.xlsx,start
+1404,1404-Olof Palme sétány - Dvořák sétány,2026-03-01,2026-03-05,112,2026_03.xlsx,start
+1405,1405-Zichy Géza utca – Ajtósi Dürer sor,2026-03-01,2026-03-05,51,2026_03.xlsx,start
+1406,1406-Egressy út - Stefánia út,2026-03-01,2026-03-05,42,2026_03.xlsx,start
+1407,1407-Stefánia út - Thököly út,2026-03-01,2026-03-05,23,2026_03.xlsx,start
+1408,1408-Zugló vasútállomás,2026-03-01,2026-03-05,28,2026_03.xlsx,start
+1409,1409-Kacsóh Pongrác út,2026-03-01,2026-03-05,42,2026_03.xlsx,start
+1410,1410-Papp László Budapest Sportaréna,2026-03-01,2026-03-06,124,2026_03.xlsx,start
+1411,1411-Reiner Frigyes park,2026-03-01,2026-03-06,42,2026_03.xlsx,start
+6002,6002-Teréz krt. 1,2026-03-01,2026-03-05,7,2026_03.xlsx,start
+6003,6003-Teréz krt. 2 (Király),2026-03-01,2026-03-05,80,2026_03.xlsx,start
+6004,6004-Oktogon 1,2026-03-04,2026-03-04,2,2026_03.xlsx,start
+6005,6005-Oktogon 2,2026-03-02,2026-03-02,1,2026_03.xlsx,start
+6006,6006-Teréz krt. 8,2026-03-04,2026-03-05,3,2026_03.xlsx,start
+6008,6008-Teréz krt. 17,2026-03-02,2026-03-04,2,2026_03.xlsx,start
+6010,6010-Teréz krt. 27,2026-03-02,2026-03-02,1,2026_03.xlsx,start
+6011,6011-Podmaniczky u. 22,2026-03-01,2026-03-05,11,2026_03.xlsx,start
+6012,6012-Teréz krt. 53,2026-03-04,2026-03-04,1,2026_03.xlsx,start
+6013,6013-Nyugati tér,2026-03-04,2026-03-04,1,2026_03.xlsx,start
+6016,6016-Teréz krt. 44,2026-03-01,2026-03-04,3,2026_03.xlsx,start
+6017,6017-Teréz krt. 24,2026-03-02,2026-03-04,6,2026_03.xlsx,start
+6018,6018-Teréz krt. 41,2026-03-01,2026-03-05,43,2026_03.xlsx,start
+6019,6019-Jókai utca 40,2026-03-05,2026-03-05,2,2026_03.xlsx,start
+6020,6020-Nyugati tér 1,2026-03-01,2026-03-04,9,2026_03.xlsx,start
+6021,6021-Bajcsy-Zsilinszky út 9,2026-03-04,2026-03-04,1,2026_03.xlsx,start
+6023,6023-Andrássy út 2,2026-03-02,2026-03-02,1,2026_03.xlsx,start
+6025,6025-Andrássy út 11,2026-03-01,2026-03-05,23,2026_03.xlsx,start
+6028,6028-Andrássy út 24,2026-03-01,2026-03-05,9,2026_03.xlsx,start
+6030,6030-Andrássy út 35,2026-03-01,2026-03-06,32,2026_03.xlsx,start
+6031,6031-Andrássy út 28,2026-03-04,2026-03-04,1,2026_03.xlsx,start
+6032,6032-Liszt Ferenc tér 12,2026-03-01,2026-03-05,6,2026_03.xlsx,start
+6033,6033-Andrássy út 44,2026-03-01,2026-03-01,1,2026_03.xlsx,start
+6034,6034-Bajcsy-Zsilinszky út 65 (nyugati),2026-03-01,2026-03-06,97,2026_03.xlsx,start
+6037,6037-Lázár utca 1,2026-03-04,2026-03-04,2,2026_03.xlsx,start
+6039,6039-Deák Ferenc tér 6,2026-03-01,2026-03-05,3,2026_03.xlsx,start
+6040,6040-Király utca 4,2026-03-02,2026-03-03,2,2026_03.xlsx,start
+6041,6041-Vasvári Pál utca 1,2026-03-01,2026-03-05,7,2026_03.xlsx,start
+6042,6042-Nagymező utca 2,2026-03-01,2026-03-05,16,2026_03.xlsx,start
+6043,6043-Hegedű u. 1/a,2026-03-01,2026-03-05,11,2026_03.xlsx,start
+6045,6045-Nagymező u. 12,2026-03-01,2026-03-04,5,2026_03.xlsx,start
+6046,6046-Nagymező u. 32,2026-03-02,2026-03-03,2,2026_03.xlsx,start
+6047,6047-Paulay Ede u. 12,2026-03-03,2026-03-05,2,2026_03.xlsx,start
+6048,6048-Ó utca 34.,2026-03-01,2026-03-01,2,2026_03.xlsx,start
+6049,6049-Zichy Jenő u. 31,2026-03-01,2026-03-05,22,2026_03.xlsx,start
+6050,6050-Dessewffy u. 19,2026-03-01,2026-03-05,3,2026_03.xlsx,start
+6051,6051-Király u. 20,2026-03-03,2026-03-03,1,2026_03.xlsx,start
+6052,6052-Székely Mihály utca 2,2026-03-01,2026-03-03,5,2026_03.xlsx,start
+6053,6053-Révay u. 26,2026-03-02,2026-03-02,1,2026_03.xlsx,start
+6058,6058-Székely Mihály u. 16,2026-03-02,2026-03-04,2,2026_03.xlsx,start
+6059,6059-Révay u. 16,2026-03-01,2026-03-03,3,2026_03.xlsx,start
+6061,6061-Ó utca 51,2026-03-01,2026-03-03,2,2026_03.xlsx,start
+6062,6062-Zichy Jenő utca 51,2026-03-01,2026-03-05,16,2026_03.xlsx,start
+6064,6064-Podmaniczky utca 21.,2026-03-05,2026-03-05,1,2026_03.xlsx,start
+6065,6065-Király u. 14,2026-03-01,2026-03-05,3,2026_03.xlsx,start
+6067,6067-Dessewffy u. 33,2026-03-01,2026-03-01,1,2026_03.xlsx,start
+6068,6068-Teréz krt. 11,2026-03-05,2026-03-05,1,2026_03.xlsx,start
+6069,6069-Révay utca 1,2026-03-01,2026-03-04,9,2026_03.xlsx,start
+6070,6070-Ó u. 12,2026-03-01,2026-03-05,3,2026_03.xlsx,start
+6072,6072-Bajcsy-Zsilinszky u. 59,2026-03-03,2026-03-04,2,2026_03.xlsx,start
+6074,6074-Hajós u. 14,2026-03-01,2026-03-04,2,2026_03.xlsx,start
+6075,6075-Ó u. 42,2026-03-01,2026-03-01,2,2026_03.xlsx,start
+6078,6078-Weiner Leó u. 16,2026-03-05,2026-03-05,1,2026_03.xlsx,start
+6080,6080-Nagymező u. 47,2026-03-02,2026-03-05,4,2026_03.xlsx,start
+6081,6081-Bajcsy-Zsilinszky út 47,2026-03-04,2026-03-04,1,2026_03.xlsx,start
+6083,6083-Zichy Jenő utca 2,2026-03-03,2026-03-04,3,2026_03.xlsx,start
+6084,6084-Oktogon 3,2026-03-01,2026-03-05,12,2026_03.xlsx,start
+6101,6101-Kármán utca 4,2026-03-02,2026-03-05,17,2026_03.xlsx,start
+6102,6102-Eötvös utca 53,2026-03-02,2026-03-02,2,2026_03.xlsx,start
+6104,6104-Eötvös utca 21,2026-03-01,2026-03-05,5,2026_03.xlsx,start
+6108,6108-Andrássy út 61,2026-03-03,2026-03-03,1,2026_03.xlsx,start
+6109,6109-Csengery utca 48,2026-03-01,2026-03-05,12,2026_03.xlsx,start
+6111,6111-Király utca 82,2026-03-01,2026-03-05,2,2026_03.xlsx,start
+6113,6113-Vörösmarty utca 63,2026-03-01,2026-03-04,8,2026_03.xlsx,start
+6114,6114-Aradi utca 25,2026-03-05,2026-03-05,1,2026_03.xlsx,start
+6116,6116-Vörösmarty utca 26,2026-03-04,2026-03-05,2,2026_03.xlsx,start
+6117,6117-Hunyadi tér 8,2026-03-05,2026-03-05,5,2026_03.xlsx,start
+6119,6119-Szondi utca 36,2026-03-01,2026-03-05,27,2026_03.xlsx,start
+6120,6120-Izabella utca 73,2026-03-04,2026-03-04,1,2026_03.xlsx,start
+6121,6121-Aradi utca 34,2026-03-01,2026-03-03,3,2026_03.xlsx,start
+6123,6123-Szófia utca 22,2026-03-02,2026-03-05,3,2026_03.xlsx,start
+6124,6124-Király utca 98,2026-03-01,2026-03-05,19,2026_03.xlsx,start
+6126,6126-Szondi utca 35,2026-03-01,2026-03-02,2,2026_03.xlsx,start
+6127,6127-Rózsa utca 76,2026-03-02,2026-03-04,3,2026_03.xlsx,start
+6128,6128-Rózsa utca 66,2026-03-01,2026-03-05,6,2026_03.xlsx,start
+6129,6129-Andrássy út 77,2026-03-02,2026-03-05,3,2026_03.xlsx,start
+6134,6134-Szondi utca 44/a,2026-03-01,2026-03-04,4,2026_03.xlsx,start
+6135,6135-Szív utca 38,2026-03-01,2026-03-05,7,2026_03.xlsx,start
+6137,6137-Andrássy út 81,2026-03-01,2026-03-05,12,2026_03.xlsx,start
+6138,6138-Szív utca 19,2026-03-01,2026-03-02,3,2026_03.xlsx,start
+6139,6139-Szív utca 9,2026-03-03,2026-03-05,5,2026_03.xlsx,start
+6140,6140-Lövölde tér 6,2026-03-01,2026-03-05,7,2026_03.xlsx,start
+6141,6141-Bajnok utca 33,2026-03-02,2026-03-04,6,2026_03.xlsx,start
+6142,6142-Bajnok utca 21,2026-03-01,2026-03-03,3,2026_03.xlsx,start
+6145,6145-Szinyei Merse Pál utca 36,2026-03-02,2026-03-02,1,2026_03.xlsx,start
+6146,6146-Szinyei Merse Pál utca 19,2026-03-01,2026-03-06,8,2026_03.xlsx,start
+6147,6147-Szinyei Merse Pál utca 7,2026-03-02,2026-03-03,4,2026_03.xlsx,start
+6150,6150-Felső erdősor 20,2026-03-01,2026-03-03,4,2026_03.xlsx,start
+6153,6153-Székely Bertalan utca 29,2026-03-03,2026-03-03,2,2026_03.xlsx,start
+6154,6154-Szondi utca 58,2026-03-02,2026-03-04,6,2026_03.xlsx,start
+6155,6155-Kmety György utca 16,2026-03-01,2026-03-05,5,2026_03.xlsx,start
+6156,6156-Aradi utca 59,2026-03-01,2026-03-05,4,2026_03.xlsx,start
+6159,6159-Bajza utca 38,2026-03-03,2026-03-05,3,2026_03.xlsx,start
+6161,6161-Benczúr utca 15,2026-03-02,2026-03-05,5,2026_03.xlsx,start
+6162,6162-Városligeti fasor 14 (Bajza),2026-03-01,2026-03-04,9,2026_03.xlsx,start
+6164,6164-Munkácsy Mihály utca 18,2026-03-01,2026-03-05,6,2026_03.xlsx,start
+6167,6167-Andrássy út 112,2026-03-01,2026-03-02,3,2026_03.xlsx,start
+6170,6170-Benczúr utca 28,2026-03-04,2026-03-04,1,2026_03.xlsx,start
+6173,6173-Rippl Rónai utca 42,2026-03-01,2026-03-05,9,2026_03.xlsx,start
+6174,6174-Rippl Rónai utca 29,2026-03-01,2026-03-05,7,2026_03.xlsx,start
+6176,6176-Andrássy út 124,2026-03-01,2026-03-01,1,2026_03.xlsx,start
+6177,6177-Délibáb utca 30,2026-03-03,2026-03-05,2,2026_03.xlsx,start
+6178,6178-Bajza utca 49-51,2026-03-05,2026-03-05,2,2026_03.xlsx,start
+6180,6180-Lendvay utca 29,2026-03-02,2026-03-03,3,2026_03.xlsx,start
+6183,6183-Benczúr utca 38,2026-03-02,2026-03-04,3,2026_03.xlsx,start
+6184,6184-Podmaniczky utca 81,2026-03-04,2026-03-04,2,2026_03.xlsx,start
+6186,6186-Városligeti fasor 42 a,2026-03-02,2026-03-04,2,2026_03.xlsx,start
+6187,6187-Izabella utca 46,2026-03-01,2026-03-04,4,2026_03.xlsx,start
+6189,6189-Vörösmarty utca 49-51,2026-03-01,2026-03-02,2,2026_03.xlsx,start
+6190,6190-Andrássy út 78.,2026-03-05,2026-03-05,2,2026_03.xlsx,start
+6191,6191-Nagymező utca 29,2026-03-01,2026-03-05,6,2026_03.xlsx,start
+6192,6192-Bajza utca 58,2026-03-03,2026-03-05,5,2026_03.xlsx,start
+6193,6193-Jókai tér 10,2026-03-02,2026-03-05,4,2026_03.xlsx,start
+6195,6195-Csengery utca 60,2026-03-02,2026-03-05,4,2026_03.xlsx,start
+6196,6196-Csengery utca 88,2026-03-01,2026-03-03,3,2026_03.xlsx,start
+6199,6199-Podmaniczky utca Bubi állomás,2026-03-03,2026-03-03,1,2026_03.xlsx,start
+6200,6200-Teréz krt. 22.,2026-03-01,2026-03-03,3,2026_03.xlsx,start
+9015,9015-Közbringa-Mini6,2026-03-03,2026-03-03,2,2026_03.xlsx,start
+9999,9999-Közbringa-Műhely,2026-03-01,2026-03-01,2,2026_03.xlsx,start
+0101,0101-Batthyány tér,2026-03-01,2026-03-05,255,2026_03.xlsx,end
+0102,0102-Szilágyi Dezső tér,2026-03-01,2026-03-05,95,2026_03.xlsx,end
+0103,0103-Clark Ádám tér,2026-03-01,2026-03-05,118,2026_03.xlsx,end
+0104,0104-Döbrentei tér,2026-03-01,2026-03-05,73,2026_03.xlsx,end
+0105,0105-Déli pályaudvar,2026-03-01,2026-03-05,52,2026_03.xlsx,end
+0106,0106-Krisztina tér,2026-03-01,2026-03-05,78,2026_03.xlsx,end
+0107,0107-Alkotás utca - Márvány utca,2026-03-01,2026-03-05,14,2026_03.xlsx,end
+0201,0201-Margit híd - Buda,2026-03-01,2026-03-05,145,2026_03.xlsx,end
+0202,0202-Horvát utca,2026-03-01,2026-03-05,48,2026_03.xlsx,end
+0203,0203-Bem József tér,2026-03-01,2026-03-05,77,2026_03.xlsx,end
+0204,0204-Széna tér,2026-03-01,2026-03-05,65,2026_03.xlsx,end
+0205,0205-Császár - Komjádi Uszoda,2026-03-01,2026-03-05,73,2026_03.xlsx,end
+0206,0206-Fény utcai piac,2026-03-01,2026-03-05,35,2026_03.xlsx,end
+0207,0207-Mechwart liget,2026-03-01,2026-03-05,52,2026_03.xlsx,end
+0208,0208-Millenáris park - Fény utca,2026-03-01,2026-03-05,18,2026_03.xlsx,end
+0209,0209-Margit körút - Tölgyfa utca,2026-03-01,2026-03-05,44,2026_03.xlsx,end
+0210,0210-Széll Kálmán tér,2026-03-01,2026-03-05,43,2026_03.xlsx,end
+0211,0211-Csalogány utca - Medve utca,2026-03-01,2026-03-05,88,2026_03.xlsx,end
+0212,0212-Zsigmond tér,2026-03-01,2026-03-05,31,2026_03.xlsx,end
+0213,0213-Millenáris,2026-03-01,2026-03-05,17,2026_03.xlsx,end
+0301,0301-Kolosy tér,2026-03-01,2026-03-05,39,2026_03.xlsx,end
+0302,0302-Szépvölgyi út H,2026-03-01,2026-03-05,55,2026_03.xlsx,end
+0303,0303-Bécsi út - Óbudai Egyetem,2026-03-01,2026-03-05,58,2026_03.xlsx,end
+0304,0304-Lajos utca - Nagyszombat utca,2026-03-01,2026-03-05,44,2026_03.xlsx,end
+0305,0305-Szent Margit Kórház,2026-03-01,2026-03-05,8,2026_03.xlsx,end
+0306,0306-Kiscelli utca - Zápor utca,2026-03-01,2026-03-05,16,2026_03.xlsx,end
+0307,0307-Szentlélek tér H,2026-03-01,2026-03-05,34,2026_03.xlsx,end
+0308,0308-Flórián tér,2026-03-01,2026-03-05,37,2026_03.xlsx,end
+0309,0309-Tímár utca H,2026-03-02,2026-03-05,22,2026_03.xlsx,end
+0310,0310-Kiscelli utca - Pacsirtamező utca,2026-03-01,2026-03-05,22,2026_03.xlsx,end
+0311,0311-Kórház utca - Polgár utca,2026-03-01,2026-03-05,25,2026_03.xlsx,end
+0312,0312-Szőlő utca - Vörösvári út,2026-03-01,2026-03-05,32,2026_03.xlsx,end
+0313,0313-Óbudai rendelőintézet,2026-03-02,2026-03-05,18,2026_03.xlsx,end
+0314,0314-Bécsi út - Vörösvári út,2026-03-01,2026-03-05,31,2026_03.xlsx,end
+0315,0315-Raktár utca - Szentendrei út,2026-03-01,2026-03-05,38,2026_03.xlsx,end
+0501,0501-Szent István körút - Vígszínház,2026-03-01,2026-03-05,56,2026_03.xlsx,end
+0502,0502-Szalay utca - Falk Miksa utca,2026-03-01,2026-03-05,93,2026_03.xlsx,end
+0503,0503-Bajcsy-Zsilinszky út - Kálmán Imre utca,2026-03-01,2026-03-05,38,2026_03.xlsx,end
+0504,0504-Vécsey utca,2026-03-01,2026-03-05,115,2026_03.xlsx,end
+0505,0505-Podmaniczky tér,2026-03-01,2026-03-05,94,2026_03.xlsx,end
+0506,0506-Szabadság tér,2026-03-01,2026-03-05,103,2026_03.xlsx,end
+0507,0507-Akadémia,2026-03-01,2026-03-05,59,2026_03.xlsx,end
+0508,0508-Erzsébet tér,2026-03-01,2026-03-05,100,2026_03.xlsx,end
+0509,0509-Eötvös tér,2026-03-01,2026-03-05,69,2026_03.xlsx,end
+0511,0511-Vigadó tér,2026-03-01,2026-03-05,67,2026_03.xlsx,end
+0512,0512-Vitkovics Mihály utca - Városház utca,2026-03-01,2026-03-05,70,2026_03.xlsx,end
+0513,0513-Március 15. tér,2026-03-01,2026-03-05,53,2026_03.xlsx,end
+0514,0514-Károlyi utca,2026-03-01,2026-03-05,103,2026_03.xlsx,end
+0515,0515-Fővám tér,2026-03-01,2026-03-05,166,2026_03.xlsx,end
+0516,0516-Ferenciek tere,2026-03-01,2026-03-05,103,2026_03.xlsx,end
+0517,0517-Városháza Park,2026-03-01,2026-03-06,129,2026_03.xlsx,end
+0518,0518-Deák tér,2026-03-01,2026-03-05,46,2026_03.xlsx,end
+0601,0601-Teréz körút - Király utca,2026-03-01,2026-03-06,19,2026_03.xlsx,end
+0602,0602-Hősök tere,2026-03-01,2026-03-05,55,2026_03.xlsx,end
+0603,0603-Nyugati pályaudvar,2026-03-01,2026-03-05,88,2026_03.xlsx,end
+0604,0604-Kodály körönd,2026-03-01,2026-03-05,73,2026_03.xlsx,end
+0605,0605-Teréz körút - Szondi utca,2026-03-01,2026-03-05,4,2026_03.xlsx,end
+0606,0606-Lövölde tér,2026-03-01,2026-03-05,103,2026_03.xlsx,end
+0607,0607-Oktogon,2026-03-01,2026-03-05,108,2026_03.xlsx,end
+0608,0608-Jókai utca - Zichy Jenő utca,2026-03-01,2026-03-05,7,2026_03.xlsx,end
+0609,0609-Andrássy út - Nagymező utca,2026-03-01,2026-03-05,36,2026_03.xlsx,end
+0610,0610-Andrássy út - Káldy Gyula utca,2026-03-01,2026-03-05,6,2026_03.xlsx,end
+0611,0611-Nyugati tér,2026-03-01,2026-03-05,11,2026_03.xlsx,end
+0612,0612-Városligeti fasor - Dózsa György út,2026-03-01,2026-03-05,66,2026_03.xlsx,end
+0613,0613-Ferdinánd híd - Podmaniczky utca,2026-03-01,2026-03-05,19,2026_03.xlsx,end
+0614,0614-Westend,2026-03-01,2026-03-05,14,2026_03.xlsx,end
+0615,0615-Pullman Hotel - Nagymező utca,2026-03-01,2026-03-05,13,2026_03.xlsx,end
+0616,0616-Hunyadi tér,2026-03-01,2026-03-05,5,2026_03.xlsx,end
+0617,0617-Nyugati pályaudvar M (Podmaniczky utca),2026-03-01,2026-03-05,41,2026_03.xlsx,end
+0618,0618-Szondi utca – Izabella utca,2026-03-01,2026-03-05,8,2026_03.xlsx,end
+0619,0619-Szondi utca – Bajza utca,2026-03-01,2026-03-05,51,2026_03.xlsx,end
+0620,0620-Westend - Balzac utca,2026-03-01,2026-03-05,35,2026_03.xlsx,end
+0701,0701-Gozsdu udvar,2026-03-01,2026-03-05,40,2026_03.xlsx,end
+0702,0702-Dózsa György út - Dembinszky utca,2026-03-01,2026-03-05,115,2026_03.xlsx,end
+0703,0703-Garay tér,2026-03-01,2026-03-05,80,2026_03.xlsx,end
+0704,0704-Klauzál tér,2026-03-01,2026-03-05,65,2026_03.xlsx,end
+0705,0705-Erzsébet körút - Wesselényi utca,2026-03-01,2026-03-05,61,2026_03.xlsx,end
+0706,0706-Rózsák tere,2026-03-01,2026-03-05,63,2026_03.xlsx,end
+0707,0707-Kéthly Anna tér,2026-03-01,2026-03-05,38,2026_03.xlsx,end
+0708,0708-Wesselényi utca - Síp utca,2026-03-01,2026-03-05,69,2026_03.xlsx,end
+0709,0709-Rumbach Sebestyén utca - BKK,2026-03-01,2026-03-05,78,2026_03.xlsx,end
+0710,0710-Almássy tér,2026-03-01,2026-03-05,77,2026_03.xlsx,end
+0711,0711-Bethlen Gábor tér,2026-03-01,2026-03-05,90,2026_03.xlsx,end
+0712,0712-Károly körút (Astoria M) - Zsinagóga,2026-03-01,2026-03-06,58,2026_03.xlsx,end
+0801,0801-Gyulai Pál utca - Rákóczi út,2026-03-01,2026-03-05,57,2026_03.xlsx,end
+0802,0802-Astoria,2026-03-01,2026-03-05,147,2026_03.xlsx,end
+0804,0804-Rákóczi tér,2026-03-01,2026-03-05,113,2026_03.xlsx,end
+0805,0805-Bródy Sándor utca - Múzeum körút,2026-03-01,2026-03-05,49,2026_03.xlsx,end
+0806,0806-József körút - Baross utca,2026-03-01,2026-03-05,171,2026_03.xlsx,end
+0807,0807-Mikszáth Kálmán tér,2026-03-01,2026-03-05,105,2026_03.xlsx,end
+0808,0808-Keleti pályaudvar,2026-03-01,2026-03-05,148,2026_03.xlsx,end
+0809,0809-Blaha Lujza tér M,2026-03-01,2026-03-05,167,2026_03.xlsx,end
+0810,0810-Horváth Mihály tér,2026-03-01,2026-03-05,92,2026_03.xlsx,end
+0811,0811-II. János Pál Pápa tér M,2026-03-01,2026-03-05,115,2026_03.xlsx,end
+0812,0812-Corvin sétány,2026-03-01,2026-03-05,215,2026_03.xlsx,end
+0813,0813-Semmelweis Klinikák M,2026-03-01,2026-03-05,164,2026_03.xlsx,end
+0814,0814-Tömő utca - Illés utca,2026-03-01,2026-03-05,85,2026_03.xlsx,end
+0815,0815-Diószegi Sámuel utca - Elnök utca,2026-03-01,2026-03-05,44,2026_03.xlsx,end
+0816,0816-Szenes Iván tér,2026-03-02,2026-03-05,17,2026_03.xlsx,end
+0817,0817-Nagyvárad tér M - NKE,2026-03-01,2026-03-05,79,2026_03.xlsx,end
+0818,0818-Ludovika tér,2026-03-01,2026-03-05,18,2026_03.xlsx,end
+0819,0819-Mátyás tér,2026-03-01,2026-03-05,112,2026_03.xlsx,end
+0820,0820-Teleki László tér,2026-03-01,2026-03-05,91,2026_03.xlsx,end
+0821,0821-Kálvária tér,2026-03-01,2026-03-05,78,2026_03.xlsx,end
+0822,0822-Szigony utca - Práter utca,2026-03-01,2026-03-05,156,2026_03.xlsx,end
+0823,0823-Bródy Sándor utca - Horánszky utca,2026-03-01,2026-03-05,83,2026_03.xlsx,end
+0824,0824-Blaha Lujza tér M - Márkus Emília utca,2026-03-01,2026-03-05,21,2026_03.xlsx,end
+0825,0825-Orczy tér,2026-03-01,2026-03-05,32,2026_03.xlsx,end
+0826,0826-Arena Mall bevásárlóközpont,2026-03-01,2026-03-05,23,2026_03.xlsx,end
+0901,0901-Markusovszky tér,2026-03-01,2026-03-05,80,2026_03.xlsx,end
+0902,0902-Üllői út - Ferenc Körút,2026-03-01,2026-03-05,135,2026_03.xlsx,end
+0903,0903-Corvinus Egyetem,2026-03-01,2026-03-05,148,2026_03.xlsx,end
+0904,0904-Boráros tér,2026-03-01,2026-03-05,123,2026_03.xlsx,end
+0905,0905-Kálvin tér,2026-03-01,2026-03-05,193,2026_03.xlsx,end
+0906,0906-Ferenc tér,2026-03-01,2026-03-06,136,2026_03.xlsx,end
+0907,0907-SOTE - Vendel utca,2026-03-01,2026-03-05,129,2026_03.xlsx,end
+0908,0908-Bakáts tér,2026-03-01,2026-03-05,86,2026_03.xlsx,end
+0909,0909-MÜPA-Nemzeti Színház H,2026-03-01,2026-03-05,117,2026_03.xlsx,end
+0910,0910-Népliget M (buszpályaudvar),2026-03-01,2026-03-05,36,2026_03.xlsx,end
+0911,0911-Ráday utca - Kinizsi utca,2026-03-01,2026-03-05,159,2026_03.xlsx,end
+0912,0912-Tóth Kálmán utca - Soroksári út,2026-03-01,2026-03-05,59,2026_03.xlsx,end
+0913,0913-Ecseri út M,2026-03-01,2026-03-05,40,2026_03.xlsx,end
+0914,0914-Pöttyös utca M,2026-03-01,2026-03-05,52,2026_03.xlsx,end
+0915,0915-Haller utca - Tűzoltó utca,2026-03-01,2026-03-05,35,2026_03.xlsx,end
+0916,0916-Ferencváros vasútállomás - Fék utca,2026-03-01,2026-03-05,16,2026_03.xlsx,end
+0917,0917-Kerekerdő Park,2026-03-01,2026-03-05,168,2026_03.xlsx,end
+0918,0918-Liliom utca - Tűzoltó utca,2026-03-01,2026-03-05,75,2026_03.xlsx,end
+0919,0919-Nagyvárad tér M - Vágóhíd utca,2026-03-02,2026-03-05,18,2026_03.xlsx,end
+0920,0920-Budapest Park,2026-03-01,2026-03-05,40,2026_03.xlsx,end
+0921,0921-Mester utca - Ferenc körút,2026-03-01,2026-03-05,102,2026_03.xlsx,end
+0922,0922-Haller utca – Mester utca,2026-03-01,2026-03-05,63,2026_03.xlsx,end
+0923,0923-Nádasdy utca (játszótér),2026-03-01,2026-03-05,73,2026_03.xlsx,end
+0924,0924-Haller utca - Soroksári út,2026-03-01,2026-03-05,72,2026_03.xlsx,end
+0925,0925-K&H Bank székház - Lechner Ödön fasor,2026-03-01,2026-03-05,39,2026_03.xlsx,end
+0926,0926-Metrodom - Vaskapu utca,2026-03-01,2026-03-05,29,2026_03.xlsx,end
+1101,1101-Szent Gellért tér,2026-03-01,2026-03-05,246,2026_03.xlsx,end
+1102,1102-Műegyetem,2026-03-01,2026-03-05,61,2026_03.xlsx,end
+1103,1103-Gárdonyi tér,2026-03-01,2026-03-06,118,2026_03.xlsx,end
+1104,1104-Petőfi híd - Buda,2026-03-01,2026-03-05,60,2026_03.xlsx,end
+1105,1105-Kőrösy József utca,2026-03-01,2026-03-05,81,2026_03.xlsx,end
+1106,1106-Budafoki út - Schönherz Kollégium,2026-03-01,2026-03-05,106,2026_03.xlsx,end
+1107,1107-Móricz Zsigmond körtér,2026-03-01,2026-03-05,133,2026_03.xlsx,end
+1108,1108-Pázmány Péter sétány - ELTE,2026-03-01,2026-03-05,185,2026_03.xlsx,end
+1109,1109-Újbuda-központ M,2026-03-01,2026-03-05,87,2026_03.xlsx,end
+1110,1110-Villányi út - Tas vezér utca,2026-03-01,2026-03-05,24,2026_03.xlsx,end
+1111,1111-Kosztolányi Dezső tér,2026-03-01,2026-03-05,65,2026_03.xlsx,end
+1112,1112-Bertalan Lajos utca - Stoczek utca,2026-03-01,2026-03-05,105,2026_03.xlsx,end
+1113,1113-Villányi út - Karolina út,2026-03-01,2026-03-05,36,2026_03.xlsx,end
+1114,1114-Bertalan Lajos utca - Műegyetem rakpart,2026-03-01,2026-03-05,79,2026_03.xlsx,end
+1115,"1115-Műegyetem, Q épület",2026-03-01,2026-03-05,199,2026_03.xlsx,end
+1116,1116-Egry József utca,2026-03-01,2026-03-05,75,2026_03.xlsx,end
+1117,1117-Műegyetem rakpart – R épület,2026-03-01,2026-03-05,39,2026_03.xlsx,end
+1118,1118-Pázmány Péter sétány - Északi tömb,2026-03-01,2026-03-05,85,2026_03.xlsx,end
+1119,1119-Infopark - aluljáró,2026-03-01,2026-03-05,113,2026_03.xlsx,end
+1120,1120-Budapart Gate,2026-03-01,2026-03-05,96,2026_03.xlsx,end
+1121,1121-Csóka utca - Bogyó utca,2026-03-01,2026-03-05,37,2026_03.xlsx,end
+1122,1122-Szent Gellért-templom,2026-03-01,2026-03-05,25,2026_03.xlsx,end
+1123,1123-Karolina út - Tétényi út,2026-03-01,2026-03-05,49,2026_03.xlsx,end
+1124,1124-Vahot utca - Wartha Vince utca,2026-03-01,2026-03-05,19,2026_03.xlsx,end
+1125,1125-Bikás park M,2026-03-01,2026-03-05,44,2026_03.xlsx,end
+1126,1126-Szent Imre Kórház,2026-03-02,2026-03-05,23,2026_03.xlsx,end
+1127,1127-Fraknó utca - Bánk Bán utca,2026-03-01,2026-03-05,27,2026_03.xlsx,end
+1128,1128-Csonka János tér,2026-03-01,2026-03-05,56,2026_03.xlsx,end
+1129,1129-Bogdánfy utca - Neumann János utca,2026-03-01,2026-03-05,70,2026_03.xlsx,end
+1130,1130-Hauszmann Alajos utca - Fehérvári út,2026-03-01,2026-03-05,42,2026_03.xlsx,end
+1131,1131-Kelenföld vasútállomás M (Etele tér),2026-03-01,2026-03-05,162,2026_03.xlsx,end
+1132,1132-Budafoki út - Karinthy Frigyes út,2026-03-01,2026-03-05,63,2026_03.xlsx,end
+1133,1133-Vincellér utca - Bocskai út,2026-03-01,2026-03-05,40,2026_03.xlsx,end
+1134,1134-Hengermalom út – Budafoki út,2026-03-01,2026-03-05,77,2026_03.xlsx,end
+1135,1135-Hauszmann Alajos utca - Szerémi út,2026-03-01,2026-03-05,32,2026_03.xlsx,end
+1136,1136-Etele út - Fehérvári út,2026-03-01,2026-03-05,51,2026_03.xlsx,end
+1137,1137-Kopaszi-gát,2026-03-01,2026-03-05,54,2026_03.xlsx,end
+1138,1138-E.ON - Hengermalom út,2026-03-01,2026-03-05,24,2026_03.xlsx,end
+1139,1139-Bornemissza tér,2026-03-01,2026-03-05,23,2026_03.xlsx,end
+1140,1140-Andor utca - Fehérvári út,2026-03-01,2026-03-05,54,2026_03.xlsx,end
+1141,1141-Barázda utca,2026-03-01,2026-03-05,29,2026_03.xlsx,end
+1142,1142-Kalotaszeg utca,2026-03-01,2026-03-05,41,2026_03.xlsx,end
+1201,1201-BAH csomópont,2026-03-01,2026-03-05,20,2026_03.xlsx,end
+1202,1202-MOM Park,2026-03-01,2026-03-05,16,2026_03.xlsx,end
+1203,1203-Csörsz utca - MOM Kulturális Központ,2026-03-02,2026-03-05,6,2026_03.xlsx,end
+1204,1204-Városmajor - Nyúl utca,2026-03-01,2026-03-05,19,2026_03.xlsx,end
+1205,1205-Szilágyi Erzsébet fasor - Fogaskerekű,2026-03-01,2026-03-05,4,2026_03.xlsx,end
+1206,1206-Szent János Kórház,2026-03-01,2026-03-05,40,2026_03.xlsx,end
+1301,1301-Jászai Mari tér,2026-03-01,2026-03-05,296,2026_03.xlsx,end
+1302,1302-Szent István park,2026-03-01,2026-03-05,97,2026_03.xlsx,end
+1303,1303-Váci út - Victor Hugo utca,2026-03-01,2026-03-05,62,2026_03.xlsx,end
+1304,1304-Margitsziget,2026-03-01,2026-03-05,324,2026_03.xlsx,end
+1305,1305-Pannónia utca - Raoul Wallenberg utca,2026-03-01,2026-03-05,64,2026_03.xlsx,end
+1306,1306-Váci út-Bulcsú utca,2026-03-01,2026-03-05,179,2026_03.xlsx,end
+1307,1307-Dózsa György út M,2026-03-01,2026-03-05,74,2026_03.xlsx,end
+1308,1308-Hajós Alfréd Uszoda,2026-03-01,2026-03-05,249,2026_03.xlsx,end
+1309,1309-Palatinus Strand,2026-03-01,2026-03-05,170,2026_03.xlsx,end
+1310,1310-Zenélőkút,2026-03-01,2026-03-05,177,2026_03.xlsx,end
+1311,1311-Duna Aréna,2026-03-01,2026-03-05,67,2026_03.xlsx,end
+1312,1312-Forgách utca M,2026-03-01,2026-03-05,55,2026_03.xlsx,end
+1313,1313-Göncz Árpád Városközpont,2026-03-01,2026-03-05,58,2026_03.xlsx,end
+1314,1314-Árpád-híd M-József Attila Színház,2026-03-01,2026-03-05,63,2026_03.xlsx,end
+1315,1315-Párkány utca - Viza utca,2026-03-01,2026-03-05,119,2026_03.xlsx,end
+1316,1316-Kárpát utca - Tisza utca,2026-03-01,2026-03-05,69,2026_03.xlsx,end
+1317,1317-Népfürdő utca - Dunavirág utca,2026-03-01,2026-03-05,110,2026_03.xlsx,end
+1318,1318-Gogol utca - Pozsonyi utca,2026-03-01,2026-03-05,62,2026_03.xlsx,end
+1319,1319-Váci út - Süllő utca,2026-03-01,2026-03-05,55,2026_03.xlsx,end
+1320,1320-Béke tér,2026-03-01,2026-03-05,88,2026_03.xlsx,end
+1321,1321-Kassák Lajos utca,2026-03-01,2026-03-05,104,2026_03.xlsx,end
+1322,1322-Rákosrendező vasútállomás,2026-03-01,2026-03-05,54,2026_03.xlsx,end
+1323,1323-Hajdú utca - Szegedi út,2026-03-01,2026-03-05,57,2026_03.xlsx,end
+1324,1324-Pap Károly utca,2026-03-01,2026-03-05,58,2026_03.xlsx,end
+1325,1325-EY - Váci út 20.,2026-03-01,2026-03-05,41,2026_03.xlsx,end
+1326,1326-Groupama Green Court – Kassák Lajos utca,2026-03-01,2026-03-05,36,2026_03.xlsx,end
+1327,1327-Spirál irodaház - Dózsa György út,2026-03-01,2026-03-06,29,2026_03.xlsx,end
+1328,1328-Lőportár utca - Kassák Lajos utca,2026-03-01,2026-03-05,31,2026_03.xlsx,end
+1401,1401-Széchenyi fürdő,2026-03-01,2026-03-05,36,2026_03.xlsx,end
+1402,1402-Vágány utca-Róbert Károly körút,2026-03-01,2026-03-05,37,2026_03.xlsx,end
+1403,1403-Városligeti Műjégpálya és Csónakázótó,2026-03-01,2026-03-05,40,2026_03.xlsx,end
+1404,1404-Olof Palme sétány - Dvořák sétány,2026-03-01,2026-03-05,108,2026_03.xlsx,end
+1405,1405-Zichy Géza utca – Ajtósi Dürer sor,2026-03-01,2026-03-05,50,2026_03.xlsx,end
+1406,1406-Egressy út - Stefánia út,2026-03-01,2026-03-05,46,2026_03.xlsx,end
+1407,1407-Stefánia út - Thököly út,2026-03-01,2026-03-05,23,2026_03.xlsx,end
+1408,1408-Zugló vasútállomás,2026-03-01,2026-03-05,27,2026_03.xlsx,end
+1409,1409-Kacsóh Pongrác út,2026-03-01,2026-03-05,34,2026_03.xlsx,end
+1410,1410-Papp László Budapest Sportaréna,2026-03-01,2026-03-05,109,2026_03.xlsx,end
+1411,1411-Reiner Frigyes park,2026-03-01,2026-03-05,45,2026_03.xlsx,end
+6002,6002-Teréz krt. 1,2026-03-01,2026-03-05,11,2026_03.xlsx,end
+6003,6003-Teréz krt. 2 (Király),2026-03-01,2026-03-05,69,2026_03.xlsx,end
+6004,6004-Oktogon 1,2026-03-04,2026-03-04,2,2026_03.xlsx,end
+6005,6005-Oktogon 2,2026-03-01,2026-03-04,2,2026_03.xlsx,end
+6006,6006-Teréz krt. 8,2026-03-02,2026-03-05,3,2026_03.xlsx,end
+6007,6007-Teréz krt. 7,2026-03-04,2026-03-04,1,2026_03.xlsx,end
+6008,6008-Teréz krt. 17,2026-03-02,2026-03-05,6,2026_03.xlsx,end
+6009,6009-Teréz krt. 23,2026-03-02,2026-03-04,2,2026_03.xlsx,end
+6010,6010-Teréz krt. 27,2026-03-02,2026-03-02,1,2026_03.xlsx,end
+6011,6011-Podmaniczky u. 22,2026-03-01,2026-03-05,9,2026_03.xlsx,end
+6012,6012-Teréz krt. 53,2026-03-02,2026-03-04,2,2026_03.xlsx,end
+6013,6013-Nyugati tér,2026-03-04,2026-03-04,1,2026_03.xlsx,end
+6014,6014-Teréz krt. 62,2026-03-01,2026-03-01,1,2026_03.xlsx,end
+6015,6015-Teréz krt. 58,2026-03-03,2026-03-05,2,2026_03.xlsx,end
+6016,6016-Teréz krt. 44,2026-03-02,2026-03-05,7,2026_03.xlsx,end
+6017,6017-Teréz krt. 24,2026-03-04,2026-03-04,4,2026_03.xlsx,end
+6018,6018-Teréz krt. 41,2026-03-01,2026-03-05,39,2026_03.xlsx,end
+6019,6019-Jókai utca 40,2026-03-02,2026-03-05,5,2026_03.xlsx,end
+6020,6020-Nyugati tér 1,2026-03-02,2026-03-04,6,2026_03.xlsx,end
+6021,6021-Bajcsy-Zsilinszky út 9,2026-03-01,2026-03-05,10,2026_03.xlsx,end
+6022,6022-Andrássy út 1,2026-03-01,2026-03-05,3,2026_03.xlsx,end
+6023,6023-Andrássy út 2,2026-03-02,2026-03-02,1,2026_03.xlsx,end
+6025,6025-Andrássy út 11,2026-03-01,2026-03-05,21,2026_03.xlsx,end
+6027,6027-Andrássy út 19,2026-03-01,2026-03-05,2,2026_03.xlsx,end
+6028,6028-Andrássy út 24,2026-03-01,2026-03-05,7,2026_03.xlsx,end
+6029,6029-Andrássy út 29,2026-03-03,2026-03-04,2,2026_03.xlsx,end
+6030,6030-Andrássy út 35,2026-03-01,2026-03-05,21,2026_03.xlsx,end
+6031,6031-Andrássy út 28,2026-03-03,2026-03-03,3,2026_03.xlsx,end
+6032,6032-Liszt Ferenc tér 12,2026-03-01,2026-03-05,5,2026_03.xlsx,end
+6033,6033-Andrássy út 44,2026-03-05,2026-03-05,1,2026_03.xlsx,end
+6034,6034-Bajcsy-Zsilinszky út 65 (nyugati),2026-03-01,2026-03-05,84,2026_03.xlsx,end
+6035,6035-Podmaniczky utca 5.,2026-03-04,2026-03-04,1,2026_03.xlsx,end
+6036,6036-Bajcsy-Zsilinszky út 21 (Ó utca),2026-03-04,2026-03-05,4,2026_03.xlsx,end
+6037,6037-Lázár utca 1,2026-03-04,2026-03-04,2,2026_03.xlsx,end
+6039,6039-Deák Ferenc tér 6,2026-03-03,2026-03-05,3,2026_03.xlsx,end
+6040,6040-Király utca 4,2026-03-01,2026-03-05,4,2026_03.xlsx,end
+6041,6041-Vasvári Pál utca 1,2026-03-01,2026-03-04,6,2026_03.xlsx,end
+6042,6042-Nagymező utca 2,2026-03-01,2026-03-05,14,2026_03.xlsx,end
+6043,6043-Hegedű u. 1/a,2026-03-01,2026-03-05,12,2026_03.xlsx,end
+6045,6045-Nagymező u. 12,2026-03-01,2026-03-05,9,2026_03.xlsx,end
+6046,6046-Nagymező u. 32,2026-03-02,2026-03-05,4,2026_03.xlsx,end
+6047,6047-Paulay Ede u. 12,2026-03-01,2026-03-04,3,2026_03.xlsx,end
+6048,6048-Ó utca 34.,2026-03-01,2026-03-01,1,2026_03.xlsx,end
+6049,6049-Zichy Jenő u. 31,2026-03-01,2026-03-05,14,2026_03.xlsx,end
+6050,6050-Dessewffy u. 19,2026-03-01,2026-03-05,3,2026_03.xlsx,end
+6051,6051-Király u. 20,2026-03-03,2026-03-03,1,2026_03.xlsx,end
+6052,6052-Székely Mihály utca 2,2026-03-01,2026-03-03,5,2026_03.xlsx,end
+6053,6053-Révay u. 26,2026-03-02,2026-03-02,1,2026_03.xlsx,end
+6055,6055-Bajcsy-Zsilinszky út 33,2026-03-02,2026-03-02,1,2026_03.xlsx,end
+6056,6056-Hajós u. 43,2026-03-03,2026-03-03,1,2026_03.xlsx,end
+6057,6057-Nagymező u. 41,2026-03-05,2026-03-05,1,2026_03.xlsx,end
+6058,6058-Székely Mihály u. 16,2026-03-02,2026-03-04,2,2026_03.xlsx,end
+6059,6059-Révay u. 16,2026-03-01,2026-03-03,4,2026_03.xlsx,end
+6061,6061-Ó utca 51,2026-03-01,2026-03-03,3,2026_03.xlsx,end
+6062,6062-Zichy Jenő utca 51,2026-03-01,2026-03-05,9,2026_03.xlsx,end
+6063,6063-Jókai utca 22,2026-03-02,2026-03-03,2,2026_03.xlsx,end
+6065,6065-Király u. 14,2026-03-01,2026-03-05,4,2026_03.xlsx,end
+6067,6067-Dessewffy u. 33,2026-03-01,2026-03-03,2,2026_03.xlsx,end
+6068,6068-Teréz krt. 11,2026-03-05,2026-03-05,3,2026_03.xlsx,end
+6069,6069-Révay utca 1,2026-03-01,2026-03-04,7,2026_03.xlsx,end
+6070,6070-Ó u. 12,2026-03-05,2026-03-05,1,2026_03.xlsx,end
+6071,6071-Lázár utca 7,2026-03-01,2026-03-01,1,2026_03.xlsx,end
+6072,6072-Bajcsy-Zsilinszky u. 59,2026-03-02,2026-03-04,3,2026_03.xlsx,end
+6074,6074-Hajós u. 14,2026-03-01,2026-03-03,3,2026_03.xlsx,end
+6075,6075-Ó u. 42,2026-03-01,2026-03-01,2,2026_03.xlsx,end
+6076,6076-Mozsár u. 5,2026-03-02,2026-03-04,5,2026_03.xlsx,end
+6078,6078-Weiner Leó u. 16,2026-03-05,2026-03-05,1,2026_03.xlsx,end
+6080,6080-Nagymező u. 47,2026-03-02,2026-03-05,4,2026_03.xlsx,end
+6081,6081-Bajcsy-Zsilinszky út 47,2026-03-01,2026-03-04,5,2026_03.xlsx,end
+6082,6082-Lovag u. 7,2026-03-05,2026-03-05,1,2026_03.xlsx,end
+6083,6083-Zichy Jenő utca 2,2026-03-02,2026-03-04,4,2026_03.xlsx,end
+6084,6084-Oktogon 3,2026-03-01,2026-03-05,15,2026_03.xlsx,end
+6101,6101-Kármán utca 4,2026-03-01,2026-03-05,21,2026_03.xlsx,end
+6102,6102-Eötvös utca 53,2026-03-04,2026-03-04,1,2026_03.xlsx,end
+6103,6103-Eötvös utca 39,2026-03-03,2026-03-03,1,2026_03.xlsx,end
+6104,6104-Eötvös utca 21,2026-03-01,2026-03-05,5,2026_03.xlsx,end
+6106,6106-Szófia utca 8,2026-03-05,2026-03-05,1,2026_03.xlsx,end
+6107,6107-Király utca 74,2026-03-01,2026-03-01,1,2026_03.xlsx,end
+6108,6108-Andrássy út 61,2026-03-02,2026-03-03,2,2026_03.xlsx,end
+6109,6109-Csengery utca 48,2026-03-01,2026-03-05,13,2026_03.xlsx,end
+6111,6111-Király utca 82,2026-03-01,2026-03-05,4,2026_03.xlsx,end
+6112,6112-Vörösmarty utca 77,2026-03-05,2026-03-05,1,2026_03.xlsx,end
+6113,6113-Vörösmarty utca 63,2026-03-01,2026-03-04,6,2026_03.xlsx,end
+6114,6114-Aradi utca 25,2026-03-04,2026-03-04,1,2026_03.xlsx,end
+6116,6116-Vörösmarty utca 26,2026-03-01,2026-03-05,3,2026_03.xlsx,end
+6117,6117-Hunyadi tér 8,2026-03-05,2026-03-05,5,2026_03.xlsx,end
+6119,6119-Szondi utca 36,2026-03-01,2026-03-05,20,2026_03.xlsx,end
+6120,6120-Izabella utca 73,2026-03-03,2026-03-03,1,2026_03.xlsx,end
+6121,6121-Aradi utca 34,2026-03-01,2026-03-02,3,2026_03.xlsx,end
+6122,6122-Andrássy út 73,2026-03-03,2026-03-03,1,2026_03.xlsx,end
+6123,6123-Szófia utca 22,2026-03-02,2026-03-05,5,2026_03.xlsx,end
+6124,6124-Király utca 98,2026-03-01,2026-03-05,19,2026_03.xlsx,end
+6126,6126-Szondi utca 35,2026-03-01,2026-03-05,4,2026_03.xlsx,end
+6127,6127-Rózsa utca 76,2026-03-02,2026-03-04,2,2026_03.xlsx,end
+6128,6128-Rózsa utca 66,2026-03-02,2026-03-05,6,2026_03.xlsx,end
+6129,6129-Andrássy út 77,2026-03-02,2026-03-05,3,2026_03.xlsx,end
+6134,6134-Szondi utca 44/a,2026-03-02,2026-03-03,2,2026_03.xlsx,end
+6135,6135-Szív utca 38,2026-03-02,2026-03-05,7,2026_03.xlsx,end
+6137,6137-Andrássy út 81,2026-03-01,2026-03-05,15,2026_03.xlsx,end
+6138,6138-Szív utca 19,2026-03-01,2026-03-05,10,2026_03.xlsx,end
+6139,6139-Szív utca 9,2026-03-03,2026-03-05,6,2026_03.xlsx,end
+6140,6140-Lövölde tér 6,2026-03-01,2026-03-05,8,2026_03.xlsx,end
+6141,6141-Bajnok utca 33,2026-03-01,2026-03-04,6,2026_03.xlsx,end
+6142,6142-Bajnok utca 21,2026-03-01,2026-03-03,3,2026_03.xlsx,end
+6144,6144-Bajnok utca 2/a,2026-03-04,2026-03-05,2,2026_03.xlsx,end
+6145,6145-Szinyei Merse Pál utca 36,2026-03-02,2026-03-05,2,2026_03.xlsx,end
+6146,6146-Szinyei Merse Pál utca 19,2026-03-03,2026-03-05,8,2026_03.xlsx,end
+6147,6147-Szinyei Merse Pál utca 7,2026-03-01,2026-03-03,4,2026_03.xlsx,end
+6150,6150-Felső erdősor 20,2026-03-01,2026-03-05,5,2026_03.xlsx,end
+6151,6151-Felső erdősor 7,2026-03-02,2026-03-03,2,2026_03.xlsx,end
+6153,6153-Székely Bertalan utca 29,2026-03-02,2026-03-03,2,2026_03.xlsx,end
+6154,6154-Szondi utca 58,2026-03-02,2026-03-04,6,2026_03.xlsx,end
+6155,6155-Kmety György utca 16,2026-03-01,2026-03-05,5,2026_03.xlsx,end
+6156,6156-Aradi utca 59,2026-03-03,2026-03-05,4,2026_03.xlsx,end
+6158,6158-Bajza utca 41,2026-03-04,2026-03-05,2,2026_03.xlsx,end
+6159,6159-Bajza utca 38,2026-03-02,2026-03-04,3,2026_03.xlsx,end
+6161,6161-Benczúr utca 15,2026-03-02,2026-03-05,5,2026_03.xlsx,end
+6162,6162-Városligeti fasor 14 (Bajza),2026-03-01,2026-03-06,8,2026_03.xlsx,end
+6164,6164-Munkácsy Mihály utca 18,2026-03-02,2026-03-04,5,2026_03.xlsx,end
+6168,6168-Andrássy út 111,2026-03-01,2026-03-01,1,2026_03.xlsx,end
+6169,6169-Munkácsy Mihály utca 4,2026-03-05,2026-03-05,1,2026_03.xlsx,end
+6170,6170-Benczúr utca 28,2026-03-04,2026-03-04,1,2026_03.xlsx,end
+6172,6172-Andrássy út 129,2026-03-04,2026-03-05,3,2026_03.xlsx,end
+6173,6173-Rippl Rónai utca 42,2026-03-01,2026-03-05,8,2026_03.xlsx,end
+6174,6174-Rippl Rónai utca 29,2026-03-01,2026-03-05,8,2026_03.xlsx,end
+6176,6176-Andrássy út 124,2026-03-01,2026-03-01,1,2026_03.xlsx,end
+6177,6177-Délibáb utca 30,2026-03-01,2026-03-05,3,2026_03.xlsx,end
+6178,6178-Bajza utca 49-51,2026-03-04,2026-03-05,2,2026_03.xlsx,end
+6180,6180-Lendvay utca 29,2026-03-01,2026-03-03,4,2026_03.xlsx,end
+6183,6183-Benczúr utca 38,2026-03-03,2026-03-03,2,2026_03.xlsx,end
+6184,6184-Podmaniczky utca 81,2026-03-03,2026-03-03,2,2026_03.xlsx,end
+6186,6186-Városligeti fasor 42 a,2026-03-04,2026-03-04,1,2026_03.xlsx,end
+6187,6187-Izabella utca 46,2026-03-02,2026-03-02,1,2026_03.xlsx,end
+6189,6189-Vörösmarty utca 49-51,2026-03-02,2026-03-02,1,2026_03.xlsx,end
+6190,6190-Andrássy út 78.,2026-03-05,2026-03-05,2,2026_03.xlsx,end
+6191,6191-Nagymező utca 29,2026-03-01,2026-03-05,11,2026_03.xlsx,end
+6192,6192-Bajza utca 58,2026-03-01,2026-03-05,8,2026_03.xlsx,end
+6193,6193-Jókai tér 10,2026-03-02,2026-03-05,5,2026_03.xlsx,end
+6195,6195-Csengery utca 60,2026-03-02,2026-03-05,4,2026_03.xlsx,end
+6196,6196-Csengery utca 88,2026-03-01,2026-03-03,3,2026_03.xlsx,end
+6199,6199-Podmaniczky utca Bubi állomás,2026-03-03,2026-03-03,1,2026_03.xlsx,end
+6200,6200-Teréz krt. 22.,2026-03-01,2026-03-03,2,2026_03.xlsx,end
+9999,9999-Közbringa-Műhely,2026-03-01,2026-03-01,1,2026_03.xlsx,end

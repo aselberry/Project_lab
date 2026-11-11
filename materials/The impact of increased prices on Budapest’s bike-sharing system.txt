@@ -1,0 +1,292 @@
+1
+The impact of increased prices on Budapest’s
+bike-sharing system
+´Agnes Moln ´ar
+Supervised by: Zombor Berezvai
+Abstract—This study investigates how the one-time price
+increase in January 2023 affected the local bicycle sharing
+system rideship in Budapest. We investigated this by using the
+Difference-in-difference regresssion method, expecting a negative
+effect. However, the results showed a positive effect. We analysed
+the result further and tried to understand how this could have
+happened.
+Index Terms—Bicycle sharing system, Budapest, Price increas-
+ment
+I. I NTRODUCTION
+M
+OL Bubi is Budapest’s bicycle sharing system, which
+offers a quick and eco-friendly transport option with
+24/7 availability. MOL Bubi first entered the streets in Septem-
+ber 2014, then re-entered in May 2021 with improved features
+- the bicycles themselves became more comfortable and easier
+to use; a new mobile app with smart lock (for picking up
+and returning bikes) got introduced; new pricing list became
+available. Ever since, this service has become an integral part
+of city transport, and it can also be easily combined with other
+types of transport.
+Fig. 1. The bike-stations in Budapest (the size of the dots represent the
+popularity of the associated stations during whole examined time period).
+There are 211 stations around the city, which are located a
+few minutes’ ride apart, with almost 2,500 bikes to use. To
+pick up a bike from a station, you have to download the MOL
+Bubi app to your phone, register, then buy a one-time ticket
+or a seasonal pass. With the assistance of this app, the system
+operator can collect different informations about every ride
+- the user’s unique identification number, the starting point,
+the ending point, the bike’s identification number, etc. (The
+starting and ending points can not only be the stations, but
+other random points in the city. Which means that you can
+leave the bikes anywhere in the city instead of a Bubi station
+- however, there is a penalty fee you have to pay if you decide
+to do this.)
+The fees for the MOL Bubi bicycle-sharing system were
+changed on 19 January 2023. At the same time, the service
+was developed and new docking stations along with hundreds
+of brand new bikes were put into service, meaning that the
+number of bikes was double since the relaunch of the system.
+The price of the monthly pass doubled (increased from 500
+HUF to 1,000 HUF), as did the per minute price (increased
+from 20 HUF to 40 HUF), while the price of the annual pass
+increased by 75% (changed from 5,000 HUF to 8,500 HUF).
+In our research, we use Difference-in-differences (DID)
+regressions to investigate the impact of this relatively large
+price increase on the bike usage. Our control period was the
+time period from December 2021 to March 2022, and we set
+the treatment period as the time period from December 2022
+to March 2023.
+Our inspiration for using this method was Reference 1,
+5 and 6, where the same method was used for analysing
+similarly constructed situations, but we could have also used
+panel data model like in Reference 4, general linear model
+like in Reference 2, or a more complex, finite Gaussian
+mixture model like in Reference 3.
+II. D ATA PREPARATION
+For completing the task at hand, we needed all the available
+information about the rides in the control period and the
+treatment period.
+A. The dataset containing informations about the rides and
+stations
+We received all the needed data about the MOL Bubi rides
+from the system operator, BKK Centre for Budapest Transport.
+The dataset was in form of Excel tables, one for every month,
+and each one consisted hunderds of thousands of rides with
+a lot of corresponding features (like the user’s ID, the used
+bike’s ID, the starting and ending time, the starting and ending
+station/point, the ticket type, etc.). We also needed the list of
+the stations that were available at the end of our treatment
+period - the number of stations at that time was 198.
+We wrote a code which filtered every period’s dataset
+through the following steps:
+2
+• In the first step, we deleted the rides where the starting
+points and/or the ending points were not stations but
+random places in the city. These ”not useful rides” were
+around 10% in each period.
+• We noticed that between the two examined periods, there
+were 45 stations opened. In order to compare the two
+periods properly, we had to delete these stations from
+the treatment period - we put these rides under the ”not
+useful” label too.
+• We noticed that the fuel price cap was eliminated on the
+6th of December 2022, which is in the very beginning of
+our treatment period. Since we don’t want our regression
+to show the effect of this event, we decided to delete the
+first 6 days from this period. In one of our regression
+methods, we need to compare the same days of the
+control and the treatment period (in terms of what day
+of the week it is), we ended up deleting the first seven
+days of our treatment period and the last day of our con-
+trol period. The modifed time-periods are: 2021.12.08-
+2022.03.31 and 2022.12.07-2023.03.30. We also consider
+the rides of these deleted days as ”not useful”.
+• Since we also aim to run the regression for the weekdays
+and the weekends separately, we also calculated the
+number of these data.
+In Table I, we summarise all the informations discussed
+above.
+Periods Control Treatment
+(exact date) 2021.12.08-2022.03.31 2022.12.07-2023.03.30
+All rides: 394 809 585 305
+Not useful rides: 63 869 160 509
+Not useful rides (%): 16.18% 27.42%
+Useful rides: 330 940 424 796
+Weekdays: 254 421 329 447
+Weekends: 76 519 95 349
+TABLE I
+THE EVOLUTION OF OUR INITIAL DATASET
+B. Fetching the necessary weather information
+Apart from the previous dataset, we also needed the weather
+information corresponding to every station. We decided to
+fetch these information from NASA’s data access website
+called NASA Power. For the relevant time periods, we fetched
+daily data about the temperature at 2 meters (°C), the corrected
+precipitation (mm) and the wind speed at 2 meters (m/s) for
+every given station separately, using their coordinates.
+III. P RELIMINARY ANALYSIS
+In Figure 2, we can see that there is a difference in the impact
+of the price increase on the weekdays and on the weekends.
+It seems that in the treated period, more people used BUBI
+in general, and in long-term, we can not surely say that the
+effect of the price increase was negative.
+Fig. 2. The number of rides per day in both time-periods. The red line
+represents the day of the price increase (19, January).
+Our goal includes analyzing the effect on the users based
+on the type of ticket they used. There were six type of tickets:
+yearly pass, yearly coupon, three monthly pass, three monthly
+coupon, monthly pass, monthly coupon and ticket. The number
+of coupons and three monthly passes were negligible com-
+pared to the number of yearly pass, monthly pass and ticket,
+so we did not include these in our analysis.
+Judging by the diagrams shown in Figure 3, we can al-
+ready see that interesting changes happened - people used
+less montly passes and more yearly passes in the treatment
+period compared to the control period, and this is also very
+spectacular in the treatment period when we compare the times
+before and after the price increase.
+Fig. 3. The change of ticket types usage through the examined periods
+IV. M ETHODOLOGY
+For modeling the relationship between the rides of the two
+time-periods, we used an Ordinary Least Square (OLS) regres-
+sion in two different ways. The formula for the OLS regression
+is the following:
+y = α0 + α1x1 + α2x2 + ... + αnxn (1)
+where y is the dependent ( target) variable which we want
+to predict or explain and x1, x2, ..., xn are the independent
+(predictor) variables.
+3
+In our first regression method, we focused on the difference
+of the data - more precisely, the difference of the data of the
+same type of day in the control and in the treatment period. We
+have to regard the same type of the days because the bicycle
+usage on the weekdays are very different than the usage on the
+weekends. Our dependent variable was the differences in the
+rides from one year to another, and our independent variables
+were the differences in the weather data (we used the scaled
+version of the temperature data, since it’s effect is not linear),
+a station dummy variable (to check the effect for every station)
+and a variable called ”Period” that denotes wether the data is
+before or after the date of the price increase. Let us call this
+method the ”differences-method”.
+In the second method, we used the level data. Our dependent
+variable was the number of rides, and our independent vari-
+ables were the weather data (we used the scaled version of the
+temperature data here too), a station dummy variable (for the
+same reason as before), and, in order to properly know which
+time section we are in, we need three variables: ”Period”,
+”Period t” and ”t dependence”. ”Period” is 0 if we are in
+the control period and 1, if we are in the treatment period;
+”Period t” shows wether we are before or after the 19th of
+January in both periods; and ”t dependence” denote wether
+we are before or after the exact date of the price increase.
+Since this is the traditional DID method, we will call this the
+traditional method.
+V. R ESULTS
+We ran the differences-method and the traditional method
+of DID regression for weekdays and for weekends separately.
+As we can see in 4 and 5, on weekdays, the coefficients of
+the relevant variables - ”Period” variable using the differences-
+method, ”t dependence” variable using the traditional method
+- are positive. This means that, on the weekdays, the price
+increase had a positive impact on the bike-usage.
+Fig. 4. Some results of the difference-method DID for weekdays. Important:
+coefficient of variable ”Period”.
+Fig. 5. Some results of the traditional-method DID for weekdays. Important:
+coefficient of variable ”t dependence”.
+On weekends, however, the coefficient of the variable
+”Period” changed to negative using the differences-method,
+and the coefficient of the ”t dependence” variable using
+the traditional method turned out to be insignificant based
+on its large P-value. (You can see these results in Appendix A.)
+To understand the results in the preliminary analysis better,
+we ran regressions for the ticket, monthly pass and yearly pass
+users respectively, for weekdays and for weekends separately.
+On weekdays, in case of the ticket users, the traditional
+method’s result turned out insignificant due to its high P-value,
+but the difference-method show that the price increase had
+a small positive effect on ticket purchasing. The results also
+show that, in case of both methods, the price increase had a
+large negative effect on the monthly pass usage and a large
+positive effect on the yearly pass usage. (You can see these
+results in Appendix B.)
+On weekends, the effect for the ticket users changed to
+negative in both methods, while the effect for the yearly
+pass stayed positive. For the monthly passes, both method’s
+coefficient was insignificant. (You can see these results in
+Appendix C.)
+We suspect that there are two reasons for these results. One
+is that to ”avoid” the price increase, people purchased yearly
+passes before the date of the price increase. The other reason
+could be that with the new prices, even buying nine months
+worth of monthly passes cost more than a yearly pass, meaning
+that even for people who do not usually use BUBI in cold
+weather, buying a yearly pass was more financially efficient.
+VI. C ONCLUSION
+Our overall conclusion is that the price increase reformed
+what kind of ticket types people purchased when they wanted
+to use BUBI in 2023 - a lot of monthly pass users switched to
+yearly passes to avoid the price increase. Unfortunately, since
+we don’t have the ticket selling details and the usage data
+after March of 2023, we can not conclude long-term effects,
+for example, if people repurchased the yearly passes in 2024
+after they expired or started using monthly passes again.
+We would also like to add that the overall positive effect of
+the price increase could also be due to the service development
+and additional stations BKK added between the examined
+periods.
+4
+REFERENCES
+[1] Bak ´o, B., Berezvai, Z., Isztin, P., & Vigh, E. Z. (2020). Does Uber affect
+bicycle-sharing usage? Evidence from a natural experiment in Budapest.
+Transportation research part A: policy and practice, 133, 290-302.
+[2] Bieli ´nski, T., Czuba, T., Dopierała, Ł., & Tarkowski, M. (2024). Electric
+bike sharing: Price sensitivity and pricing preferences. Research in
+Transportation Business & Management, 56, 101163.
+[3] Wu, Y . H., Kang, L., Hsu, Y . T., & Wang, P. C. (2019). Exploring trip
+characteristics of bike-sharing system uses: Effects of land-use patterns
+and pricing scheme change. International journal of transportation science
+and technology, 8(3), 318-331.
+[4] Li, L., Liu, Y ., & Song, Y . (2019). Factors affecting bike-sharing be-
+haviour in Beijing: price, traffic congestion, and supply chain. Annals of
+Operations Research, 1-16.
+[5] Berezvai, Z., Basile, V ., K´alecz-Simon, A., & Bak´o, B. (2024). Investigat-
+ing the impact of fuel price shocks on bicycle sharing usage in Budapest.
+Scientific reports, 14(1), 18355.
+[6] Berezvai, Z. (2022). Short-and long-term effects of COVID-19 on bicycle
+sharing usage. Transportation research interdisciplinary perspectives, 15,
+100674.
+APPENDIX A
+REGRESSION ON THE WEEKENDS
+Fig. 6. Some results of the difference-method DID for weekends. Important:
+coefficient of variable ”Period”.
+Fig. 7. Some results of the traditional-method DID for weekends. Important:
+coefficient of variable ”t dependence”.
+APPENDIX B
+REGRESSION ON THE TYPE OF TICKETS - WEEKDAY
+Fig. 8. Some results of the difference-method DID for ticket users on
+weekdays. Important: coefficient of variable ”Period”.
+Fig. 9. Some results of the difference-method DID for monthly pass users
+on weekdays. Important: coefficient of variable ”Period”.
+Fig. 10. Some results of the difference-method DID for yearly pass users on
+weekdays. Important: coefficient of variable ”Period”.
+5
+Fig. 11. Some results of the traditional-method DID for ticket users on
+weekdays. Important: coefficient of variable ”t dependence”.
+Fig. 12. Some results of the traditional-method DID for monthly pass users
+on weekdays. Important: coefficient of variable ”t dependence”.
+Fig. 13. Some results of the traditional-method DID for yearly pass users on
+weekdays. Important: coefficient of variable ”t dependence”.
+APPENDIX C
+REGRESSION ON THE TYPE OF TICKETS - WEEKEND
+Fig. 14. Some results of the difference-method DID for ticket users on
+weekends. Important: coefficient of variable ”Period”.
+Fig. 15. Some results of the difference-method DID for monthly pass users
+on weekends. Important: coefficient of variable ”Period”.
+Fig. 16. Some results of the difference-method DID for yearly pass users on
+weekends. Important: coefficient of variable ”Period”.
+6
+Fig. 17. Some results of the traditional-method DID for ticket users on
+weekends. Important: coefficient of variable ”t dependence”.
+Fig. 18. Some results of the traditional-method DID for monthly pass users
+on weekends. Important: coefficient of variable ”t dependence”.
+Fig. 19. Some results of the traditional-method DID for yearly pass users on
+weekends. Important: coefficient of variable ”t dependence”.

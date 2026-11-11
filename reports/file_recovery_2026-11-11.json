@@ -1,0 +1,55 @@
+{
+  "email_attachments_verified": [
+    {
+      "path": "materials/The impact of increased prices on Budapest’s bike-sharing system.pdf",
+      "sha256": "5d598a0991ee24c6a4e7bf0d09683b8a233b61385494723d910599204ffe2584",
+      "message_id": "1a0e9a3e4342fea9"
+    },
+    {
+      "path": "materials/Project Laboratory Research Plan.pdf",
+      "sha256": "49eb5916d968c41392ff67c18e35ee6c001171a259dd028aab01ab7391689aa2",
+      "message_id": "1a0ef1f6ab87f3cf"
+    },
+    {
+      "path": "materials/Project Laboratory Research Plan_202609.pdf",
+      "sha256": "e7db5b44f836297510c7eb9098ec6535c8692c900f6a47e4ac14d64936ee3108",
+      "message_id": "1a0f17afbe8b9848"
+    },
+    {
+      "path": "materials/Early_Findings.docx",
+      "sha256": "0dc31937f4ea17c019852a7665824962d4403fcae53c269cb0486ca1c7012dcb",
+      "message_id": "1a194060c936eb26"
+    },
+    {
+      "path": "materials/Bubi 2.0 új gyűjtőállomások.xlsx",
+      "sha256": "0c07d9cf068ac109bbf1eaba08faf2d844c1f78753a3542a5354896010481ded",
+      "message_id": "1a1b00307d58697c"
+    },
+    {
+      "path": "materials/Early_Findings_commBZ.docx",
+      "sha256": "c42e8d22479ae49ad4fd778d7f9ffbececfc7ec868f50e66c3e885b706da7db6",
+      "message_id": "1a1b00307d58697c"
+    },
+    {
+      "path": "materials/Project_Laboratory_Research_Plan_Bubi.docx",
+      "sha256": "6df453fa4506e016fde90f8fd177a0e507cb2b20db9b91437b65f9368497bf00",
+      "message_id": "1a0f3cfc72e95fa9"
+    }
+  ],
+  "new_local_email_copies": [
+    "materials/Project Laboratory Research Plan.pdf",
+    "materials/Early_Findings.docx"
+  ],
+  "regenerated_previews": [
+    "tmp/pdfs/annotated-1.png",
+    "tmp/pdfs/attached-prelim-2.png",
+    "tmp/pdfs/findings-brief-1.png",
+    "tmp/pdfs/findings-brief-2.png",
+    "tmp/pdfs/findings-brief-3.png",
+    "tmp/pdfs/paper-3.png",
+    "tmp/pdfs/preparation-2.png",
+    "tmp/word_findings_review/page-1.png",
+    "tmp/word_findings_review/page-2.png"
+  ],
+  "note": "Existing source attachments and final outputs were preserved; deleted previews were regenerated from intact local originals. No claim is made that the two new local email copies had previously existed here."
+}

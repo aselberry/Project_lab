@@ -1,0 +1,357 @@
+file,pass_type,raw_rows
+2021_05.xlsx,Havi bérlet,26222
+2021_05.xlsx,Éves bérlet,4088
+2021_05.xlsx,PAYG,1466
+2021_05.xlsx,Havi kupon,401
+2021_05.xlsx,Éves Kupon,2
+2021_06.xlsx,Havi bérlet,169223
+2021_06.xlsx,Éves bérlet,19404
+2021_06.xlsx,PAYG,8187
+2021_06.xlsx,Havi kupon,2164
+2021_06.xlsx,Éves kupon,123
+2021_06.xlsx,3 Havi kupon,6
+2021_07.xlsx,Havi bérlet,185604
+2021_07.xlsx,Éves bérlet,19015
+2021_07.xlsx,PAYG,18934
+2021_07.xlsx,Havi kupon,2635
+2021_07.xlsx,Éves kupon,348
+2021_07.xlsx,3 havi kupon,109
+2021_08.xlsx,Havi bérlet,187243
+2021_08.xlsx,PAYG,19577
+2021_08.xlsx,Éves bérlet,17972
+2021_08.xlsx,Havi kupon,1092
+2021_08.xlsx,Éves kupon,465
+2021_08.xlsx,3 havi kupon,184
+2021_09.xlsx,Havi bérlet,202170
+2021_09.xlsx,Éves bérlet,22700
+2021_09.xlsx,PAYG,14403
+2021_09.xlsx,Havi kupon,1080
+2021_09.xlsx,éves kupon,528
+2021_09.xlsx,3 havi kupon,158
+2021_10.xlsx,Havi bérlet,150397
+2021_10.xlsx,Éves bérlet,20586
+2021_10.xlsx,PAYG,12476
+2021_10.xlsx,Havi kupon,1215
+2021_10.xlsx,Éves kupon,539
+2021_10.xlsx,3 havi kupon,82
+2021_11.xlsx,Havi bérlet,96389
+2021_11.xlsx,Éves bérlet,15394
+2021_11.xlsx,PAYG,8197
+2021_11.xlsx,Havi kupon,640
+2021_11.xlsx,Éves kupon,579
+2021_11.xlsx,3 havi kupon,9
+2021_12.xlsx,Havi bérlet,52963
+2021_12.xlsx,Éves bérlet,10147
+2021_12.xlsx,PAYG,4979
+2021_12.xlsx,Éves kupon,425
+2021_12.xlsx,Havi kupon,242
+2021_12.xlsx,3 havi kupon,6
+2022_01.xlsx,Havi bérlet,56012
+2022_01.xlsx,Éves bérlet,11416
+2022_01.xlsx,PAYG,5411
+2022_01.xlsx,Éves kupon,399
+2022_01.xlsx,Havi kupon,183
+2022_01.xlsx,3 havi bérlet,8
+2022_02.xlsx,Havi bérlet,74288
+2022_02.xlsx,Éves bérlet,14936
+2022_02.xlsx,PAYG,9263
+2022_02.xlsx,Éves kupon,527
+2022_02.xlsx,Havi kupon,286
+2022_02.xlsx,3 havi kupon,8
+2022_03.xlsx,Havi bérlet,116846
+2022_03.xlsx,Éves bérlet,20944
+2022_03.xlsx,PAYG,14179
+2022_03.xlsx,Éves kupon,716
+2022_03.xlsx,Havi kupon,619
+2022_03.xlsx,3 havi kupon,6
+2022_04.xlsx,Havi bérlet,139348
+2022_04.xlsx,Éves bérlet,22468
+2022_04.xlsx,PAYG,17489
+2022_04.xlsx,Éves Kupon,926
+2022_04.xlsx,Éves kupon,587
+2022_04.xlsx,Havi kupon,558
+2022_04.xlsx,3 havi kupon,21
+2022_05.xlsx,Havi bérlet,274422
+2022_05.xlsx,Éves bérlet,34523
+2022_05.xlsx,PAYG,32833
+2022_05.xlsx,Éves kupon,3238
+2022_05.xlsx,Havi kupon,1751
+2022_05.xlsx,3 havi kupon,11
+2022_06.xlsx,Havi bérlet,295749
+2022_06.xlsx,Éves bérlet,32031
+2022_06.xlsx,PAYG,30722
+2022_06.xlsx,Éves kupon,4450
+2022_06.xlsx,Havi kupon,2377
+2022_06.xlsx,3 havi kupon,10
+2022_07.xlsx,Havi bérlet,259943
+2022_07.xlsx,Éves bérlet,30441
+2022_07.xlsx,PAYG,28596
+2022_07.xlsx,Éves kupon,4422
+2022_07.xlsx,Havi kupon,1537
+2022_07.xlsx,3 havi kupon,6
+2022_08.xlsx,Havi bérlet,283502
+2022_08.xlsx,PAYG,35096
+2022_08.xlsx,Éves Bérlet,33757
+2022_08.xlsx,Éves kupon,4484
+2022_08.xlsx,Havi kupon,1616
+2022_08.xlsx,3 havi kupon,22
+2022_09.xlsx,Havi bérlet,277295
+2022_09.xlsx,Éves bérlet,37087
+2022_09.xlsx,PAYG,24383
+2022_09.xlsx,Éves kupon,4533
+2022_09.xlsx,Havi kupon,1270
+2022_09.xlsx,3 havi kupon,4
+2022_10.xlsx,Havi bérlet,266135
+2022_10.xlsx,Éves bérlet,37243
+2022_10.xlsx,PAYG,24672
+2022_10.xlsx,Éves kupon,4656
+2022_10.xlsx,Havi kupon,968
+2022_11.xlsx,Havi bérlet,160030
+2022_11.xlsx,Éves Bérlet,27242
+2022_11.xlsx,PAYG,15872
+2022_11.xlsx,Éves kupon,3312
+2022_11.xlsx,Havi Kupon,588
+2022_11.xlsx,3 havi kupon komp,60
+2022_12.xlsx,Havi bérlet,86826
+2022_12.xlsx,Éves bérlet,19259
+2022_12.xlsx,PAYG,13479
+2022_12.xlsx,Éves kupon,2112
+2022_12.xlsx,3 havi kupon,485
+2022_12.xlsx,Havi kupon,276
+2023_01.xlsx,Havi bérlet,57068
+2023_01.xlsx,Éves bérlet,34722
+2023_01.xlsx,PAYG,26538
+2023_01.xlsx,Éves kupon,2308
+2023_01.xlsx,3 havi kupon,1612
+2023_01.xlsx,Havi kupon,179
+2023_02.xlsx,Havi bérlet,60381
+2023_02.xlsx,Éves bérlet,45300
+2023_02.xlsx,PAYG,17215
+2023_02.xlsx,Éves kupon,2640
+2023_02.xlsx,3 havi kupon,2291
+2023_02.xlsx,Havi kupon,103
+2023_03.xlsx,Havi bérlet,112200
+2023_03.xlsx,Éves bérlet,70186
+2023_03.xlsx,PAYG,22097
+2023_03.xlsx,Éves kupon,4456
+2023_03.xlsx,3 havi kupon,2968
+2023_03.xlsx,Havi kupon,604
+2023_04.xlsx,Havi bérlet,151289
+2023_04.xlsx,Éves bérlet,73392
+2023_04.xlsx,PAYG,29544
+2023_04.xlsx,Éves kupon,5087
+2023_04.xlsx,3 havi kupon,2006
+2023_04.xlsx,Havi kupon,1042
+2023_05.xlsx,Havi bérlet,231594
+2023_05.xlsx,Éves bérlet,91982
+2023_05.xlsx,PAYG,36262
+2023_05.xlsx,Éves kupon,5834
+2023_05.xlsx,3 havi kupon,2114
+2023_05.xlsx,Havi kupon,1706
+2023_05.xlsx,MOL Bubi x ÉnBudapest App - Subvoucher,1
+2023_06.xlsx,Havi bérlet,255805
+2023_06.xlsx,Éves bérlet,91371
+2023_06.xlsx,PAYG,33392
+2023_06.xlsx,Éves kupon,5961
+2023_06.xlsx,Havi kupon,1776
+2023_06.xlsx,3 havi kupon,1195
+2023_07.xlsx,Havi bérlet,253181
+2023_07.xlsx,Éves bérlet,80133
+2023_07.xlsx,PAYG,33358
+2023_07.xlsx,Éves kupon,5733
+2023_07.xlsx,Havi kupon,1677
+2023_07.xlsx,3 havi kupon,499
+2023_07.xlsx,__MISSING__,1
+2023_08.xlsx,Havi bérlet,256675
+2023_08.xlsx,Éves bérlet,81233
+2023_08.xlsx,PAYG,40983
+2023_08.xlsx,Éves kupon,5804
+2023_08.xlsx,Havi kupon,2084
+2023_08.xlsx,3 havi kupon,83
+2023_09.xlsx,Havi bérlet,305567
+2023_09.xlsx,Éves bérlet,100132
+2023_09.xlsx,PAYG,33662
+2023_09.xlsx,Éves kupon,6473
+2023_09.xlsx,Havi kupon,2786
+2023_09.xlsx,3 havi kupon,19
+2023_10.xlsx,Havi bérlet,243053
+2023_10.xlsx,Éves bérlet,85997
+2023_10.xlsx,PAYG,26978
+2023_10.xlsx,Éves kupon,5016
+2023_10.xlsx,Havi kupon,2442
+2023_10.xlsx,3 havi kupon,193
+2023_11.xlsx,Havi bérlet,137510
+2023_11.xlsx,Éves bérlet,60769
+2023_11.xlsx,PAYG,17088
+2023_11.xlsx,Éves kupon,3332
+2023_11.xlsx,Havi kupon,1269
+2023_11.xlsx,3 havi kupon,6
+2023_12.xlsx,Havi bérlet,69792
+2023_12.xlsx,Éves bérlet,37701
+2023_12.xlsx,PAYG,12160
+2023_12.xlsx,Éves kupon,1936
+2023_12.xlsx,Havi kupon,763
+2023_12.xlsx,3 havi kupon,22
+2024_01.xlsx,Havi bérlet,74137
+2024_01.xlsx,Éves bérlet,42731
+2024_01.xlsx,PAYG,8244
+2024_01.xlsx,Éves kupon,2306
+2024_01.xlsx,Havi kupon,536
+2024_02.xlsx,Havi bérlet,116216
+2024_02.xlsx,Éves bérlet,60483
+2024_02.xlsx,PAYG,16674
+2024_02.xlsx,Éves kupon,3276
+2024_02.xlsx,Havi kupon,1199
+2024_03.xlsx,Havi bérlet,164937
+2024_03.xlsx,Éves bérlet,66553
+2024_03.xlsx,PAYG,24061
+2024_03.xlsx,Éves kupon,3879
+2024_03.xlsx,Havi kupon,1685
+2024_03.xlsx,Diák kupon,227
+2024_03.xlsx,3 havi kupon,22
+2024_04.xlsx,Havi bérlet,257935
+2024_04.xlsx,Éves bérlet,84509
+2024_04.xlsx,PAYG,33334
+2024_04.xlsx,Havi kupon,4827
+2024_04.xlsx,Éves kupon,2837
+2024_04.xlsx,Diák kupon,667
+2024_05.xlsx,Havi bérlet,313352
+2024_05.xlsx,Éves bérlet,93811
+2024_05.xlsx,PAYG,39902
+2024_05.xlsx,Havi kupon,3347
+2024_05.xlsx,Éves kupon,3245
+2024_05.xlsx,Éves Kupon,2753
+2024_05.xlsx,Diák kupon,700
+2024_06.xlsx,Havi bérlet,298135
+2024_06.xlsx,Éves bérlet,87718
+2024_06.xlsx,PAYG,38762
+2024_06.xlsx,Éves kupon,5742
+2024_06.xlsx,Havi kupon,3084
+2024_07.xlsx,Havi bérlet,272928
+2024_07.xlsx,Éves bérlet,77509
+2024_07.xlsx,PAYG,31795
+2024_07.xlsx,Éves kupon,5276
+2024_07.xlsx,Havi kupon,2915
+2024_08.xlsx,Havi bérlet,277548
+2024_08.xlsx,Éves bérlet,74271
+2024_08.xlsx,PAYG,39125
+2024_08.xlsx,Éves kupon,5248
+2024_08.xlsx,Havi kupon,3042
+2024_09.xlsx,Havi bérlet,262097
+2024_09.xlsx,Éves bérlet,81513
+2024_09.xlsx,PAYG,30199
+2024_09.xlsx,Éves kupon,5013
+2024_09.xlsx,Havi kupon,2932
+2024_10.xlsx,Havi bérlet,186202
+2024_10.xlsx,Éves bérlet,68771
+2024_10.xlsx,PAYG,37831
+2024_10.xlsx,Éves kupon,4094
+2024_10.xlsx,Havi kupon,2263
+2024_11.xlsx,Havi bérlet,114586
+2024_11.xlsx,Éves bérlet,55061
+2024_11.xlsx,PAYG,12744
+2024_11.xlsx,Éves kupon,3267
+2024_11.xlsx,Havi kupon,1450
+2024_12.xlsx,Havi bérlet,72736
+2024_12.xlsx,Éves bérlet,42395
+2024_12.xlsx,PAYG,10183
+2024_12.xlsx,Éves kupon,2581
+2024_12.xlsx,Havi kupon,841
+2024_12.xlsx,Fél éves kupon,7
+2025_01.xlsx,Havi bérlet,65023
+2025_01.xlsx,Éves bérlet,48955
+2025_01.xlsx,PAYG,10062
+2025_01.xlsx,Éves kupon,2539
+2025_01.xlsx,Havi kupon,538
+2025_01.xlsx,Féléves kupon,4
+2025_02.xlsx,Havi bérlet,61036
+2025_02.xlsx,Éves bérlet,49880
+2025_02.xlsx,PAYG,9837
+2025_02.xlsx,Éves kupon,2519
+2025_02.xlsx,Havi kupon,374
+2025_02.xlsx,Féléves kupon,42
+2025_03.xlsx,Havi bérlet,110287
+2025_03.xlsx,Éves bérlet,77112
+2025_03.xlsx,PAYG,20529
+2025_03.xlsx,Éves kupon,3622
+2025_03.xlsx,Havi kupon,1583
+2025_03.xlsx,Féléves kupon,436
+2025_04.xlsx,Havi bérlet,167299
+2025_04.xlsx,Éves bérlet,99293
+2025_04.xlsx,PAYG,33719
+2025_04.xlsx,Éves kupon,4685
+2025_04.xlsx,Havi kupon,2853
+2025_04.xlsx,Féléves kupon,1110
+2025_04.xlsx,__MISSING__,27
+2025_05.xlsx,Havi bérlet,181449
+2025_05.xlsx,Éves bérlet,103180
+2025_05.xlsx,PAYG,32890
+2025_05.xlsx,Éves kupon,4555
+2025_05.xlsx,Havi kupon,3178
+2025_05.xlsx,Féléves kupon,1751
+2025_06.xlsx,Havi bérlet,213493
+2025_06.xlsx,Éves bérlet,113194
+2025_06.xlsx,PAYG,36779
+2025_06.xlsx,Éves Kupon,4745
+2025_06.xlsx,Havi kupon,4536
+2025_06.xlsx,Féléves kupon,2795
+2025_07.xlsx,Havi bérlet,198686
+2025_07.xlsx,Éves bérlet,90328
+2025_07.xlsx,PAYG,36076
+2025_07.xlsx,Havi kupon,4573
+2025_07.xlsx,Éves kupon,3698
+2025_07.xlsx,Féléves kupon,2884
+2025_08.xlsx,Havi bérlet,197664
+2025_08.xlsx,Éves bérlet,69135
+2025_08.xlsx,PAYG,34874
+2025_08.xlsx,Havi kupon,4242
+2025_08.xlsx,Éves kupon,3004
+2025_08.xlsx,Féléves kupon,2809
+2025_08.xlsx,OTP kupon,4
+2025_09.xlsx,Havi bérlet,227053
+2025_09.xlsx,Éves bérlet,59688
+2025_09.xlsx,PAYG,34552
+2025_09.xlsx,Havi kupon,7910
+2025_09.xlsx,Féléves kupon,2786
+2025_09.xlsx,OTP kupon,148
+2025_10.xlsx,Havi bérlet,171001
+2025_10.xlsx,Éves bérlet,33389
+2025_10.xlsx,PAYG,23480
+2025_10.xlsx,Havi kupon,3948
+2025_10.xlsx,Éves kupon,2003
+2025_10.xlsx,Féléves kupon,1521
+2025_10.xlsx,OTP kupon,131
+2025_11.xlsx,Havi bérlet,109295
+2025_11.xlsx,Éves bérlet,17150
+2025_11.xlsx,PAYG,14734
+2025_11.xlsx,Téli MOL Bubi havibérlet - subvoucher,2701
+2025_11.xlsx,Havi kupon,2660
+2025_11.xlsx,Féléves kupon,925
+2025_11.xlsx,Éves Kupon,918
+2025_11.xlsx,OTP kupon,58
+2025_11.xlsx,Téli MOL Bubi kupon - Subvoucher,1
+2025_12.xlsx,Téli bérlet,31077
+2025_12.xlsx,Havi bérlet,22124
+2025_12.xlsx,PAYG,18981
+2025_12.xlsx,Éves bérlet,7090
+2025_12.xlsx,Pilot bérlet,6224
+2025_12.xlsx,Havi kupon,1543
+2025_12.xlsx,Éves kupon,424
+2025_12.xlsx,Féléves kupon,320
+2025_12.xlsx,OTP kupon,12
+2025_12.xlsx,Téli kupon,2
+2026_01.xlsx,Pilot bérlet,28334
+2026_01.xlsx,PAYG,3824
+2026_01.xlsx,Éves bérlet,129
+2026_01.xlsx,Havi kupon,91
+2026_01.xlsx,Féléves kupon,28
+2026_01.xlsx,Éves kupon,19
+2026_02.xlsx,Pilot bérlet,49176
+2026_02.xlsx,PAYG,6760
+2026_02.xlsx,Féléves kupon,34
+2026_02.xlsx,Éves kupon,22
+2026_02.xlsx,Test bérlet,2
+2026_03.xlsx,Pilot bérlet,15510
+2026_03.xlsx,PAYG,2086
+2026_03.xlsx,Féléves kupon,7
+2026_03.xlsx,Éves kupon,4

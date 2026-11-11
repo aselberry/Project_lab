@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "checks": [
+    "daily/monthly/source reconciliation",
+    "unique daily category keys",
+    "cutoff respected",
+    "station sensitivity bounds",
+    "monthly shares sum to one",
+    "independent December 2021 and December 2025 source aggregations"
+  ]
+}

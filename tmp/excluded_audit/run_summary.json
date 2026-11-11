@@ -1,0 +1,9 @@
+{
+  "cutoff": "2025-12-24",
+  "files": 3,
+  "missing_filename_months": [],
+  "raw_rows": 106026,
+  "included_rows": 0,
+  "timezone": "undocumented; naive source wall times preserved, no conversion",
+  "status": "provisional descriptive counts, not price-effect estimates"
+}
