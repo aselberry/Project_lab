@@ -1,0 +1,39 @@
+\[
+y_i=1:\ \mathrm{annual\!\! -\!\! pass/coupon\ use\ observed\ during\ follow\!\! -\!\! up}
+\]
+
+\[
+y_i=0:\ \mathrm{monthly\ use\ observed\ without\ annual\ use\ during\ follow\!\! -\!\! up}
+\]
+
+\[
+F_i^{*}=\log_2(1+F_i)
+\]
+
+\[
+D_i^{*}=\log_2(1+D_i)
+\]
+
+\[
+\eta_i=\beta_0+\beta_F F_i^{*}+\beta_D D_i^{*}+\beta_W(10W_i)+\beta_M(10M_i)+\beta_A(10A_i)+\sum_k\gamma_k C_{ik}
+\]
+
+\[
+p_i=\frac{1}{1+\exp(-\eta_i)}
+\]
+
+\[
+\ln\!\left(\frac{p_i}{1-p_i}\right)=\eta_i
+\]
+
+\[
+\ell(\boldsymbol{\beta})=\sum_i\left[y_i\ln(p_i)+(1-y_i)\ln(1-p_i)\right]
+\]
+
+\[
+\mathrm{OR}_j=\exp(\widehat{\beta}_j)
+\]
+
+\[
+\left[\exp\!\left(\widehat{\beta}_j-1.96\,\mathrm{SE}_j\right),\ \exp\!\left(\widehat{\beta}_j+1.96\,\mathrm{SE}_j\right)\right]
+\]

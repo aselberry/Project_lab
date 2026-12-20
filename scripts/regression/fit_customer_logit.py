@@ -48,8 +48,8 @@ for window, require_monthly, min_days, name in [
     x = design(d)
     y = d.switched
     assert x.notna().all().all() and np.isfinite(x).all().all() and y.nunique() == 2
-    assert np.linalg.matrix_rank(x) == x.shape[1]
-    fit = sm.Logit(y, x).fit(disp=False, maxiter=150, cov_type="HC0")
+    assert np.linalg.matrix_rank(x) == x.shape[1] # methodology part - logictic regression
+    fit = sm.Logit(y, x).fit(disp=False, maxiter=150, cov_type="HC0") # here
     assert fit.mle_retvals["converged"], name
     assert np.isfinite(fit.params).all() and np.isfinite(fit.bse).all()
     ci = fit.conf_int()
@@ -96,8 +96,8 @@ for window, require_monthly, min_days, name in [
         )
         trainfit = sm.Logit(y.iloc[train], x.iloc[train]).fit(disp=False, maxiter=150)
         assert trainfit.mle_retvals["converged"]
-        pred = trainfit.predict(x.iloc[test])
-        null = np.repeat(y.iloc[train].mean(), len(test))
+        pred = trainfit.predict(x.iloc[test]) # here too. 
+        null = np.repeat(y.iloc[train].mean(), len(test)) # here
         metrics = {
             "split": "80/20 customer split, stratified, seed 20261220",
             "train_customers": len(train),
