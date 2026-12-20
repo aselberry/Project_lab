@@ -1,0 +1,13 @@
+scenario,year,observed_customer_ids
+at_least_60_seconds,2022,102554
+at_least_60_seconds,2023,106348
+at_least_60_seconds,2024,108174
+at_least_60_seconds,2022 & 2023,36684
+at_least_60_seconds,2023 & 2024,39243
+at_least_60_seconds,2022 & 2024,28123
+baseline,2022,102667
+baseline,2023,106469
+baseline,2024,108303
+baseline,2022 & 2023,36739
+baseline,2023 & 2024,39299
+baseline,2022 & 2024,28160

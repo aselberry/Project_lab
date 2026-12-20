@@ -1,0 +1,14 @@
+{
+  "status": "provisional association model; cohort/window choices require supervisor review",
+  "estimator": "unpenalized maximum-likelihood logistic regression; HC0 sandwich standard errors",
+  "history": "cleaned May 2021\u201318 January 2023 records; first observed is not verified registration",
+  "primary_cohort": "monthly use during 19 Jan 2022\u201318 Jan 2023; no observed annual use before 19 Jan 2023; monthly or annual use observed during next 365 days",
+  "primary_outcome": "at least one annual-pass/coupon trip from 19 Jan 2023 through 18 Jan 2024",
+  "comparison_outcome_zero": "post-change monthly use and no annual use in that window",
+  "predictors": "first-observed month/year fixed effects, log2(1+trips/month), log2(1+mean duration minutes), weekend/morning/afternoon shares per 10pp; all measured before change",
+  "exposure": "days from first cleaned observed trip to 19 Jan 2023 divided by 30.4375; includes zero-trip exposure days",
+  "trip_length": "recorded duration in minutes, not distance; a documented interpretation",
+  "hours": "07:00<=start<10:00 and 16:00<=start<20:00; source wall times",
+  "sensitivities": "post follow-up through Dec 2024; require monthly use after change; require >=30 history days",
+  "limitations": "no causal price coefficient; excludes already-annual/anticipatory switchers from primary cohort, inactive users and new post-change entrants; binary outcome does not prove sustained adoption; surviving-user selection and unidentified account continuity"
+}

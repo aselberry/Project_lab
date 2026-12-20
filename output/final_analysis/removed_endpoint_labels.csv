@@ -1,0 +1,833 @@
+start_place_id,end_place_id,side_start_kind,side_end_kind,trips
+0101-Batthyány tér,recording_169668539,station_code,other,1
+0101-Batthyány tér,recording_203576645,station_code,other,1
+0105-Déli pályaudvar,9999-Közbringa-Műhely,station_code,maintenance_code,1
+0105-Déli pályaudvar,recording_211038623,station_code,other,1
+0201-Margit híd - Buda,Szent István körút - Vígszínház,station_code,other,1
+0206-Fény utcai piac,Erzsébet tér,station_code,other,1
+0206-Fény utcai piac,recording_164765529,station_code,other,1
+0210-Széll Kálmán tér,Széll Kálmán tér,station_code,other,1
+0212-Zsigmond tér,recording_208830399,station_code,other,1
+0501-Szent István körút - Vígszínház,recording_208587179,station_code,other,1
+0503-Bajcsy-Zsilinszky út - Kálmán Imre utca,recording_136198921,station_code,other,1
+0504-Vécsey utca,recording_191726027,station_code,other,1
+0505-Podmaniczky tér,Nyugati tér,station_code,other,1
+0505-Podmaniczky tér,recording_246658287,station_code,other,1
+0505-Podmaniczky tér,recording_255273311,station_code,other,1
+0507-Akadémia,recording_237963486,station_code,other,1
+0508-Erzsébet tér,recording_140887635,station_code,other,1
+0509-Eötvös tér,Corvinus Egyetem,station_code,other,1
+0512-Vitkovics Mihály utca - Városház utca,Vigadó tér,station_code,other,1
+0515-Fővám tér,9998-Közbringa-Déli,station_code,maintenance_code,1
+0515-Fővám tér,Fővám tér,station_code,other,1
+0516-Ferenciek tere,9999-Közbringa-Műhely,station_code,maintenance_code,1
+0518-Deák tér,9999-Közbringa-Műhely,station_code,maintenance_code,1
+0603-Nyugati pályaudvar,recording_165695251,station_code,other,1
+0603-Nyugati pályaudvar,recording_262496178,station_code,other,1
+0604-Kodály körönd,1314,station_code,other,1
+0604-Kodály körönd,recording_204132221,station_code,other,1
+0605-Teréz körút - Szondi utca,recording_135909094,station_code,other,1
+0607-Oktogon,Nordic Light Offices,station_code,other,1
+0607-Oktogon,recording_208996173,station_code,other,1
+0609-Andrássy út - Nagymező utca,recording_138476976,station_code,other,1
+0609-Andrássy út - Nagymező utca,recording_170325569,station_code,other,1
+0609-Andrássy út - Nagymező utca,recording_234556689,station_code,other,1
+0610-Andrássy út - Káldy Gyula utca,recording_156880450,station_code,other,1
+0613-Ferdinánd híd - Podmaniczky utca,recording_139107899,station_code,other,1
+0702-Dózsa György út - Dembinszky utca,recording_250913616,station_code,other,1
+0703-Garay tér,recording_144922688,station_code,other,1
+0703-Garay tér,recording_194557791,station_code,other,1
+0706-Rózsák tere,recording_256270402,station_code,other,1
+0712-Károly körút (Astoria M) - Zsinagóga,9002-Közbringa-Kiszállításra vár,station_code,maintenance_code,1
+0802-Astoria,recording_139208202,station_code,other,1
+0808-Keleti pályaudvar,Garay tér,station_code,other,1
+0808-Keleti pályaudvar,recording_254002097,station_code,other,1
+0809-Blaha Lujza tér M,9002-Közbringa-Kiszállításra vár,station_code,maintenance_code,1
+0809-Blaha Lujza tér M,recording_247883412,station_code,other,1
+0809-Blaha Lujza tér M,recording_253069919,station_code,other,1
+0811-II. János Pál Pápa tér M,recording_152626485,station_code,other,1
+0813-Semmelweis Klinikák M,9999-Közbringa-Műhely,station_code,maintenance_code,1
+0813-Semmelweis Klinikák M,recording_252924575,station_code,other,1
+0814-Tömő utca - Illés utca,recording_158249994,station_code,other,1
+0820-Teleki László tér,II. János Pál pápa tér,station_code,other,1
+0821-Kálvária tér,Szigony utca - Práter utca,station_code,other,1
+0822-Szigony utca - Práter utca,Harminckettesek tere,station_code,other,1
+0822-Szigony utca - Práter utca,recording_260157835,station_code,other,1
+0903-Corvinus Egyetem,recording_164757895,station_code,other,1
+0904-Boráros tér,9002-Közbringa-Kiszállításra vár,station_code,maintenance_code,1
+0904-Boráros tér,Pázmány Péter sétány-ELTE ,station_code,other,1
+0904-Boráros tér,recording_136562031,station_code,other,1
+0905-Kálvin tér,recording_253123381,station_code,other,1
+0905-Kálvin tér,recording_259962261,station_code,other,1
+0906-Ferenc tér,Pázmány Péter sétány-ELTE ,station_code,other,1
+0906-Ferenc tér,recording_259793701,station_code,other,1
+0912-MILL Park,Kálvin tér,station_code,other,1
+0912-MILL Park,Millpark,station_code,other,1
+0918-Liliom utca - Tűzoltó utca,Mikszáth Kálmán tér,station_code,other,1
+0918-Liliom utca - Tűzoltó utca,Pannónia utca-Raul Wallenberg utca,station_code,other,1
+0918-Liliom utca - Tűzoltó utca,Árpád-híd M-József Attila Színház ,station_code,other,1
+0923-Nádasdy utca (játszótér),recording_262462764,station_code,other,1
+1103-Gárdonyi tér,Kálvin tér,station_code,other,1
+1103-Gárdonyi tér,Margit híd-Buda ,station_code,other,1
+1105-Kőrösy József utca,recording_136041387,station_code,other,1
+1107-Móricz Zsigmond körtér,9998-Közbringa-Déli,station_code,maintenance_code,1
+1107-Móricz Zsigmond körtér,recording_144431426,station_code,other,1
+1107-Móricz Zsigmond körtér,recording_158861691,station_code,other,1
+1112-Bertalan Lajos utca - Stoczek utca,Astoria,station_code,other,1
+1113-Villányi út - Karolina út,recording_139455015,station_code,other,1
+1116-Egry József utca,9002-Közbringa-Kiszállításra vár,station_code,maintenance_code,1
+1117-Műegyetem rakpart – R épület,Szabadság tér,station_code,other,1
+1120-Budapart Gate,recording_255454869,station_code,other,1
+1125-Bikás park M,recording_167655340,station_code,other,1
+1130-Hauszmann Alajos utca - Fehérvári út,Március 15. tér,station_code,other,1
+1130-Hauszmann Alajos utca - Fehérvári út,recording_180878972,station_code,other,1
+1136-Etele út - Fehérvári út,recording_263887618,station_code,other,1
+1201-BAH csomópont,recording_251201712,station_code,other,1
+1206-Szent János Kórház,Széchenyi István tér ,station_code,other,1
+1206-Szent János Kórház,recording_170469684,station_code,other,1
+1301-Jászai Mari tér,BAH csomópont,station_code,other,1
+1304-Margitsziget,recording_161980752,station_code,other,1
+1305-Pannónia utca - Raoul Wallenberg utca,recording_251730475,station_code,other,1
+1306-Váci út-Bulcsú utca,Kálvin tér,station_code,other,1
+1306-Váci út-Bulcsú utca,recording_252118558,station_code,other,1
+1310-Zenélőkút,9002-Közbringa-Kiszállításra vár,station_code,maintenance_code,1
+1310-Zenélőkút,recording_137638514,station_code,other,1
+1310-Zenélőkút,recording_248353162,station_code,other,1
+1311-Duna Aréna,Seewiesenstr,station_code,other,1
+1312-Forgách utca M,Népfürdő utca-Dunavirág utca ,station_code,other,1
+1315-Párkány utca - Viza utca,Andrássy út-Káldy Gyula utca,station_code,other,1
+1316-Kárpát utca - Tisza utca,recording_164962214,station_code,other,1
+1319-Nordic Light Offices,Keleti pályaudvar,station_code,other,1
+1321-Kassák Lajos utca,recording_251846060,station_code,other,1
+9001-Közbringa-Blokkolt Szerelés,9001-Közbringa-Blokkolt Szerelés,maintenance_code,maintenance_code,1
+9001-Közbringa-Blokkolt Szerelés,BIKE 860121,maintenance_code,BIKE,1
+9001-Közbringa-Blokkolt Szerelés,BIKE 861086,maintenance_code,BIKE,1
+9002-Közbringa-Kiszállításra vár,0101-Batthyány tér,maintenance_code,station_code,2
+9002-Közbringa-Kiszállításra vár,0102-Szilágyi Dezső tér,maintenance_code,station_code,1
+9002-Közbringa-Kiszállításra vár,0103-Clark Ádám tér,maintenance_code,station_code,1
+9002-Közbringa-Kiszállításra vár,0105-Déli pályaudvar,maintenance_code,station_code,1
+9002-Közbringa-Kiszállításra vár,0106-Krisztina tér,maintenance_code,station_code,3
+9002-Közbringa-Kiszállításra vár,0210-Széll Kálmán tér,maintenance_code,station_code,1
+9002-Közbringa-Kiszállításra vár,0211-Csalogány utca - Medve utca,maintenance_code,station_code,2
+9002-Közbringa-Kiszállításra vár,0212-Zsigmond tér,maintenance_code,station_code,1
+9002-Közbringa-Kiszállításra vár,0306-Kiscelli utca - Zápor utca,maintenance_code,station_code,1
+9002-Közbringa-Kiszállításra vár,0505-Podmaniczky tér,maintenance_code,station_code,1
+9002-Közbringa-Kiszállításra vár,0512-Vitkovics Mihály utca - Városház utca,maintenance_code,station_code,1
+9002-Közbringa-Kiszállításra vár,0514-Károlyi utca,maintenance_code,station_code,1
+9002-Közbringa-Kiszállításra vár,0516-Ferenciek tere,maintenance_code,station_code,1
+9002-Közbringa-Kiszállításra vár,0518-Deák tér,maintenance_code,station_code,1
+9002-Közbringa-Kiszállításra vár,0601-Teréz körút - Király utca,maintenance_code,station_code,1
+9002-Közbringa-Kiszállításra vár,0604-Kodály körönd,maintenance_code,station_code,1
+9002-Közbringa-Kiszállításra vár,0609-Andrássy út - Nagymező utca,maintenance_code,station_code,1
+9002-Közbringa-Kiszállításra vár,0610-Andrássy út - Káldy Gyula utca,maintenance_code,station_code,1
+9002-Közbringa-Kiszállításra vár,0611-Nyugati tér,maintenance_code,station_code,1
+9002-Közbringa-Kiszállításra vár,0613-Ferdinánd híd - Podmaniczky utca,maintenance_code,station_code,2
+9002-Közbringa-Kiszállításra vár,0707-Kéthly Anna tér,maintenance_code,station_code,1
+9002-Közbringa-Kiszállításra vár,0709-Rumbach Sebestyén utca - BKK,maintenance_code,station_code,1
+9002-Közbringa-Kiszállításra vár,0710-Almássy tér,maintenance_code,station_code,2
+9002-Közbringa-Kiszállításra vár,0711-Bethlen Gábor tér,maintenance_code,station_code,1
+9002-Közbringa-Kiszállításra vár,0801-Gyulai Pál utca - Rákóczi út,maintenance_code,station_code,1
+9002-Közbringa-Kiszállításra vár,0805-Bródy Sándor utca - Múzeum körút,maintenance_code,station_code,1
+9002-Közbringa-Kiszállításra vár,0807-Mikszáth Kálmán tér,maintenance_code,station_code,2
+9002-Közbringa-Kiszállításra vár,0810-Horváth Mihály tér,maintenance_code,station_code,2
+9002-Közbringa-Kiszállításra vár,0811-II. János Pál Pápa tér M,maintenance_code,station_code,1
+9002-Közbringa-Kiszállításra vár,0812-Corvin sétány,maintenance_code,station_code,22
+9002-Közbringa-Kiszállításra vár,0813-Semmelweis Klinikák M,maintenance_code,station_code,2
+9002-Közbringa-Kiszállításra vár,0814-Tömő utca - Illés utca,maintenance_code,station_code,4
+9002-Közbringa-Kiszállításra vár,0815-Diószegi Sámuel utca - Elnök utca,maintenance_code,station_code,2
+9002-Közbringa-Kiszállításra vár,0817-Nagyvárad tér M - NKE,maintenance_code,station_code,1
+9002-Közbringa-Kiszállításra vár,0818-Ludovika tér,maintenance_code,station_code,1
+9002-Közbringa-Kiszállításra vár,0822-Szigony utca - Práter utca,maintenance_code,station_code,1
+9002-Közbringa-Kiszállításra vár,0823-Bródy Sándor utca - Horánszky utca,maintenance_code,station_code,1
+9002-Közbringa-Kiszállításra vár,0901-Markusovszky tér,maintenance_code,station_code,1
+9002-Közbringa-Kiszállításra vár,0903-Corvinus Egyetem,maintenance_code,station_code,4
+9002-Közbringa-Kiszállításra vár,0904-Boráros tér,maintenance_code,station_code,5
+9002-Közbringa-Kiszállításra vár,0906-Ferenc tér,maintenance_code,station_code,3
+9002-Közbringa-Kiszállításra vár,0907-SOTE - Vendel utca,maintenance_code,station_code,5
+9002-Közbringa-Kiszállításra vár,0910-Népliget M (buszpályaudvar),maintenance_code,station_code,1
+9002-Közbringa-Kiszállításra vár,0911-Ráday utca - Kinizsi utca,maintenance_code,station_code,1
+9002-Közbringa-Kiszállításra vár,0912-MILL Park,maintenance_code,station_code,1
+9002-Közbringa-Kiszállításra vár,0912-Tóth Kálmán utca - Soroksári út,maintenance_code,station_code,1
+9002-Közbringa-Kiszállításra vár,0914-Pöttyös utca M,maintenance_code,station_code,1
+9002-Közbringa-Kiszállításra vár,0915-Haller utca - Tűzoltó utca,maintenance_code,station_code,1
+9002-Közbringa-Kiszállításra vár,0916-Ferencváros vasútállomás - Fék utca,maintenance_code,station_code,1
+9002-Közbringa-Kiszállításra vár,0917-Kerekerdő Park,maintenance_code,station_code,5
+9002-Közbringa-Kiszállításra vár,0919-Nagyvárad tér M - Vágóhíd utca,maintenance_code,station_code,1
+9002-Közbringa-Kiszállításra vár,0922-Haller utca – Mester utca,maintenance_code,station_code,1
+9002-Közbringa-Kiszállításra vár,1102-Műegyetem,maintenance_code,station_code,1
+9002-Közbringa-Kiszállításra vár,1107-Móricz Zsigmond körtér,maintenance_code,station_code,3
+9002-Közbringa-Kiszállításra vár,1109-Újbuda-központ M,maintenance_code,station_code,1
+9002-Közbringa-Kiszállításra vár,1110-Villányi út - Tas vezér utca,maintenance_code,station_code,2
+9002-Közbringa-Kiszállításra vár,1111-Kosztolányi Dezső tér,maintenance_code,station_code,1
+9002-Közbringa-Kiszállításra vár,1112-Bertalan Lajos utca - Stoczek utca,maintenance_code,station_code,1
+9002-Közbringa-Kiszállításra vár,1113-Villányi út - Karolina út,maintenance_code,station_code,1
+9002-Közbringa-Kiszállításra vár,"1115-Műegyetem, Q épület",maintenance_code,station_code,4
+9002-Közbringa-Kiszállításra vár,1119-Infopark - aluljáró,maintenance_code,station_code,1
+9002-Közbringa-Kiszállításra vár,1120-Budapart Gate,maintenance_code,station_code,1
+9002-Közbringa-Kiszállításra vár,1124-Vahot utca - Wartha Vince utca,maintenance_code,station_code,1
+9002-Közbringa-Kiszállításra vár,1131-Kelenföld vasútállomás M (Etele tér),maintenance_code,station_code,1
+9002-Közbringa-Kiszállításra vár,1132-Budafoki út - Karinthy Frigyes út,maintenance_code,station_code,1
+9002-Közbringa-Kiszállításra vár,1134-Hengermalom út – Budafoki út,maintenance_code,station_code,1
+9002-Közbringa-Kiszállításra vár,1307-Dózsa György út M,maintenance_code,station_code,1
+9002-Közbringa-Kiszállításra vár,1310-Zenélőkút,maintenance_code,station_code,2
+9002-Közbringa-Kiszállításra vár,1314-Árpád-híd M-József Attila Színház,maintenance_code,station_code,1
+9002-Közbringa-Kiszállításra vár,1318-Gogol utca - Pozsonyi utca,maintenance_code,station_code,2
+9002-Közbringa-Kiszállításra vár,1320-Béke tér,maintenance_code,station_code,1
+9002-Közbringa-Kiszállításra vár,1324-Pap Károly utca,maintenance_code,station_code,1
+9002-Közbringa-Kiszállításra vár,1401-Széchenyi fürdő,maintenance_code,station_code,1
+9002-Közbringa-Kiszállításra vár,1404-Olof Palme sétány - Dvořák sétány,maintenance_code,station_code,1
+9002-Közbringa-Kiszállításra vár,1407-Stefánia út - Thököly út,maintenance_code,station_code,1
+9002-Közbringa-Kiszállításra vár,1408-Zugló vasútállomás,maintenance_code,station_code,1
+9002-Közbringa-Kiszállításra vár,9002-Közbringa-Kiszállításra vár,maintenance_code,maintenance_code,3
+9002-Közbringa-Kiszállításra vár,BIKE 860004,maintenance_code,BIKE,1
+9002-Közbringa-Kiszállításra vár,BIKE 860010,maintenance_code,BIKE,1
+9002-Közbringa-Kiszállításra vár,BIKE 860011,maintenance_code,BIKE,1
+9002-Közbringa-Kiszállításra vár,BIKE 860063,maintenance_code,BIKE,1
+9002-Közbringa-Kiszállításra vár,BIKE 860066,maintenance_code,BIKE,1
+9002-Közbringa-Kiszállításra vár,BIKE 860106,maintenance_code,BIKE,1
+9002-Közbringa-Kiszállításra vár,BIKE 860119,maintenance_code,BIKE,1
+9002-Közbringa-Kiszállításra vár,BIKE 860147,maintenance_code,BIKE,1
+9002-Közbringa-Kiszállításra vár,BIKE 860171,maintenance_code,BIKE,1
+9002-Közbringa-Kiszállításra vár,BIKE 860180,maintenance_code,BIKE,1
+9002-Közbringa-Kiszállításra vár,BIKE 860262,maintenance_code,BIKE,1
+9002-Közbringa-Kiszállításra vár,BIKE 860315,maintenance_code,BIKE,1
+9002-Közbringa-Kiszállításra vár,BIKE 860331,maintenance_code,BIKE,1
+9002-Közbringa-Kiszállításra vár,BIKE 860366,maintenance_code,BIKE,1
+9002-Közbringa-Kiszállításra vár,BIKE 860369,maintenance_code,BIKE,1
+9002-Közbringa-Kiszállításra vár,BIKE 860398,maintenance_code,BIKE,1
+9002-Közbringa-Kiszállításra vár,BIKE 860402,maintenance_code,BIKE,1
+9002-Közbringa-Kiszállításra vár,BIKE 860462,maintenance_code,BIKE,1
+9002-Közbringa-Kiszállításra vár,BIKE 860514,maintenance_code,BIKE,1
+9002-Közbringa-Kiszállításra vár,BIKE 860575,maintenance_code,BIKE,1
+9002-Közbringa-Kiszállításra vár,BIKE 860584,maintenance_code,BIKE,1
+9002-Közbringa-Kiszállításra vár,BIKE 860627,maintenance_code,BIKE,1
+9002-Közbringa-Kiszállításra vár,BIKE 860666,maintenance_code,BIKE,1
+9002-Közbringa-Kiszállításra vár,BIKE 860741,maintenance_code,BIKE,1
+9002-Közbringa-Kiszállításra vár,BIKE 860766,maintenance_code,BIKE,1
+9002-Közbringa-Kiszállításra vár,BIKE 860808,maintenance_code,BIKE,1
+9002-Közbringa-Kiszállításra vár,BIKE 860830,maintenance_code,BIKE,1
+9002-Közbringa-Kiszállításra vár,BIKE 860840,maintenance_code,BIKE,1
+9002-Közbringa-Kiszállításra vár,BIKE 860922,maintenance_code,BIKE,1
+9002-Közbringa-Kiszállításra vár,BIKE 860925,maintenance_code,BIKE,1
+9002-Közbringa-Kiszállításra vár,BIKE 860968,maintenance_code,BIKE,1
+9002-Közbringa-Kiszállításra vár,BIKE 861026,maintenance_code,BIKE,1
+9002-Közbringa-Kiszállításra vár,BIKE 861032,maintenance_code,BIKE,1
+9002-Közbringa-Kiszállításra vár,BIKE 861045,maintenance_code,BIKE,1
+9002-Közbringa-Kiszállításra vár,BIKE 861064,maintenance_code,BIKE,1
+9002-Közbringa-Kiszállításra vár,BIKE 861209,maintenance_code,BIKE,1
+9002-Közbringa-Kiszállításra vár,BIKE 861229,maintenance_code,BIKE,1
+9002-Közbringa-Kiszállításra vár,BIKE 861259,maintenance_code,BIKE,1
+9002-Közbringa-Kiszállításra vár,BIKE 861333,maintenance_code,BIKE,1
+9002-Közbringa-Kiszállításra vár,BIKE 861381,maintenance_code,BIKE,1
+9002-Közbringa-Kiszállításra vár,BIKE 861390,maintenance_code,BIKE,1
+9002-Közbringa-Kiszállításra vár,BIKE 861415,maintenance_code,BIKE,1
+9002-Közbringa-Kiszállításra vár,BIKE 861426,maintenance_code,BIKE,2
+9002-Közbringa-Kiszállításra vár,BIKE 861532,maintenance_code,BIKE,1
+9002-Közbringa-Kiszállításra vár,BIKE 861542,maintenance_code,BIKE,1
+9002-Közbringa-Kiszállításra vár,BIKE 861554,maintenance_code,BIKE,1
+9002-Közbringa-Kiszállításra vár,BIKE 861591,maintenance_code,BIKE,1
+9002-Közbringa-Kiszállításra vár,BIKE 861671,maintenance_code,BIKE,1
+9002-Közbringa-Kiszállításra vár,BIKE 861714,maintenance_code,BIKE,1
+9002-Közbringa-Kiszállításra vár,BIKE 861812,maintenance_code,BIKE,1
+9002-Közbringa-Kiszállításra vár,BIKE 861916,maintenance_code,BIKE,1
+9002-Közbringa-Kiszállításra vár,BIKE 861926,maintenance_code,BIKE,1
+9002-Közbringa-Kiszállításra vár,BIKE 861927,maintenance_code,BIKE,1
+9002-Közbringa-Kiszállításra vár,BIKE 861961,maintenance_code,BIKE,1
+9002-Közbringa-Kiszállításra vár,BIKE 862001,maintenance_code,BIKE,1
+9002-Közbringa-Kiszállításra vár,BIKE 862010,maintenance_code,BIKE,1
+9002-Közbringa-Kiszállításra vár,BIKE 862060,maintenance_code,BIKE,1
+9002-Közbringa-Kiszállításra vár,BIKE 862066,maintenance_code,BIKE,1
+9002-Közbringa-Kiszállításra vár,BIKE 862219,maintenance_code,BIKE,1
+9010-Közbringa-Mini3,0515-Fővám tér,maintenance_code,station_code,1
+9010-Közbringa-Mini3,0603-Nyugati pályaudvar,maintenance_code,station_code,1
+9010-Közbringa-Mini3,0703-Garay tér,maintenance_code,station_code,1
+9010-Közbringa-Mini3,0712-Károly körút (Astoria M) - Zsinagóga,maintenance_code,station_code,2
+9010-Közbringa-Mini3,0802-Astoria,maintenance_code,station_code,7
+9010-Közbringa-Mini3,0806-József körút - Baross utca,maintenance_code,station_code,1
+9010-Közbringa-Mini3,0812-Corvin sétány,maintenance_code,station_code,1
+9010-Közbringa-Mini3,0905-Kálvin tér,maintenance_code,station_code,1
+9010-Közbringa-Mini3,0908-Bakáts tér,maintenance_code,station_code,1
+9010-Közbringa-Mini3,0912-MILL Park,maintenance_code,station_code,2
+9010-Közbringa-Mini3,0913-Ecseri út M,maintenance_code,station_code,1
+9010-Közbringa-Mini3,0914-Pöttyös utca M,maintenance_code,station_code,1
+9010-Közbringa-Mini3,0917-Kerekerdő Park,maintenance_code,station_code,1
+9010-Közbringa-Mini3,1101-Szent Gellért tér,maintenance_code,station_code,4
+9010-Közbringa-Mini3,1103-Gárdonyi tér,maintenance_code,station_code,1
+9010-Közbringa-Mini3,1104-Petőfi híd - Buda,maintenance_code,station_code,9
+9010-Közbringa-Mini3,1106-Budafoki út - Schönherz Kollégium,maintenance_code,station_code,4
+9010-Közbringa-Mini3,1107-Móricz Zsigmond körtér,maintenance_code,station_code,3
+9010-Közbringa-Mini3,1108-Pázmány Péter sétány - ELTE,maintenance_code,station_code,2
+9010-Közbringa-Mini3,1109-Újbuda-központ M,maintenance_code,station_code,6
+9010-Közbringa-Mini3,"1115-Műegyetem, Q épület",maintenance_code,station_code,1
+9010-Közbringa-Mini3,1118-Pázmány Péter sétány - Északi tömb,maintenance_code,station_code,1
+9010-Közbringa-Mini3,1120-Budapart Gate,maintenance_code,station_code,8
+9010-Közbringa-Mini3,1121-Csóka utca - Bogyó utca,maintenance_code,station_code,2
+9010-Közbringa-Mini3,1126-Szent Imre Kórház,maintenance_code,station_code,4
+9010-Közbringa-Mini3,1128-Csonka János tér,maintenance_code,station_code,4
+9010-Közbringa-Mini3,1129-Bogdánfy utca - Neumann János utca,maintenance_code,station_code,7
+9010-Közbringa-Mini3,1131-Kelenföld vasútállomás M (Etele tér),maintenance_code,station_code,1
+9010-Közbringa-Mini3,1202-MOM Park,maintenance_code,station_code,1
+9010-Közbringa-Mini3,BIKE 860090,maintenance_code,BIKE,1
+9010-Közbringa-Mini3,BIKE 860590,maintenance_code,BIKE,1
+9010-Közbringa-Mini3,BIKE 860612,maintenance_code,BIKE,1
+9010-Közbringa-Mini3,BIKE 860842,maintenance_code,BIKE,1
+9010-Közbringa-Mini3,BIKE 861159,maintenance_code,BIKE,1
+9011-Közbringa-Mini5,0101-Batthyány tér,maintenance_code,station_code,3
+9011-Közbringa-Mini5,0105-Déli pályaudvar,maintenance_code,station_code,2
+9011-Közbringa-Mini5,0201-Margit híd - Buda,maintenance_code,station_code,4
+9011-Közbringa-Mini5,0202-Horvát utca,maintenance_code,station_code,2
+9011-Közbringa-Mini5,0205-Császár - Komjádi Uszoda,maintenance_code,station_code,1
+9011-Közbringa-Mini5,0207-Mechwart liget,maintenance_code,station_code,1
+9011-Közbringa-Mini5,0301-Kolosy tér,maintenance_code,station_code,1
+9011-Közbringa-Mini5,0302-Szépvölgyi út H,maintenance_code,station_code,1
+9011-Közbringa-Mini5,0304-Lajos utca - Nagyszombat utca,maintenance_code,station_code,3
+9011-Közbringa-Mini5,0313-Óbudai rendelőintézet,maintenance_code,station_code,2
+9011-Közbringa-Mini5,0607-Oktogon,maintenance_code,station_code,1
+9011-Közbringa-Mini5,1107-Móricz Zsigmond körtér,maintenance_code,station_code,1
+9011-Közbringa-Mini5,1308-Hajós Alfréd Uszoda,maintenance_code,station_code,1
+9011-Közbringa-Mini5,1323-Hajdú utca - Szegedi út,maintenance_code,station_code,1
+9012-Közbringa-Mini4,0101-Batthyány tér,maintenance_code,station_code,1
+9012-Közbringa-Mini4,0103-Clark Ádám tér,maintenance_code,station_code,3
+9012-Közbringa-Mini4,0104-Döbrentei tér,maintenance_code,station_code,1
+9012-Közbringa-Mini4,0105-Déli pályaudvar,maintenance_code,station_code,2
+9012-Közbringa-Mini4,0106-Krisztina tér,maintenance_code,station_code,1
+9012-Közbringa-Mini4,0201-Margit híd - Buda,maintenance_code,station_code,2
+9012-Közbringa-Mini4,0204-Széna tér,maintenance_code,station_code,4
+9012-Közbringa-Mini4,0205-Császár - Komjádi Uszoda,maintenance_code,station_code,1
+9012-Közbringa-Mini4,0207-Mechwart liget,maintenance_code,station_code,4
+9012-Közbringa-Mini4,0211-Csalogány utca - Medve utca,maintenance_code,station_code,2
+9012-Közbringa-Mini4,0301-Kolosy tér,maintenance_code,station_code,1
+9012-Közbringa-Mini4,0304-Lajos utca - Nagyszombat utca,maintenance_code,station_code,1
+9012-Közbringa-Mini4,0501-Szent István körút - Vígszínház,maintenance_code,station_code,3
+9012-Közbringa-Mini4,0502-Szalay utca - Falk Miksa utca,maintenance_code,station_code,1
+9012-Közbringa-Mini4,0503-Bajcsy-Zsilinszky út - Kálmán Imre utca,maintenance_code,station_code,4
+9012-Közbringa-Mini4,0504-Vécsey utca,maintenance_code,station_code,2
+9012-Közbringa-Mini4,0505-Podmaniczky tér,maintenance_code,station_code,3
+9012-Közbringa-Mini4,0506-Szabadság tér,maintenance_code,station_code,1
+9012-Közbringa-Mini4,0507-Akadémia,maintenance_code,station_code,2
+9012-Közbringa-Mini4,0508-Erzsébet tér,maintenance_code,station_code,2
+9012-Közbringa-Mini4,0509-Eötvös tér,maintenance_code,station_code,1
+9012-Közbringa-Mini4,0511-Vigadó tér,maintenance_code,station_code,3
+9012-Közbringa-Mini4,0512-Vitkovics Mihály utca - Városház utca,maintenance_code,station_code,2
+9012-Közbringa-Mini4,0514-Károlyi utca,maintenance_code,station_code,2
+9012-Közbringa-Mini4,0515-Fővám tér,maintenance_code,station_code,2
+9012-Közbringa-Mini4,0516-Ferenciek tere,maintenance_code,station_code,8
+9012-Közbringa-Mini4,0517-Városháza Park,maintenance_code,station_code,1
+9012-Közbringa-Mini4,0518-Deák tér,maintenance_code,station_code,4
+9012-Közbringa-Mini4,0601-Teréz körút - Király utca,maintenance_code,station_code,6
+9012-Közbringa-Mini4,0602-Hősök tere,maintenance_code,station_code,5
+9012-Közbringa-Mini4,0603-Nyugati pályaudvar,maintenance_code,station_code,3
+9012-Közbringa-Mini4,0604-Kodály körönd,maintenance_code,station_code,2
+9012-Közbringa-Mini4,0605-Teréz körút - Szondi utca,maintenance_code,station_code,1
+9012-Közbringa-Mini4,0606-Lövölde tér,maintenance_code,station_code,1
+9012-Közbringa-Mini4,0607-Oktogon,maintenance_code,station_code,4
+9012-Közbringa-Mini4,0608-Jókai utca - Zichy Jenő utca,maintenance_code,station_code,1
+9012-Közbringa-Mini4,0609-Andrássy út - Nagymező utca,maintenance_code,station_code,2
+9012-Közbringa-Mini4,0610-Andrássy út - Káldy Gyula utca,maintenance_code,station_code,3
+9012-Közbringa-Mini4,0611-Nyugati tér,maintenance_code,station_code,1
+9012-Közbringa-Mini4,0612-Városligeti fasor - Dózsa György út,maintenance_code,station_code,1
+9012-Közbringa-Mini4,0613-Ferdinánd híd - Podmaniczky utca,maintenance_code,station_code,1
+9012-Közbringa-Mini4,0614-Westend,maintenance_code,station_code,2
+9012-Közbringa-Mini4,0615-Hard Rock Hotel - Nagymező utca,maintenance_code,station_code,1
+9012-Közbringa-Mini4,0616-Hunyadi tér,maintenance_code,station_code,1
+9012-Közbringa-Mini4,0701-Gozsdu udvar,maintenance_code,station_code,1
+9012-Közbringa-Mini4,0703-Garay tér,maintenance_code,station_code,3
+9012-Közbringa-Mini4,0704-Klauzál tér,maintenance_code,station_code,4
+9012-Közbringa-Mini4,0705-Erzsébet körút - Wesselényi utca,maintenance_code,station_code,2
+9012-Közbringa-Mini4,0707-Kéthly Anna tér,maintenance_code,station_code,4
+9012-Közbringa-Mini4,0708-Wesselényi utca - Síp utca,maintenance_code,station_code,3
+9012-Közbringa-Mini4,0709-Rumbach Sebestyén utca - BKK,maintenance_code,station_code,5
+9012-Közbringa-Mini4,0710-Almássy tér,maintenance_code,station_code,5
+9012-Közbringa-Mini4,0711-Bethlen Gábor tér,maintenance_code,station_code,1
+9012-Közbringa-Mini4,0712-Károly körút (Astoria M) - Zsinagóga,maintenance_code,station_code,4
+9012-Közbringa-Mini4,0801-Gyulai Pál utca - Rákóczi út,maintenance_code,station_code,4
+9012-Közbringa-Mini4,0802-Astoria,maintenance_code,station_code,4
+9012-Közbringa-Mini4,0804-Rákóczi tér,maintenance_code,station_code,10
+9012-Közbringa-Mini4,0805-Bródy Sándor utca - Múzeum körút,maintenance_code,station_code,1
+9012-Közbringa-Mini4,0806-József körút - Baross utca,maintenance_code,station_code,5
+9012-Közbringa-Mini4,0807-Mikszáth Kálmán tér,maintenance_code,station_code,7
+9012-Közbringa-Mini4,0808-Keleti pályaudvar,maintenance_code,station_code,5
+9012-Közbringa-Mini4,0809-Blaha Lujza tér M,maintenance_code,station_code,6
+9012-Közbringa-Mini4,0810-Horváth Mihály tér,maintenance_code,station_code,8
+9012-Közbringa-Mini4,0811-II. János Pál Pápa tér M,maintenance_code,station_code,9
+9012-Közbringa-Mini4,0812-Corvin sétány,maintenance_code,station_code,10
+9012-Közbringa-Mini4,0813-Semmelweis Klinikák M,maintenance_code,station_code,1
+9012-Közbringa-Mini4,0814-Tömő utca - Illés utca,maintenance_code,station_code,3
+9012-Közbringa-Mini4,0815-Diószegi Sámuel utca - Elnök utca,maintenance_code,station_code,1
+9012-Közbringa-Mini4,0816-Szenes Iván tér,maintenance_code,station_code,1
+9012-Közbringa-Mini4,0817-Nagyvárad tér M - NKE,maintenance_code,station_code,4
+9012-Közbringa-Mini4,0818-Ludovika tér,maintenance_code,station_code,1
+9012-Közbringa-Mini4,0819-Mátyás tér,maintenance_code,station_code,3
+9012-Közbringa-Mini4,0820-Teleki László tér,maintenance_code,station_code,5
+9012-Közbringa-Mini4,0821-Kálvária tér,maintenance_code,station_code,2
+9012-Közbringa-Mini4,0822-Szigony utca - Práter utca,maintenance_code,station_code,7
+9012-Közbringa-Mini4,0823-Bródy Sándor utca - Horánszky utca,maintenance_code,station_code,4
+9012-Közbringa-Mini4,0824-Blaha Lujza tér M - Márkus Emília utca,maintenance_code,station_code,1
+9012-Közbringa-Mini4,0901-Markusovszky tér,maintenance_code,station_code,5
+9012-Közbringa-Mini4,0902-Üllői út - Ferenc Körút,maintenance_code,station_code,1
+9012-Közbringa-Mini4,0904-Boráros tér,maintenance_code,station_code,1
+9012-Közbringa-Mini4,0905-Kálvin tér,maintenance_code,station_code,5
+9012-Közbringa-Mini4,0906-Ferenc tér,maintenance_code,station_code,1
+9012-Közbringa-Mini4,0907-SOTE - Vendel utca,maintenance_code,station_code,1
+9012-Közbringa-Mini4,0908-Bakáts tér,maintenance_code,station_code,3
+9012-Közbringa-Mini4,0909-MÜPA-Nemzeti Színház H,maintenance_code,station_code,1
+9012-Közbringa-Mini4,0910-Népliget M (buszpályaudvar),maintenance_code,station_code,1
+9012-Közbringa-Mini4,0911-Ráday utca - Kinizsi utca,maintenance_code,station_code,4
+9012-Közbringa-Mini4,0912-MILL Park,maintenance_code,station_code,1
+9012-Közbringa-Mini4,0913-Ecseri út M,maintenance_code,station_code,1
+9012-Közbringa-Mini4,0915-Haller utca - Tűzoltó utca,maintenance_code,station_code,1
+9012-Közbringa-Mini4,0917-Kerekerdő Park,maintenance_code,station_code,3
+9012-Közbringa-Mini4,0918-Liliom utca - Tűzoltó utca,maintenance_code,station_code,3
+9012-Közbringa-Mini4,1101-Szent Gellért tér,maintenance_code,station_code,5
+9012-Közbringa-Mini4,1103-Gárdonyi tér,maintenance_code,station_code,4
+9012-Közbringa-Mini4,1105-Kőrösy József utca,maintenance_code,station_code,4
+9012-Közbringa-Mini4,1106-Budafoki út - Schönherz Kollégium,maintenance_code,station_code,2
+9012-Közbringa-Mini4,1107-Móricz Zsigmond körtér,maintenance_code,station_code,3
+9012-Közbringa-Mini4,1108-Pázmány Péter sétány - ELTE,maintenance_code,station_code,3
+9012-Közbringa-Mini4,1109-Újbuda-központ M,maintenance_code,station_code,2
+9012-Közbringa-Mini4,1110-Villányi út - Tas vezér utca,maintenance_code,station_code,1
+9012-Közbringa-Mini4,1111-Kosztolányi Dezső tér,maintenance_code,station_code,2
+9012-Közbringa-Mini4,1112-Bertalan Lajos utca - Stoczek utca,maintenance_code,station_code,1
+9012-Közbringa-Mini4,1113-Villányi út - Karolina út,maintenance_code,station_code,2
+9012-Közbringa-Mini4,1114-Bertalan Lajos utca - Műegyetem rakpart,maintenance_code,station_code,2
+9012-Közbringa-Mini4,"1115-Műegyetem, Q épület",maintenance_code,station_code,4
+9012-Közbringa-Mini4,1116-Egry József utca,maintenance_code,station_code,1
+9012-Közbringa-Mini4,1117-Műegyetem rakpart – R épület,maintenance_code,station_code,1
+9012-Közbringa-Mini4,1119-Infopark - aluljáró,maintenance_code,station_code,2
+9012-Közbringa-Mini4,1120-Budapart Gate,maintenance_code,station_code,4
+9012-Közbringa-Mini4,1125-Bikás park M,maintenance_code,station_code,1
+9012-Közbringa-Mini4,1128-Csonka János tér,maintenance_code,station_code,1
+9012-Közbringa-Mini4,1129-Bogdánfy utca - Neumann János utca,maintenance_code,station_code,1
+9012-Közbringa-Mini4,1131-Kelenföld vasútállomás M (Etele tér),maintenance_code,station_code,5
+9012-Közbringa-Mini4,1202-MOM Park,maintenance_code,station_code,1
+9012-Közbringa-Mini4,1206-Szent János Kórház,maintenance_code,station_code,2
+9012-Közbringa-Mini4,1301-Jászai Mari tér,maintenance_code,station_code,3
+9012-Közbringa-Mini4,1302-Szent István park,maintenance_code,station_code,1
+9012-Közbringa-Mini4,1303-Váci út - Victor Hugo utca,maintenance_code,station_code,4
+9012-Közbringa-Mini4,1304-Margitsziget,maintenance_code,station_code,2
+9012-Közbringa-Mini4,1305-Pannónia utca - Raoul Wallenberg utca,maintenance_code,station_code,2
+9012-Közbringa-Mini4,1306-Váci út-Bulcsú utca,maintenance_code,station_code,1
+9012-Közbringa-Mini4,1308-Hajós Alfréd Uszoda,maintenance_code,station_code,1
+9012-Közbringa-Mini4,1309-Palatinus Strand,maintenance_code,station_code,1
+9012-Közbringa-Mini4,1311-Duna Aréna,maintenance_code,station_code,1
+9012-Közbringa-Mini4,1312-Forgách utca M,maintenance_code,station_code,1
+9012-Közbringa-Mini4,1314-Árpád-híd M-József Attila Színház,maintenance_code,station_code,2
+9012-Közbringa-Mini4,1317-Népfürdő utca - Dunavirág utca,maintenance_code,station_code,1
+9012-Közbringa-Mini4,1319-Nordic Light Offices,maintenance_code,station_code,2
+9012-Közbringa-Mini4,1320-Béke tér,maintenance_code,station_code,1
+9012-Közbringa-Mini4,1321-Kassák Lajos utca,maintenance_code,station_code,1
+9012-Közbringa-Mini4,1401-Széchenyi fürdő,maintenance_code,station_code,2
+9012-Közbringa-Mini4,1402-Vágány utca-Róbert Károly körút,maintenance_code,station_code,1
+9012-Közbringa-Mini4,1405-Zichy Géza utca – Ajtósi Dürer sor,maintenance_code,station_code,1
+9012-Közbringa-Mini4,9012-Közbringa-Mini4,maintenance_code,maintenance_code,7
+9012-Közbringa-Mini4,BIKE 860013,maintenance_code,BIKE,1
+9012-Közbringa-Mini4,BIKE 860015,maintenance_code,BIKE,1
+9012-Közbringa-Mini4,BIKE 860025,maintenance_code,BIKE,1
+9012-Közbringa-Mini4,BIKE 860094,maintenance_code,BIKE,2
+9012-Közbringa-Mini4,BIKE 860168,maintenance_code,BIKE,1
+9012-Közbringa-Mini4,BIKE 860177,maintenance_code,BIKE,1
+9012-Közbringa-Mini4,BIKE 860220,maintenance_code,BIKE,1
+9012-Közbringa-Mini4,BIKE 860262,maintenance_code,BIKE,1
+9012-Közbringa-Mini4,BIKE 860359,maintenance_code,BIKE,1
+9012-Közbringa-Mini4,BIKE 860384,maintenance_code,BIKE,1
+9012-Közbringa-Mini4,BIKE 860413,maintenance_code,BIKE,1
+9012-Közbringa-Mini4,BIKE 860526,maintenance_code,BIKE,1
+9012-Közbringa-Mini4,BIKE 860577,maintenance_code,BIKE,1
+9012-Közbringa-Mini4,BIKE 860672,maintenance_code,BIKE,1
+9012-Közbringa-Mini4,BIKE 860732,maintenance_code,BIKE,1
+9012-Közbringa-Mini4,BIKE 861027,maintenance_code,BIKE,1
+9012-Közbringa-Mini4,BIKE 861087,maintenance_code,BIKE,1
+9012-Közbringa-Mini4,BIKE 861134,maintenance_code,BIKE,1
+9012-Közbringa-Mini4,BIKE 861151,maintenance_code,BIKE,1
+9012-Közbringa-Mini4,BIKE 861201,maintenance_code,BIKE,1
+9012-Közbringa-Mini4,BIKE 861423,maintenance_code,BIKE,1
+9012-Közbringa-Mini4,BIKE 861451,maintenance_code,BIKE,1
+9012-Közbringa-Mini4,BIKE 861567,maintenance_code,BIKE,1
+9012-Közbringa-Mini4,BIKE 861717,maintenance_code,BIKE,1
+9012-Közbringa-Mini4,BIKE 861766,maintenance_code,BIKE,1
+9012-Közbringa-Mini4,BIKE 861847,maintenance_code,BIKE,1
+9012-Közbringa-Mini4,BIKE 861917,maintenance_code,BIKE,1
+9013-CsepelGyár-Kiszállításra vár,0101-Batthyány tér,maintenance_code,station_code,2
+9013-CsepelGyár-Kiszállításra vár,0107-Alkotás utca - Márvány utca,maintenance_code,station_code,1
+9013-CsepelGyár-Kiszállításra vár,0205-Császár - Komjádi Uszoda,maintenance_code,station_code,1
+9013-CsepelGyár-Kiszállításra vár,0209-Margit körút - Tölgyfa utca,maintenance_code,station_code,1
+9013-CsepelGyár-Kiszállításra vár,0210-Széll Kálmán tér,maintenance_code,station_code,1
+9013-CsepelGyár-Kiszállításra vár,0307-Szentlélek tér H,maintenance_code,station_code,1
+9013-CsepelGyár-Kiszállításra vár,0505-Podmaniczky tér,maintenance_code,station_code,2
+9013-CsepelGyár-Kiszállításra vár,0506-Szabadság tér,maintenance_code,station_code,1
+9013-CsepelGyár-Kiszállításra vár,0507-Akadémia,maintenance_code,station_code,2
+9013-CsepelGyár-Kiszállításra vár,0514-Károlyi utca,maintenance_code,station_code,1
+9013-CsepelGyár-Kiszállításra vár,0603-Nyugati pályaudvar,maintenance_code,station_code,2
+9013-CsepelGyár-Kiszállításra vár,0605-Teréz körút - Szondi utca,maintenance_code,station_code,1
+9013-CsepelGyár-Kiszállításra vár,0607-Oktogon,maintenance_code,station_code,1
+9013-CsepelGyár-Kiszállításra vár,0609-Andrássy út - Nagymező utca,maintenance_code,station_code,1
+9013-CsepelGyár-Kiszállításra vár,0613-Ferdinánd híd - Podmaniczky utca,maintenance_code,station_code,1
+9013-CsepelGyár-Kiszállításra vár,0616-Hunyadi tér,maintenance_code,station_code,1
+9013-CsepelGyár-Kiszállításra vár,0618-Szondi utca – Izabella utca,maintenance_code,station_code,1
+9013-CsepelGyár-Kiszállításra vár,0702-Dózsa György út - Dembinszky utca,maintenance_code,station_code,2
+9013-CsepelGyár-Kiszállításra vár,0703-Garay tér,maintenance_code,station_code,1
+9013-CsepelGyár-Kiszállításra vár,0711-Bethlen Gábor tér,maintenance_code,station_code,1
+9013-CsepelGyár-Kiszállításra vár,0801-Gyulai Pál utca - Rákóczi út,maintenance_code,station_code,1
+9013-CsepelGyár-Kiszállításra vár,0802-Astoria,maintenance_code,station_code,1
+9013-CsepelGyár-Kiszállításra vár,0809-Blaha Lujza tér M,maintenance_code,station_code,2
+9013-CsepelGyár-Kiszállításra vár,0810-Horváth Mihály tér,maintenance_code,station_code,1
+9013-CsepelGyár-Kiszállításra vár,0813-Semmelweis Klinikák M,maintenance_code,station_code,2
+9013-CsepelGyár-Kiszállításra vár,0814-Tömő utca - Illés utca,maintenance_code,station_code,1
+9013-CsepelGyár-Kiszállításra vár,0815-Diószegi Sámuel utca - Elnök utca,maintenance_code,station_code,1
+9013-CsepelGyár-Kiszállításra vár,0822-Szigony utca - Práter utca,maintenance_code,station_code,1
+9013-CsepelGyár-Kiszállításra vár,0904-Boráros tér,maintenance_code,station_code,2
+9013-CsepelGyár-Kiszállításra vár,0905-Kálvin tér,maintenance_code,station_code,2
+9013-CsepelGyár-Kiszállításra vár,0906-Ferenc tér,maintenance_code,station_code,1
+9013-CsepelGyár-Kiszállításra vár,0908-Bakáts tér,maintenance_code,station_code,1
+9013-CsepelGyár-Kiszállításra vár,0911-Ráday utca - Kinizsi utca,maintenance_code,station_code,1
+9013-CsepelGyár-Kiszállításra vár,0913-Ecseri út M,maintenance_code,station_code,1
+9013-CsepelGyár-Kiszállításra vár,0917-Kerekerdő Park,maintenance_code,station_code,1
+9013-CsepelGyár-Kiszállításra vár,1101-Szent Gellért tér,maintenance_code,station_code,2
+9013-CsepelGyár-Kiszállításra vár,1105-Kőrösy József utca,maintenance_code,station_code,1
+9013-CsepelGyár-Kiszállításra vár,1106-Budafoki út - Schönherz Kollégium,maintenance_code,station_code,1
+9013-CsepelGyár-Kiszállításra vár,1108-Pázmány Péter sétány - ELTE,maintenance_code,station_code,1
+9013-CsepelGyár-Kiszállításra vár,1109-Újbuda-központ M,maintenance_code,station_code,1
+9013-CsepelGyár-Kiszállításra vár,1112-Bertalan Lajos utca - Stoczek utca,maintenance_code,station_code,1
+9013-CsepelGyár-Kiszállításra vár,1114-Bertalan Lajos utca - Műegyetem rakpart,maintenance_code,station_code,1
+9013-CsepelGyár-Kiszállításra vár,"1115-Műegyetem, Q épület",maintenance_code,station_code,2
+9013-CsepelGyár-Kiszállításra vár,1123-Karolina út - Tétényi út,maintenance_code,station_code,1
+9013-CsepelGyár-Kiszállításra vár,1128-Csonka János tér,maintenance_code,station_code,1
+9013-CsepelGyár-Kiszállításra vár,1129-Bogdánfy utca - Neumann János utca,maintenance_code,station_code,1
+9013-CsepelGyár-Kiszállításra vár,1131-Kelenföld vasútállomás M (Etele tér),maintenance_code,station_code,1
+9013-CsepelGyár-Kiszállításra vár,1136-Etele út - Fehérvári út,maintenance_code,station_code,1
+9013-CsepelGyár-Kiszállításra vár,1202-MOM Park,maintenance_code,station_code,1
+9013-CsepelGyár-Kiszállításra vár,1301-Jászai Mari tér,maintenance_code,station_code,2
+9013-CsepelGyár-Kiszállításra vár,1302-Szent István park,maintenance_code,station_code,1
+9013-CsepelGyár-Kiszállításra vár,1315-Párkány utca - Viza utca,maintenance_code,station_code,2
+9013-CsepelGyár-Kiszállításra vár,1320-Béke tér,maintenance_code,station_code,1
+9013-CsepelGyár-Kiszállításra vár,1322-Rákosrendező vasútállomás,maintenance_code,station_code,1
+9013-CsepelGyár-Kiszállításra vár,1410-Papp László Budapest Sportaréna,maintenance_code,station_code,2
+9013-CsepelGyár-Kiszállításra vár,9013-CsepelGyár-Kiszállításra vár,maintenance_code,maintenance_code,2
+9013-CsepelGyár-Kiszállításra vár,BIKE 860025,maintenance_code,BIKE,1
+9013-CsepelGyár-Kiszállításra vár,BIKE 860043,maintenance_code,BIKE,1
+9013-CsepelGyár-Kiszállításra vár,BIKE 860050,maintenance_code,BIKE,1
+9013-CsepelGyár-Kiszállításra vár,BIKE 860441,maintenance_code,BIKE,1
+9013-CsepelGyár-Kiszállításra vár,BIKE 860845,maintenance_code,BIKE,1
+9013-CsepelGyár-Kiszállításra vár,BIKE 860989,maintenance_code,BIKE,1
+9013-CsepelGyár-Kiszállításra vár,BIKE 861199,maintenance_code,BIKE,1
+9013-CsepelGyár-Kiszállításra vár,BIKE 861201,maintenance_code,BIKE,1
+9013-CsepelGyár-Kiszállításra vár,BIKE 861203,maintenance_code,BIKE,1
+9013-CsepelGyár-Kiszállításra vár,BIKE 861653,maintenance_code,BIKE,1
+9013-CsepelGyár-Kiszállításra vár,BIKE 861779,maintenance_code,BIKE,1
+9013-CsepelGyár-Kiszállításra vár,BIKE 861815,maintenance_code,BIKE,1
+9013-CsepelGyár-Kiszállításra vár,BIKE 861901,maintenance_code,BIKE,1
+9013-CsepelGyár-Kiszállításra vár,BIKE 862074,maintenance_code,BIKE,1
+9013-CsepelGyár-Kiszállításra vár,BIKE 862407,maintenance_code,BIKE,1
+9014-Közbringa-Mini2,BIKE 861201,maintenance_code,BIKE,1
+9994-Csepel-Közbringa-Peter-HO,9994-Csepel-Közbringa-Peter-HO,maintenance_code,maintenance_code,9
+9994-Csepel-Közbringa-Peter-HO,BIKE 861206,maintenance_code,BIKE,1
+9994-Csepel-Közbringa-Peter-HO,BIKE 861210,maintenance_code,BIKE,1
+9994-IT,9994-IT,maintenance_code,maintenance_code,18
+9994-IT,BIKE 860209,maintenance_code,BIKE,1
+9994-IT,BIKE 861201,maintenance_code,BIKE,1
+9994-IT,BIKE 861202,maintenance_code,BIKE,4
+9994-IT,BIKE 861203,maintenance_code,BIKE,5
+9998-Közbringa-Déli,0104-Döbrentei tér,maintenance_code,station_code,1
+9998-Közbringa-Déli,0205-Császár - Komjádi Uszoda,maintenance_code,station_code,1
+9998-Közbringa-Déli,0209-Margit körút - Tölgyfa utca,maintenance_code,station_code,1
+9998-Közbringa-Déli,0506-Szabadság tér,maintenance_code,station_code,2
+9998-Közbringa-Déli,0511-Vigadó tér,maintenance_code,station_code,1
+9998-Közbringa-Déli,0512-Vitkovics Mihály utca - Városház utca,maintenance_code,station_code,1
+9998-Közbringa-Déli,0602-Hősök tere,maintenance_code,station_code,1
+9998-Közbringa-Déli,0603-Nyugati pályaudvar,maintenance_code,station_code,3
+9998-Közbringa-Déli,0610-Andrássy út - Káldy Gyula utca,maintenance_code,station_code,1
+9998-Közbringa-Déli,0704-Klauzál tér,maintenance_code,station_code,1
+9998-Közbringa-Déli,0707-Kéthly Anna tér,maintenance_code,station_code,1
+9998-Közbringa-Déli,0708-Wesselényi utca - Síp utca,maintenance_code,station_code,1
+9998-Közbringa-Déli,0806-József körút - Baross utca,maintenance_code,station_code,1
+9998-Közbringa-Déli,0807-Mikszáth Kálmán tér,maintenance_code,station_code,1
+9998-Közbringa-Déli,0811-II. János Pál Pápa tér M,maintenance_code,station_code,1
+9998-Közbringa-Déli,0812-Corvin sétány,maintenance_code,station_code,5
+9998-Közbringa-Déli,0813-Semmelweis Klinikák M,maintenance_code,station_code,1
+9998-Közbringa-Déli,0815-Diószegi Sámuel utca - Elnök utca,maintenance_code,station_code,1
+9998-Közbringa-Déli,0816-Szenes Iván tér,maintenance_code,station_code,2
+9998-Közbringa-Déli,0817-Nagyvárad tér M - NKE,maintenance_code,station_code,1
+9998-Közbringa-Déli,0902-Üllői út - Ferenc Körút,maintenance_code,station_code,1
+9998-Közbringa-Déli,0905-Kálvin tér,maintenance_code,station_code,1
+9998-Közbringa-Déli,0910-Népliget M (buszpályaudvar),maintenance_code,station_code,1
+9998-Közbringa-Déli,0911-Ráday utca - Kinizsi utca,maintenance_code,station_code,1
+9998-Közbringa-Déli,0914-Pöttyös utca M,maintenance_code,station_code,2
+9998-Közbringa-Déli,0917-Kerekerdő Park,maintenance_code,station_code,1
+9998-Közbringa-Déli,1101-Szent Gellért tér,maintenance_code,station_code,1
+9998-Közbringa-Déli,1102-Műegyetem,maintenance_code,station_code,1
+9998-Közbringa-Déli,1103-Gárdonyi tér,maintenance_code,station_code,1
+9998-Közbringa-Déli,1107-Móricz Zsigmond körtér,maintenance_code,station_code,1
+9998-Közbringa-Déli,1108-Pázmány Péter sétány - ELTE,maintenance_code,station_code,1
+9998-Közbringa-Déli,1109-Újbuda-központ M,maintenance_code,station_code,1
+9998-Közbringa-Déli,"1115-Műegyetem, Q épület",maintenance_code,station_code,2
+9998-Közbringa-Déli,1119-Infopark - aluljáró,maintenance_code,station_code,2
+9998-Közbringa-Déli,1301-Jászai Mari tér,maintenance_code,station_code,1
+9998-Közbringa-Déli,1302-Szent István park,maintenance_code,station_code,1
+9998-Közbringa-Déli,1305-Pannónia utca - Raoul Wallenberg utca,maintenance_code,station_code,1
+9998-Közbringa-Déli,1320-Béke tér,maintenance_code,station_code,1
+9998-Közbringa-Déli,9998-Közbringa-Déli,maintenance_code,maintenance_code,15
+9998-Közbringa-Déli,BIKE 860131,maintenance_code,BIKE,1
+9998-Közbringa-Déli,BIKE 860260,maintenance_code,BIKE,1
+9998-Közbringa-Déli,BIKE 860262,maintenance_code,BIKE,1
+9998-Közbringa-Déli,BIKE 860323,maintenance_code,BIKE,1
+9998-Közbringa-Déli,BIKE 860655,maintenance_code,BIKE,1
+9998-Közbringa-Déli,BIKE 860751,maintenance_code,BIKE,1
+9998-Közbringa-Déli,BIKE 860780,maintenance_code,BIKE,1
+9998-Közbringa-Déli,BIKE 860955,maintenance_code,BIKE,1
+9998-Közbringa-Déli,BIKE 861138,maintenance_code,BIKE,1
+9998-Közbringa-Déli,BIKE 861167,maintenance_code,BIKE,2
+9998-Közbringa-Déli,BIKE 861203,maintenance_code,BIKE,2
+9998-Közbringa-Déli,BIKE 861338,maintenance_code,BIKE,1
+9998-Közbringa-Déli,BIKE 861345,maintenance_code,BIKE,1
+9998-Közbringa-Déli,BIKE 861538,maintenance_code,BIKE,1
+9998-Közbringa-Déli,BIKE 861571,maintenance_code,BIKE,2
+9998-Közbringa-Déli,BIKE 861685,maintenance_code,BIKE,1
+9998-Közbringa-Déli,BIKE 861812,maintenance_code,BIKE,1
+9998-Közbringa-Déli,BIKE 861868,maintenance_code,BIKE,1
+9998-Közbringa-Déli,BIKE 861885,maintenance_code,BIKE,1
+9999-Közbringa-Műhely,0103-Clark Ádám tér,maintenance_code,station_code,1
+9999-Közbringa-Műhely,0205-Császár - Komjádi Uszoda,maintenance_code,station_code,1
+9999-Közbringa-Műhely,0211-Csalogány utca - Medve utca,maintenance_code,station_code,1
+9999-Közbringa-Műhely,0301-Kolosy tér,maintenance_code,station_code,1
+9999-Közbringa-Műhely,0302-Szépvölgyi út H,maintenance_code,station_code,1
+9999-Közbringa-Műhely,0309-Tímár utca H,maintenance_code,station_code,1
+9999-Közbringa-Műhely,0503-Bajcsy-Zsilinszky út - Kálmán Imre utca,maintenance_code,station_code,1
+9999-Közbringa-Műhely,0508-Erzsébet tér,maintenance_code,station_code,1
+9999-Közbringa-Műhely,0512-Vitkovics Mihály utca - Városház utca,maintenance_code,station_code,1
+9999-Közbringa-Műhely,0513-Március 15. tér,maintenance_code,station_code,1
+9999-Közbringa-Műhely,0602-Hősök tere,maintenance_code,station_code,1
+9999-Közbringa-Műhely,0604-Kodály körönd,maintenance_code,station_code,1
+9999-Közbringa-Műhely,0607-Oktogon,maintenance_code,station_code,1
+9999-Közbringa-Műhely,0611-Nyugati tér,maintenance_code,station_code,1
+9999-Közbringa-Műhely,0703-Garay tér,maintenance_code,station_code,1
+9999-Közbringa-Műhely,0706-Rózsák tere,maintenance_code,station_code,1
+9999-Közbringa-Műhely,0801-Gyulai Pál utca - Rákóczi út,maintenance_code,station_code,1
+9999-Közbringa-Műhely,0806-József körút - Baross utca,maintenance_code,station_code,1
+9999-Közbringa-Műhely,0807-Mikszáth Kálmán tér,maintenance_code,station_code,1
+9999-Közbringa-Műhely,0808-Keleti pályaudvar,maintenance_code,station_code,1
+9999-Közbringa-Műhely,0810-Horváth Mihály tér,maintenance_code,station_code,1
+9999-Közbringa-Műhely,0812-Corvin sétány,maintenance_code,station_code,1
+9999-Közbringa-Műhely,0817-Nagyvárad tér M - NKE,maintenance_code,station_code,3
+9999-Közbringa-Műhely,0902-Üllői út - Ferenc Körút,maintenance_code,station_code,1
+9999-Közbringa-Műhely,0903-Corvinus Egyetem,maintenance_code,station_code,2
+9999-Közbringa-Műhely,0904-Boráros tér,maintenance_code,station_code,1
+9999-Közbringa-Műhely,0914-Pöttyös utca M,maintenance_code,station_code,1
+9999-Közbringa-Műhely,0915-Haller utca - Tűzoltó utca,maintenance_code,station_code,1
+9999-Közbringa-Műhely,0916-Ferencváros vasútállomás - Fék utca,maintenance_code,station_code,2
+9999-Közbringa-Műhely,0919-Nagyvárad tér M - Vágóhíd utca,maintenance_code,station_code,2
+9999-Közbringa-Műhely,0921-Mester utca - Ferenc körút,maintenance_code,station_code,1
+9999-Közbringa-Műhely,1101-Szent Gellért tér,maintenance_code,station_code,1
+9999-Közbringa-Műhely,1106-Budafoki út - Schönherz Kollégium,maintenance_code,station_code,1
+9999-Közbringa-Műhely,1108-Pázmány Péter sétány - ELTE,maintenance_code,station_code,1
+9999-Közbringa-Műhely,1125-Bikás park M,maintenance_code,station_code,1
+9999-Közbringa-Műhely,1129-Bogdánfy utca - Neumann János utca,maintenance_code,station_code,1
+9999-Közbringa-Műhely,1302-Szent István park,maintenance_code,station_code,1
+9999-Közbringa-Műhely,1304-Margitsziget,maintenance_code,station_code,1
+9999-Közbringa-Műhely,1315-Párkány utca - Viza utca,maintenance_code,station_code,1
+9999-Közbringa-Műhely,1321-Kassák Lajos utca,maintenance_code,station_code,1
+9999-Közbringa-Műhely,9994-IT,maintenance_code,maintenance_code,2
+9999-Közbringa-Műhely,9999-Közbringa-Műhely,maintenance_code,maintenance_code,15
+9999-Közbringa-Műhely,BIKE 860018,maintenance_code,BIKE,1
+9999-Közbringa-Műhely,BIKE 860082,maintenance_code,BIKE,1
+9999-Közbringa-Műhely,BIKE 860107,maintenance_code,BIKE,1
+9999-Közbringa-Műhely,BIKE 860158,maintenance_code,BIKE,1
+9999-Közbringa-Műhely,BIKE 860185,maintenance_code,BIKE,1
+9999-Közbringa-Műhely,BIKE 860195,maintenance_code,BIKE,1
+9999-Közbringa-Műhely,BIKE 860214,maintenance_code,BIKE,1
+9999-Közbringa-Műhely,BIKE 860248,maintenance_code,BIKE,1
+9999-Közbringa-Műhely,BIKE 860310,maintenance_code,BIKE,1
+9999-Közbringa-Műhely,BIKE 860323,maintenance_code,BIKE,1
+9999-Közbringa-Műhely,BIKE 860379,maintenance_code,BIKE,1
+9999-Közbringa-Műhely,BIKE 860402,maintenance_code,BIKE,1
+9999-Közbringa-Műhely,BIKE 860410,maintenance_code,BIKE,1
+9999-Közbringa-Műhely,BIKE 860492,maintenance_code,BIKE,1
+9999-Közbringa-Műhely,BIKE 860528,maintenance_code,BIKE,1
+9999-Közbringa-Műhely,BIKE 860724,maintenance_code,BIKE,1
+9999-Közbringa-Műhely,BIKE 860895,maintenance_code,BIKE,1
+9999-Közbringa-Műhely,BIKE 861045,maintenance_code,BIKE,1
+9999-Közbringa-Műhely,BIKE 861134,maintenance_code,BIKE,1
+9999-Közbringa-Műhely,BIKE 861201,maintenance_code,BIKE,1
+9999-Közbringa-Műhely,BIKE 861202,maintenance_code,BIKE,2
+9999-Közbringa-Műhely,BIKE 861203,maintenance_code,BIKE,1
+9999-Közbringa-Műhely,BIKE 861267,maintenance_code,BIKE,1
+9999-Közbringa-Műhely,BIKE 861485,maintenance_code,BIKE,1
+9999-Közbringa-Műhely,BIKE 861503,maintenance_code,BIKE,1
+9999-Közbringa-Műhely,BIKE 861521,maintenance_code,BIKE,1
+9999-Közbringa-Műhely,BIKE 861554,maintenance_code,BIKE,1
+9999-Közbringa-Műhely,BIKE 861638,maintenance_code,BIKE,1
+9999-Közbringa-Műhely,BIKE 861812,maintenance_code,BIKE,1
+9999-Közbringa-Műhely,BIKE 861989,maintenance_code,BIKE,1
+9999-Közbringa-Műhely,BIKE 862127,maintenance_code,BIKE,1
+9999-Közbringa-Műhely,BIKE 862450,maintenance_code,BIKE,1
+BIKE 860370,9999-Közbringa-Műhely,BIKE,maintenance_code,1
+BIKE 860438,recording_185760930,BIKE,other,1
+BIKE 860515,recording_143865078,BIKE,other,1
+BIKE 860542,recording_147082378,BIKE,other,1
+BIKE 860652,recording_255522989,BIKE,other,1
+BIKE 860759,Széchenyi fürdő,BIKE,other,1
+BIKE 860965,recording_187519714,BIKE,other,1
+BIKE 861094,recording_145256859,BIKE,other,1
+BIKE 861202,9994-IT,BIKE,maintenance_code,3
+BIKE 861206,9994-Csepel-Közbringa-Peter-HO,BIKE,maintenance_code,2
+BIKE 861306,9994-IT,BIKE,maintenance_code,1
+BIKE 861430,recording_140475354,BIKE,other,1
+BIKE 861629,Palatinus Strand,BIKE,other,1
+BIKE 861704,recording_228010221,BIKE,other,1
+BIKE 861902,recording_231938714,BIKE,other,1
+BIKE 862234,9999-Közbringa-Műhely,BIKE,maintenance_code,1
+Bérautó AAFX986,0202-Horvát utca,other,station_code,1
+Bérautó AAFX986,0507-Akadémia,other,station_code,1
+Bérautó AAFX986,0615-Hard Rock Hotel - Nagymező utca,other,station_code,1
+Bérautó AAFX986,1137-Kopaszi-gát,other,station_code,1
+Bérautó AAHM385,0809-Blaha Lujza tér M,other,station_code,1
+Bérautó AAHM385,1106-Budafoki út - Schönherz Kollégium,other,station_code,1
+Bérautó AAHM385,1401-Széchenyi fürdő,other,station_code,2
+Bérautó AAHM385,BIKE 861591,other,BIKE,1
+Citroen PVX-133,0204-Széna tér,other,station_code,1
+Citroen PVX-133,0503-Bajcsy-Zsilinszky út - Kálmán Imre utca,other,station_code,1
+Citroen PVX-133,0504-Vécsey utca,other,station_code,4
+Citroen PVX-133,0505-Podmaniczky tér,other,station_code,1
+Citroen PVX-133,0507-Akadémia,other,station_code,2
+Citroen PVX-133,0513-Március 15. tér,other,station_code,1
+Citroen PVX-133,0514-Károlyi utca,other,station_code,1
+Citroen PVX-133,0517-Városháza Park,other,station_code,1
+Citroen PVX-133,0518-Deák tér,other,station_code,2
+Citroen PVX-133,0607-Oktogon,other,station_code,2
+Citroen PVX-133,0614-Westend,other,station_code,1
+Citroen PVX-133,0706-Rózsák tere,other,station_code,1
+Citroen PVX-133,0707-Kéthly Anna tér,other,station_code,2
+Citroen PVX-133,0711-Bethlen Gábor tér,other,station_code,2
+Citroen PVX-133,0804-Rákóczi tér,other,station_code,2
+Citroen PVX-133,0805-Bródy Sándor utca - Múzeum körút,other,station_code,2
+Citroen PVX-133,0806-József körút - Baross utca,other,station_code,1
+Citroen PVX-133,0809-Blaha Lujza tér M,other,station_code,1
+Citroen PVX-133,0812-Corvin sétány,other,station_code,1
+Citroen PVX-133,0813-Semmelweis Klinikák M,other,station_code,2
+Citroen PVX-133,0815-Diószegi Sámuel utca - Elnök utca,other,station_code,1
+Citroen PVX-133,0822-Szigony utca - Práter utca,other,station_code,1
+Citroen PVX-133,0902-Üllői út - Ferenc Körút,other,station_code,1
+Citroen PVX-133,0904-Boráros tér,other,station_code,1
+Citroen PVX-133,0905-Kálvin tér,other,station_code,1
+Citroen PVX-133,0906-Ferenc tér,other,station_code,1
+Citroen PVX-133,0907-SOTE - Vendel utca,other,station_code,1
+Citroen PVX-133,0911-Ráday utca - Kinizsi utca,other,station_code,1
+Citroen PVX-133,1304-Margitsziget,other,station_code,1
+Citroen PVX-133,1305-Pannónia utca - Raoul Wallenberg utca,other,station_code,1
+Citroen PVX-133,1401-Széchenyi fürdő,other,station_code,1
+Citroen PVX-133,1411-Reiner Frigyes park,other,station_code,2
+Harminckettesek tere,0917-Kerekerdő Park,other,station_code,1
+Kerékpáros Utánfutó 1,0103-Clark Ádám tér,other,station_code,1
+Kerékpáros Utánfutó 1,0104-Döbrentei tér,other,station_code,1
+Kerékpáros Utánfutó 1,0301-Kolosy tér,other,station_code,1
+Kerékpáros Utánfutó 1,0501-Szent István körút - Vígszínház,other,station_code,1
+Kerékpáros Utánfutó 1,0502-Szalay utca - Falk Miksa utca,other,station_code,2
+Kerékpáros Utánfutó 1,0505-Podmaniczky tér,other,station_code,2
+Kerékpáros Utánfutó 1,0506-Szabadság tér,other,station_code,1
+Kerékpáros Utánfutó 1,0507-Akadémia,other,station_code,1
+Kerékpáros Utánfutó 1,0508-Erzsébet tér,other,station_code,1
+Kerékpáros Utánfutó 1,0511-Vigadó tér,other,station_code,1
+Kerékpáros Utánfutó 1,0513-Március 15. tér,other,station_code,1
+Kerékpáros Utánfutó 1,0515-Fővám tér,other,station_code,1
+Kerékpáros Utánfutó 1,0601-Teréz körút - Király utca,other,station_code,1
+Kerékpáros Utánfutó 1,0603-Nyugati pályaudvar,other,station_code,1
+Kerékpáros Utánfutó 1,0605-Teréz körút - Szondi utca,other,station_code,1
+Kerékpáros Utánfutó 1,0608-Jókai utca - Zichy Jenő utca,other,station_code,1
+Kerékpáros Utánfutó 1,0609-Andrássy út - Nagymező utca,other,station_code,2
+Kerékpáros Utánfutó 1,0613-Ferdinánd híd - Podmaniczky utca,other,station_code,1
+Kerékpáros Utánfutó 1,0614-Westend,other,station_code,1
+Kerékpáros Utánfutó 1,0702-Dózsa György út - Dembinszky utca,other,station_code,1
+Kerékpáros Utánfutó 1,0703-Garay tér,other,station_code,2
+Kerékpáros Utánfutó 1,0704-Klauzál tér,other,station_code,1
+Kerékpáros Utánfutó 1,0707-Kéthly Anna tér,other,station_code,1
+Kerékpáros Utánfutó 1,0709-Rumbach Sebestyén utca - BKK,other,station_code,1
+Kerékpáros Utánfutó 1,0710-Almássy tér,other,station_code,1
+Kerékpáros Utánfutó 1,0801-Gyulai Pál utca - Rákóczi út,other,station_code,2
+Kerékpáros Utánfutó 1,0802-Astoria,other,station_code,1
+Kerékpáros Utánfutó 1,0804-Rákóczi tér,other,station_code,5
+Kerékpáros Utánfutó 1,0805-Bródy Sándor utca - Múzeum körút,other,station_code,1
+Kerékpáros Utánfutó 1,0806-József körút - Baross utca,other,station_code,3
+Kerékpáros Utánfutó 1,0807-Mikszáth Kálmán tér,other,station_code,1
+Kerékpáros Utánfutó 1,0808-Keleti pályaudvar,other,station_code,3
+Kerékpáros Utánfutó 1,0809-Blaha Lujza tér M,other,station_code,15
+Kerékpáros Utánfutó 1,0811-II. János Pál Pápa tér M,other,station_code,1
+Kerékpáros Utánfutó 1,0812-Corvin sétány,other,station_code,5
+Kerékpáros Utánfutó 1,0813-Semmelweis Klinikák M,other,station_code,1
+Kerékpáros Utánfutó 1,0815-Diószegi Sámuel utca - Elnök utca,other,station_code,1
+Kerékpáros Utánfutó 1,0816-Szenes Iván tér,other,station_code,1
+Kerékpáros Utánfutó 1,0817-Nagyvárad tér M - NKE,other,station_code,2
+Kerékpáros Utánfutó 1,0820-Teleki László tér,other,station_code,1
+Kerékpáros Utánfutó 1,0823-Bródy Sándor utca - Horánszky utca,other,station_code,2
+Kerékpáros Utánfutó 1,0824-Blaha Lujza tér M - Márkus Emília utca,other,station_code,4
+Kerékpáros Utánfutó 1,0825-Orczy tér,other,station_code,1
+Kerékpáros Utánfutó 1,0901-Markusovszky tér,other,station_code,2
+Kerékpáros Utánfutó 1,0902-Üllői út - Ferenc Körút,other,station_code,3
+Kerékpáros Utánfutó 1,0903-Corvinus Egyetem,other,station_code,2
+Kerékpáros Utánfutó 1,0904-Boráros tér,other,station_code,3
+Kerékpáros Utánfutó 1,0905-Kálvin tér,other,station_code,5
+Kerékpáros Utánfutó 1,0906-Ferenc tér,other,station_code,2
+Kerékpáros Utánfutó 1,0907-SOTE - Vendel utca,other,station_code,2
+Kerékpáros Utánfutó 1,0911-Ráday utca - Kinizsi utca,other,station_code,2
+Kerékpáros Utánfutó 1,0921-Mester utca - Ferenc körút,other,station_code,1
+Kerékpáros Utánfutó 1,1101-Szent Gellért tér,other,station_code,3
+Kerékpáros Utánfutó 1,1107-Móricz Zsigmond körtér,other,station_code,2
+Kerékpáros Utánfutó 1,1108-Pázmány Péter sétány - ELTE,other,station_code,2
+Kerékpáros Utánfutó 1,1114-Bertalan Lajos utca - Műegyetem rakpart,other,station_code,1
+Kerékpáros Utánfutó 1,1116-Egry József utca,other,station_code,2
+Kerékpáros Utánfutó 1,1117-Műegyetem rakpart – R épület,other,station_code,1
+Kerékpáros Utánfutó 1,1118-Pázmány Péter sétány - Északi tömb,other,station_code,1
+Kerékpáros Utánfutó 1,1128-Csonka János tér,other,station_code,1
+Kerékpáros Utánfutó 1,1302-Szent István park,other,station_code,1
+Kerékpáros Utánfutó 1,1304-Margitsziget,other,station_code,1
+Kerékpáros Utánfutó 1,1305-Pannónia utca - Raoul Wallenberg utca,other,station_code,1
+Kerékpáros Utánfutó 1,1404-Olof Palme sétány - Dvořák sétány,other,station_code,1
+Kerékpáros Utánfutó 1,1409-Kacsóh Pongrác út,other,station_code,1
+Kerékpáros Utánfutó 1,BIKE 860181,other,BIKE,1
+Kerékpáros Utánfutó 1,BIKE 860940,other,BIKE,1
+Kerékpáros Utánfutó 1,BIKE 861677,other,BIKE,1
+Kerékpáros Utánfutó 1,BIKE 861947,other,BIKE,2
+Kerékpáros Utánfutó 1,BIKE 861997,other,BIKE,1
+Kerékpáros Utánfutó 1,BIKE 862263,other,BIKE,1
+Kerékpáros Utánfutó 1,BIKE 862334,other,BIKE,1
+Kerékpáros Utánfutó 1,Kerékpáros Utánfutó 1,other,other,1
+Missed,0313-Óbudai rendelőintézet,other,station_code,1
+Missed,0602-Hősök tere,other,station_code,1
+Missed,BIKE 861180,other,BIKE,1
+Nyugati tér,0517-Városháza Park,other,station_code,1
+Pannónia utca-Raul Wallenberg utca,1306-Váci út-Bulcsú utca,other,station_code,1
+Peugeot POE-745,0204-Széna tér,other,station_code,1
+Peugeot POE-745,0207-Mechwart liget,other,station_code,1
+Peugeot POE-745,0502-Szalay utca - Falk Miksa utca,other,station_code,1
+Peugeot POE-745,0506-Szabadság tér,other,station_code,1
+Peugeot POE-745,0704-Klauzál tér,other,station_code,1
+Peugeot POE-745,0903-Corvinus Egyetem,other,station_code,1
+Peugeot POE-745,0909-MÜPA-Nemzeti Színház H,other,station_code,1
+Peugeot POE-745,1101-Szent Gellért tér,other,station_code,1
+Peugeot POE-745,BIKE 860404,other,BIKE,1
+Peugeot POE-745,BIKE 861934,other,BIKE,1
+Pázmány Péter sétány-ELTE ,1120-Budapart Gate,other,station_code,1
+Széchenyi István tér ,0102-Szilágyi Dezső tér,other,station_code,1
+Széchenyi fürdő,0610-Andrássy út - Káldy Gyula utca,other,station_code,1
+Széll Kálmán tér,1409-Kacsóh Pongrác út,other,station_code,1
+TEST-Etele tér,TEST-Etele aluljáró,other,other,2
+recording_139455015,0502-Szalay utca - Falk Miksa utca,other,station_code,1
+recording_143865078,0516-Ferenciek tere,other,station_code,1
+recording_144431426,0912-MILL Park,other,station_code,1
+recording_156874202,1104-Petőfi híd - Buda,other,station_code,1
+recording_164757895,0909-MÜPA-Nemzeti Színház H,other,station_code,1
+recording_169668539,BIKE 860213,other,BIKE,1
+recording_170325569,BIKE 861497,other,BIKE,1
+recording_170469684,0202-Horvát utca,other,station_code,1
+recording_194557791,0508-Erzsébet tér,other,station_code,1
+recording_247883412,0820-Teleki László tér,other,station_code,1
+recording_248353162,1304-Margitsziget,other,station_code,1
+recording_251846060,1312-Forgách utca M,other,station_code,1
+recording_252118558,0516-Ferenciek tere,other,station_code,1
+recording_253069919,0909-MÜPA-Nemzeti Színház H,other,station_code,1
+recording_253123381,1101-Szent Gellért tér,other,station_code,1
+recording_254002097,0506-Szabadság tér,other,station_code,1
+recording_255273311,0503-Bajcsy-Zsilinszky út - Kálmán Imre utca,other,station_code,1
+recording_255454869,0709-Rumbach Sebestyén utca - BKK,other,station_code,1
+recording_260157835,0603-Nyugati pályaudvar,other,station_code,1
+recording_262462764,0918-Liliom utca - Tűzoltó utca,other,station_code,1
+recording_262496178,0603-Nyugati pályaudvar,other,station_code,1
+recording_263887618,BIKE 860980,other,BIKE,1

@@ -1,0 +1,66 @@
+2022_01.xlsx 73429 2233
+2022_02.xlsx 99308 3179
+2022_03.xlsx 153310 4559
+2022_04.xlsx 181397 6494
+2022_05.xlsx 346778 11910
+2022_06.xlsx 365339 13325
+2022_07.xlsx 324945 8600
+2022_08.xlsx 358477 10940
+2022_09.xlsx 344572 12702
+2022_10.xlsx 333674 11243
+2022_11.xlsx 207104 8866
+2022_12.xlsx 122437 5214
+2023_01.xlsx 122427 5993
+2023_02.xlsx 127930 3968
+2023_03.xlsx 212511 5670
+2023_04.xlsx 262360 9867
+2023_05.xlsx 369493 15499
+2023_06.xlsx 389499 18175
+2023_07.xlsx 374582 13873
+2023_08.xlsx 386861 17456
+2023_09.xlsx 448639 16361
+2023_10.xlsx 363679 15408
+2023_11.xlsx 219974 11533
+2023_12.xlsx 122374 7614
+2024_01.xlsx 127954 6397
+2024_02.xlsx 197848 7738
+2024_03.xlsx 261364 10488
+2024_04.xlsx 384109 15423
+2024_05.xlsx 457110 20866
+2024_06.xlsx 433441 21518
+2024_07.xlsx 390423 16434
+2024_08.xlsx 399234 21180
+2024_09.xlsx 381754 20404
+2024_10.xlsx 299161 14841
+2024_11.xlsx 187108 7071
+2024_12.xlsx 128743 6092
+[
+  {
+    "scenario": "at_least_60_seconds",
+    "customer_ids": 236897,
+    "monthly_users": 111826,
+    "annual_users": 13199,
+    "mixed_monthly_annual_days": 1971,
+    "mixed_day_customer_ids": 224,
+    "monthly_to_annual_events": 6679,
+    "monthly_to_annual_customer_ids": 6528,
+    "forward_users_both_types_on_2plus_days": 6291,
+    "switchback_customer_ids": 910,
+    "first_forward_before_price_change": 1776,
+    "first_forward_on_after_price_change": 4752
+  },
+  {
+    "scenario": "baseline",
+    "customer_ids": 237146,
+    "monthly_users": 111896,
+    "annual_users": 13203,
+    "mixed_monthly_annual_days": 2039,
+    "mixed_day_customer_ids": 239,
+    "monthly_to_annual_events": 6663,
+    "monthly_to_annual_customer_ids": 6524,
+    "forward_users_both_types_on_2plus_days": 6287,
+    "switchback_customer_ids": 904,
+    "first_forward_before_price_change": 1775,
+    "first_forward_on_after_price_change": 4749
+  }
+]

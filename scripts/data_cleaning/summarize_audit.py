@@ -1,11 +1,17 @@
 """Write a compact review note from build outputs; run after build.py."""
+
 from pathlib import Path
-import pandas as pd,json
-root=Path(__file__).resolve().parents[1];o=root/'output'
-a=pd.read_csv(o/'file_coverage.csv');c=pd.read_csv(o/'columns.csv')
-d=pd.read_csv(o/'daily_trips.csv');m=pd.read_csv(o/'monthly_totals.csv')
-cats=pd.read_csv(o/'pass_categories.csv');s=json.loads((o/'run_summary.json').read_text())
-text=f'''# Data-and-method audit — 26 October 2026
+import pandas as pd, json
+
+root = Path(__file__).resolve().parents[2]
+o = root / "output"
+a = pd.read_csv(o / "file_coverage.csv")
+c = pd.read_csv(o / "columns.csv")
+d = pd.read_csv(o / "daily_trips.csv")
+m = pd.read_csv(o / "monthly_totals.csv")
+cats = pd.read_csv(o / "pass_categories.csv")
+s = json.loads((o / "run_summary.json").read_text())
+text = f"""# Data-and-method audit — 26 October 2026
 
 ## Can we construct daily counts by pass type?
 
@@ -44,8 +50,8 @@ Customer fields are present but do not demonstrate stable person-level identifie
 
 ## Validation and interpretation
 
-`scripts/validate.py` independently aggregates the December 2021 and December 2025 originals and checks equality with delivered daily category counts; it also reconciles daily/monthly/source totals, cutoff, key uniqueness, station-proxy bounds and monthly shares. Results are in `output/validation.json`. Plots were visually inspected.
+`scripts/validation/validate.py` independently aggregates the December 2021 and December 2025 originals and checks equality with delivered daily category counts; it also reconciles daily/monthly/source totals, cutoff, key uniqueness, station-proxy bounds and monthly shares. Results are in `output/validation.json`. Plots were visually inspected.
 
 Full-month seasonality is substantial. Monthly share changes can reflect product label changes, winter products and service expansion as well as behavior. No price-effect regression, final comparison period or causal conclusion has been selected.
-'''
-(root/'reports/data_quality.md').write_text(text)
+"""
+(root / "reports/data_quality.md").write_text(text)

@@ -1,0 +1,3 @@
+scenario,customer_ids,monthly_users,annual_users,mixed_monthly_annual_days,mixed_day_customer_ids,monthly_to_annual_events,monthly_to_annual_customer_ids,forward_users_both_types_on_2plus_days,switchback_customer_ids,first_forward_before_price_change,first_forward_on_after_price_change
+at_least_60_seconds,236897,111826,13199,1971,224,6679,6528,6291,910,1776,4752
+baseline,237146,111896,13203,2039,239,6663,6524,6287,904,1775,4749

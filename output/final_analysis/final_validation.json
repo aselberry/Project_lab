@@ -1,0 +1,14 @@
+{
+  "trip_totals_reconcile": true,
+  "annual_shares_sum_to_one": true,
+  "source_audit_has_no_duplicate_rows": true,
+  "all_original_product_labels_mapped": true,
+  "regression_ids_unique": true,
+  "regression_predictors_finite": true,
+  "no_pre_annual_primary": true,
+  "controls_have_post_monthly_use": true,
+  "missing_followup_not_controls": true,
+  "one_year_windows_equal_length": true,
+  "heldout_auc_finite": true,
+  "transition_and_hour_boundary_examples": true
+}

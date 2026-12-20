@@ -1,0 +1,7 @@
+{
+  "baseline_reproduces_9959348": true,
+  "station_counts_reconcile": true,
+  "endpoint_counts_reconcile": true,
+  "duration_removal_reconciles": true,
+  "transition_rule_hand_cases": true
+}

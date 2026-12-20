@@ -1,0 +1,40 @@
+Subject: Re: Project Laboratory – Bubi Data Analytics
+To: Zombor Berezvai <zombor.berezvai@uni-corvinus.hu>
+
+Dear Professor Zombor,
+
+Please accept our apologies for the delayed reply.
+
+Thank you very much for your feedback, your comments on the document, and the station opening information. We have updated the shared preliminary findings with your wording edits, the results after excluding trips shorter than one minute, and the additional switching and station analyses for 1 January 2022 to 31 December 2024. The document now contains six figures consistent with the updated results.
+
+Updated findings: https://docs.google.com/document/d/1Rmg8axc4xxSVC7XoiXFkLB9UgxTy-tD2Fy1yQESlvfo/edit
+
+1. Trips shorter than one minute
+Following your suggestion, we repeated the analysis after excluding trips with recorded durations below 60 seconds. This removes 409,134 trips (4.11%). The remaining totals are 2,811,505 in 2022, 3,258,912 in 2023 and 3,479,797 in 2024. Annual-pass shares become 11.14%, 25.68% and 23.52%, respectively. The main patterns therefore remain similar to our original findings.
+
+2. BIKE-labelled endpoints and share definitions
+Yes, our earlier station-like measure excluded trips with BIKE-labelled endpoints, while total ridership included them. After excluding short trips, 820,510 trips have at least one BIKE-labelled endpoint. The annual-pass percentages use all retained trips as the denominator, including PAYG and coupons. Annual coupons are kept separate from annual passes.
+
+3. Ticket and coupon types
+We have attached the complete inventory of original product labels, with counts for 2022–2024 and for all available monthly files. Capitalization variants of annual and monthly pass labels are combined in the descriptive groups, while the original labels remain visible in the inventory. We would appreciate your advice on whether any coupon categories should be grouped with the corresponding passes in the next stage.
+
+4. Monthly-to-annual switching and switching back
+Using trips of at least one minute, we observe 6,528 customer IDs with a monthly-to-annual ticket-use transition. Of these, 1,776 first show this transition before 19 January 2023 and 4,752 on or after that date. The highest number of transition events occurs in January 2023 (1,438), followed by February (686) and March (617).
+
+Among these customer IDs, 910 (13.9%) later show a transition back to monthly use. Return transitions are most frequent in April 2024, followed by March 2024. These results describe changes in the ticket type used for trips; they do not establish purchase dates, renewals or the reasons for switching. We have also documented how mixed monthly/annual-use days and gaps between trips are handled.
+
+5. Annual-pass shares by station
+We calculated annual-pass shares by origin station, including all ticket types in each station's denominator. Among stations with at least 1,000 trips in both 2022 and 2024, the largest increases are at Villányi út–Karolina út (+28.20 percentage points), Kiscelli utca–Zápor utca (+27.09 points) and Párkány utca–Viza utca (+25.76 points). The attached station results include all observed origin codes; new stations remain included in the overall analysis.
+
+We understand your point that expansion can also affect trips at existing stations, so restricting comparisons to unchanged stations would not by itself account for network growth. We have started linking your station information to the trip records, retaining unmatched codes explicitly.
+
+Following your recommendation, we have focused on these descriptive analyses before choosing a regression model. We would appreciate your feedback on the ticket grouping and switching definitions, and whether these results provide a suitable basis for the subsequent station-level analysis of annual-pass shares.
+
+The supporting ZIP contains the six figures from the updated document, the ticket inventory, annual counts, switching summaries and monthly timing, station results, and a short explanation of the methods.
+
+As our presentation is scheduled for Friday, 13 November, at 5:00 p.m., we would really appreciate it if you could share your feedback by tomorrow evening, Thursday, 12 November, at the latest, if possible. We are sorry for the short notice and any inconvenience this may cause.
+
+Thank you very much for your time and guidance.
+
+Kind regards,
+Asel and Marija

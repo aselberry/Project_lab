@@ -5,3 +5,7 @@ materials/*docx
 materials/email_threads.json
 output/duplicate_index.sqlite
 __pycache__/
+
+data/processed_private/
+
+tmp/

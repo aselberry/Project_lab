@@ -1,0 +1,13 @@
+year,origin_kind,destination_kind,trips
+2022,BIKE,BIKE,40451
+2022,BIKE,station_code,105035
+2022,station_code,BIKE,88200
+2022,station_code,station_code,2577451
+2023,BIKE,BIKE,37446
+2023,BIKE,station_code,146962
+2023,station_code,BIKE,120845
+2023,station_code,station_code,2953029
+2024,BIKE,BIKE,31768
+2024,BIKE,station_code,121095
+2024,station_code,BIKE,128495
+2024,station_code,station_code,3198094

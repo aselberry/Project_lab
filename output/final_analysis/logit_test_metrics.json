@@ -1,0 +1,10 @@
+{
+  "split": "80/20 customer split, stratified, seed 20261220",
+  "train_customers": 17461,
+  "test_customers": 4366,
+  "test_auc": 0.6432136861801657,
+  "test_brier": 0.11881656422375328,
+  "null_test_brier": 0.12265924620832341,
+  "test_log_loss": 0.3954372031097907,
+  "null_test_log_loss": 0.41064364069514087
+}

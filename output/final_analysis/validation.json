@@ -1,0 +1,10 @@
+{
+  "source_hashes_checked": 44,
+  "baseline_monthly_counts_reproduced": true,
+  "mapping_matches_all_25_original_labels": true,
+  "totals_reconcile": true,
+  "duration_filtered_before_other_exclusion": 9550214,
+  "other_removed": 325,
+  "technical_additionally_removed": 1018,
+  "retained": 9548871
+}

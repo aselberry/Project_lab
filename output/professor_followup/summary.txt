@@ -1,0 +1,90 @@
+TOTALS scenario  at_least_60_seconds  baseline  removed  removed_percent
+year                                                             
+2022                  2811505   2910770    99265         3.410266
+2023                  3258912   3400329   141417         4.158921
+2024                  3479797   3648249   168452         4.617338
+ANNUAL SHARE            scenario  year  group  trips  annual_trips     share
+at_least_60_seconds  2022 annual 313190        313190 11.139585
+at_least_60_seconds  2023 annual 836856        836856 25.679000
+at_least_60_seconds  2024 annual 818590        818590 23.524073
+           baseline  2022 annual 321347        321347 11.039931
+           baseline  2023 annual 852918        852918 25.083396
+           baseline  2024 annual 835325        835325 22.896601
+TOP STATIONS            scenario code  trips_2022  trips_2023  trips_2024  annual_share_2022  annual_share_2023  annual_share_2024  change_2022_2024_pp  at_least_1000_trips_each_year          Name of the docking station Date of start
+at_least_60_seconds 1113      6977.0      7927.0      9047.0           0.117386           0.404314           0.399359            28.197321                           True            Villányi út - Karolina út    2021.05.20
+at_least_60_seconds 0306      8309.0      5510.0      5616.0           0.095920           0.326860           0.366809            27.088903                           True           Kiscelli utca - Zápor utca    2021.05.20
+at_least_60_seconds 1315     19397.0     19570.0     18568.0           0.108883           0.335411           0.366437            25.755406                           True             Párkány utca - Viza utca    2021.05.20
+at_least_60_seconds 1124      3224.0      3813.0      4711.0           0.116005           0.378442           0.368075            25.206976                           True       Vahot utca - Wartha Vince utca    2022.05.13
+at_least_60_seconds 1323      6948.0      7601.0      9305.0           0.177173           0.435864           0.421601            24.442800                           True              Hajdú utca - Szegedi út    2021.05.20
+at_least_60_seconds 1106     23215.0     20476.0     20421.0           0.072453           0.319301           0.309779            23.732599                           True    Budafoki út - Schönherz Kollégium    2021.05.20
+at_least_60_seconds 1127      2719.0      4453.0      4618.0           0.075395           0.259600           0.302945            22.754963                           True          Fraknó utca - Bánk Bán utca    2022.05.13
+at_least_60_seconds 1202      4426.0      4725.0      5732.0           0.167194           0.365291           0.381891            21.469728                           True                             MOM Park    2021.05.20
+at_least_60_seconds 1108     15855.0     18085.0     17680.0           0.104447           0.317280           0.317138            21.269146                           True          Pázmány Péter sétány - ELTE    2021.05.20
+at_least_60_seconds 1131     14118.0     22748.0     23244.0           0.113118           0.347767           0.324557            21.143887                           True Kelenföld vasútállomás M (Etele tér)    2022.05.18
+UNMATCHED scenario             code
+at_least_60_seconds  0204     32364
+                     0505     55224
+                     0509     42506
+                     0809     95298
+                     0826       165
+                     0908     72550
+                     0926       340
+                     1306     54103
+                     1307     55963
+                     9001         3
+                     9002       198
+                     9010        84
+                     9011        24
+                     9012       382
+                     9013        86
+                     9014         1
+                     9994        40
+                     9998        86
+                     9999        95
+                     NaN     483001
+baseline             0204     33787
+                     0505     57496
+                     0509     44597
+                     0809    100080
+                     0826       175
+                     0908     75245
+                     0926       363
+                     1306     56155
+                     1307     58137
+                     9001         3
+                     9002       214
+                     9010        87
+                     9011        25
+                     9012       405
+                     9013        93
+                     9014         2
+                     9994        51
+                     9998        90
+                     9999        98
+                     NaN     498430
+ENDPOINT scenario             origin_kind   destination_kind
+at_least_60_seconds  BIKE          BIKE                 109665
+                                   other                    11
+                                   station_code         373100
+                     other         BIKE                     15
+                                   other                     3
+                                   station_code            207
+                     station_code  BIKE                 337719
+                                   other                    89
+                                   station_code        8729405
+baseline             BIKE          BIKE                 119579
+                                   other                    12
+                                   station_code         378603
+                     other         BIKE                     15
+                                   other                     9
+                                   station_code            212
+                     station_code  BIKE                 344670
+                                   other                    90
+                                   station_code        9116158
+SWITCHING            scenario  customer_ids  monthly_users  annual_users  mixed_monthly_annual_days  mixed_day_customer_ids  monthly_to_annual_events  monthly_to_annual_customer_ids  forward_users_both_types_on_2plus_days  switchback_customer_ids  first_forward_before_price_change  first_forward_on_after_price_change
+at_least_60_seconds        236897         111826         13199                       1971                     224                      6679                            6528                                    6291                      910                               1776                                 4752
+           baseline        237146         111896         13203                       2039                     239                      6663                            6524                                    6287                      904                               1775                                 4749
+AUDIT baseline             9959348
+missing_duration           0
+under_60              409134
+negative_duration          0

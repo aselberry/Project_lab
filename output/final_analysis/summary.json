@@ -1,0 +1,29 @@
+{
+  "study_start": "2022-01-01",
+  "study_end": "2024-12-31",
+  "history_start": "2021-05-20 12:41:52",
+  "retained_trips": 9548871,
+  "other_endpoints_removed_after_duration_filter": 325,
+  "technical_endpoints_additionally_removed": 1018,
+  "pass_coupon_customer_ids": 118968,
+  "customer_ids": 236887,
+  "forward_customer_ids": 7261,
+  "forward_events": 7603,
+  "switchback_customer_ids": 1168,
+  "first_forward_before_change": 1973,
+  "first_forward_on_after_change": 5288,
+  "forward_both_types_two_days": 6928,
+  "mixed_customer_days": 3222,
+  "mixed_customer_ids": 442,
+  "mixed_days_within_14_days": 67,
+  "mixed_ids_within_14_days": 18,
+  "comparison_pre": [
+    "2022-01-19",
+    "2023-01-18"
+  ],
+  "comparison_post": [
+    "2023-01-19",
+    "2024-01-18"
+  ],
+  "mapped_comparable_stations": 178
+}
